@@ -4,7 +4,7 @@ import SiteFooter from "@/app/components/SiteFooter";
 
 export const metadata = {
   alternates: { canonical: "/learn/how-to-identify-fakes/" },
-  title: "骨董品の見分け方｜価値がある品か・本物か偽物かを確かめる確認ポイント（品目別）",
+  title: "骨董品の本物・偽物の見分け方｜品目別の確認ポイントと、価値がある品かの見分け方",
   description:
     "骨董品の見分け方を、価値がある品かどうかの確認（作家名・銘、制作年代、付属品、状態）と、本物か偽物（贋作）かの確認に分けてご説明します。掛軸・陶磁器・茶道具・絵画・刀剣の品目別の着眼点、東美鑑定評価機構・日本美術刀剣保存協会の鑑定料（公式サイト・2026年11月1日確認）も掲載しています。",
 };
@@ -15,7 +15,7 @@ export default function HowToIdentifyFakesPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品の見分け方\",\"item\":\"https://kottokaitori-biyori.com/learn/how-to-identify-fakes/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の見分け方（価値がある品か・本物か偽物か）\",\"description\":\"価値がある骨董品かどうかの確認と、本物・偽物（贋作）の見分け方を品目別に解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-11-01T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/how-to-identify-fakes/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の本物・偽物の見分け方（価値がある品かの確認も）\",\"description\":\"価値がある骨董品かどうかの確認と、本物・偽物（贋作）の見分け方を品目別に解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-11-01T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/how-to-identify-fakes/\"}}" }} />
       {/* FAQPage structured data */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
@@ -53,7 +53,7 @@ export default function HowToIdentifyFakesPage() {
         <section className="bg-[#3B2416] text-white">
           <div className="max-w-4xl mx-auto px-4 py-14 md:py-20 text-center">
             <h1 className="font-serif-jp text-3xl md:text-4xl font-bold mb-6 leading-tight">
-              骨董品の見分け方（価値がある品か・本物か偽物か）
+              骨董品の本物・偽物の見分け方（価値がある品かの確認も）
             </h1>
             <p className="text-lg text-amber-100 max-w-2xl mx-auto leading-relaxed">
               売る前に確認する「価値の手がかり」と、鑑定士が確認する真贋判定のポイントを、<br className="hidden md:inline" />
