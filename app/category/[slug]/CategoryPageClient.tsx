@@ -938,6 +938,8 @@ export default function CategoryPageClient({
                       <span className="mx-1">／</span>
                       <Link href="/learn/seiyouga/" className="text-[#8B4513] font-bold hover:underline">西洋画とは</Link>
                       <span className="mx-1">／</span>
+                      <Link href="/learn/kaiga-yoshiki/" className="text-[#8B4513] font-bold hover:underline">絵画の様式とは</Link>
+                      <span className="mx-1">／</span>
                       <Link href="/learn/dripping/" className="text-[#8B4513] font-bold hover:underline">ドリッピングとは</Link>
                       <span className="mx-1">／</span>
                       <Link href="/learn/chugokuga/" className="text-[#8B4513] font-bold hover:underline">中国画とは</Link>
