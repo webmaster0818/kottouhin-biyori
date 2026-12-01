@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 // 関連品目（素材・用途・売られ方が近いもの）。双方向にしておく
 const RELATED_CATEGORIES: Record<string, string[]> = {
   kakejiku: ["byoubu", "kosho", "nihonga", "inzai"],
-  sadougu: ["tetsubin", "shikki", "kofu", "seiji", "hagiyaki", "kyusu", "ginbin", "karatsuyaki", "chataku"],
+  sadougu: ["tetsubin", "shikki", "kofu", "seiji", "hagiyaki", "kyusu", "ginbin", "karatsuyaki", "chataku", "kouro"],
   kaiga: ["byoubu", "ukiyoe", "nihonga", "hanga", "contemporary-art", "abura-e"],
   touken: ["bugu", "tantou", "wakizashi", "tsuba"],
   tantou: ["touken", "wakizashi", "tsuba", "bugu"],
@@ -116,7 +116,9 @@ const RELATED_CATEGORIES: Record<string, string[]> = {
   chokoku: ["butsuzou", "contemporary-art", "netsuke"],
   "abura-e": ["kaiga", "nihonga", "hanga", "contemporary-art"],
   orgel: ["kodokei", "antique-kagu", "seiyou-antique"],
-  seiji: ["toujiki", "sadougu", "chugoku-bijutsu"],
+  seiji: ["toujiki", "sadougu", "chugoku-bijutsu", "kouro"],
+  kouro: ["kouboku", "sadougu", "seiji", "toujiki", "ginki"],
+  kouboku: ["kouro", "sadougu", "chugoku-bijutsu"],
 };
 const EXTRA_CATEGORY_NAMES: Record<string, string> = { "seiyou-antique": "西洋アンティーク", "chugoku-bijutsu": "中国美術" };
 
