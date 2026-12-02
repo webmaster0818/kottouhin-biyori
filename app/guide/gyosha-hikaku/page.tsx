@@ -22,7 +22,7 @@ const byRank = [...(companies as C[])].sort((a, b) => (a.rank ?? 99) - (b.rank ?
 
 const purposes = [
   { h: "骨董・古美術の専門性で選ぶ場合", b: "専門的な鑑定による適正な査定額を重視する方には、骨董・古美術の専門業者が適しています。", ids: ["nikkoudou", "ryokuwado", "hakkoudo", "eizawa"] },
-  { h: "大手の体制と実績で選ぶ場合", b: "上場企業・大手業者の体制と実績を重視する方に適しています。", ids: ["buysell", "nanboya", "fukuchan"] },
+  { h: "運営会社の上場・店舗網で選ぶ場合", b: "運営会社（グループ）の上場や、全国の店舗網を重視する方に適しています。", ids: ["buysell", "nanboya", "fukuchan"] },
   { h: "自宅への出張買取を利用する場合", b: "自宅での査定を希望する方に適しています。永澤・美観堂は全国、ウリエルは関東・岐阜・静岡・愛知・近畿・中国・四国・九州（沖縄県は対象外）が対象です（各社公式サイトの記載）。", ids: ["uriel", "eizawa", "bikando"] },
   { h: "複数の業者をまとめて比較する場合", b: "相見積もりで査定額を比較したい方には、一括査定が適しています。", ids: ["hikakaku"] },
 ];
@@ -233,7 +233,7 @@ export default function GyoshaHikakuPage() {
             {/* 目的別おすすめ */}
             <section className="mb-14">
               <h2 className="font-serif-jp text-2xl font-bold text-[#2C1810] mb-3 border-l-4 border-amber-500 pl-4">目的別のおすすめ業者</h2>
-              <p className="text-sm text-[#5C4A3A] mb-5">骨董品の買取業者は、「専門性」「大手の体制」「出張対応」「一括比較」のうち、どの点を重視するかで選ぶのが基本です。複数の業者の無料査定を比較し、納得できる業者に売却することをおすすめします。</p>
+              <p className="text-sm text-[#5C4A3A] mb-5">骨董品の買取業者は、「専門性」「運営会社・店舗網」「出張対応」「一括比較」のうち、どの点を重視するかで選ぶのが基本です。複数の業者の無料査定を比較し、納得できる業者に売却することをおすすめします。</p>
               <div className="grid md:grid-cols-2 gap-4">
                 {purposes.map((p) => (
                   <div key={p.h} className="bg-white rounded border border-[#E0D5C8] p-5">
