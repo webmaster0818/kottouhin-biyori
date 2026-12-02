@@ -104,6 +104,9 @@ export default function SoubaClient() {
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
                 買取業者が公式サイトで公開している買取実績から、品目ごとの最低額と最高額を出典・確認日を添えてまとめています（{priceTable.map((t) => `${t.category} ${t.range}`).join("、")}）。作家物は、公開オークションの落札実績を作家別にまとめた<Link href="/guide/sakka-souba/" className="text-[#8B4513] underline">作家別の落札実績インデックス</Link>をご覧ください。同じ品目・同じ作家でも、真贋・保存状態・付属品（共箱・鑑定書）によって評価は大きく変わるため、正確な価格は複数の業者の無料査定で見積もりを比較してご確認ください。
               </p>
+              <p className="text-sm text-[#5C4A3A] leading-relaxed mt-3">
+                このページは、品目別の買取価格（公開買取実績）をまとめたページです。高く売れる骨董品の種類は<Link href="/guide/takaku-uru/" className="text-[#8B4513] underline">骨董品を高く売る5つの方法</Link>、作家・真贋・付属品など査定で確かめられる点（具体美術協会の作品を含む）は<Link href="/guide/satei-kijun/" className="text-[#8B4513] underline">骨董品の査定基準</Link>でご説明しています。
+              </p>
             </div>
             <div className="bg-white rounded p-6 md:p-10 border border-[#E0D5C8]">
               <h2 className="font-serif-jp text-xl md:text-2xl font-bold text-[#2C1810] mb-4">

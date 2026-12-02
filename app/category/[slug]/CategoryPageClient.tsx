@@ -33,6 +33,7 @@ type CategoryData = {
   bestReason: string;
   h1?: string;
   heroLead?: string;
+  leadLinks?: { text: string; links: { href: string; label: string }[]; after?: string }[];
 };
 
 const fallbackFaqData: Record<string, { q: string; a: string }[]> = {
@@ -345,6 +346,15 @@ export default function CategoryPageClient({
                 {cat.name}の買取について
               </h2>
               <p className="text-[#5C4A3A] leading-relaxed mb-6">{cat.description}</p>
+              {cat.leadLinks?.map((l, li) => (
+                <p key={li} className="text-sm text-[#5C4A3A] leading-relaxed mb-6">
+                  {l.text}
+                  {l.links.map((k, ki) => (
+                    <span key={k.href}>{ki > 0 ? "・" : ""}<Link href={k.href} className="text-[#8B4513] underline">{k.label}</Link></span>
+                  ))}
+                  {l.after ?? ""}
+                </p>
+              ))}
               {cat.priceRange && (
               <div className="bg-[#FAF7F2] rounded p-5 border border-[#E0D5C8]">
                 <p className="text-sm text-[#8B7D72] mb-1">買取相場</p>

@@ -24,6 +24,7 @@ export interface GuideArticleProps {
   subtitle: string;
   breadcrumbName: string;
   conclusion?: { q: string; a: string }; // 結論即答ブロック（ヒーロー直後に表示）
+  leadLinks?: { text: string; links: { href: string; label: string }[]; after?: string }[]; // 即答ブロック内の役割の書き分けと関連ページへのリンク（自社カニバリ対策・2026-12-02）
   intro?: string;
   tips: GuideTip[];
   summaryIntro: string;
@@ -105,6 +106,15 @@ export default function GuideArticle(p: GuideArticleProps) {
                 <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
                   {p.conclusion.a}
                 </p>
+                {p.leadLinks?.map((l, li) => (
+                  <p key={li} className="text-sm text-[#5C4A3A] leading-relaxed mt-3">
+                    {l.text}
+                    {l.links.map((k, ki) => (
+                      <span key={k.href}>{ki > 0 ? "・" : ""}<Link href={k.href} className="text-[#8B4513] underline">{k.label}</Link></span>
+                    ))}
+                    {l.after ?? ""}
+                  </p>
+                ))}
               </div>
             </div>
           )}

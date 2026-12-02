@@ -3,14 +3,28 @@ import { Metadata } from "next";
 import SiteHeader from "@/app/components/SiteHeader";
 import SiteFooter from "@/app/components/SiteFooter";
 import companies from "@/data/companies.json";
+import categories from "@/data/categories.json";
 
 export const metadata: Metadata = {
-  title: "骨董品を高く売る5つの方法｜売却前に確認すべきポイント｜骨董品買取びより",
-  description: "骨董品を高く売るための5つの方法をご説明します。複数の業者への相見積もり、付属品の準備、売却時期など、高額売却のために確認すべき点を掲載しています。",
+  title: "高く売れる骨董品の種類と、骨董品を高く売る5つの方法｜骨董品買取びより",
+  description: "高く売れる骨董品の種類を、買取業者が公開している買取実績（出典・確認日を記載）で確かめられます。複数の業者への相見積もり、付属品の準備、売却時期など、骨董品を高く売るための5つの方法もご説明します。",
   alternates: { canonical: "/guide/takaku-uru" },
 };
 
 const hikakaku = companies.find((c) => c.id === "hikakaku")!;
+
+// 高く売れる骨董品の種類：各カテゴリの公開買取実績（出典URLのあるもの）から最も高い1件を出す（架空の価格は出さない・2026-12-02）
+const HIGH_VALUE_SLUGS = ["contemporary-art", "kyusu", "tetsubin", "nihonga", "ukiyoe", "sadougu", "kouro", "abura-e", "seiji", "kakejiku", "ginbin"];
+type Ex = { item: string; price: string; shop: string; date?: string; sourceUrl?: string };
+const yen = (p: string) => {
+  const m = p.replace(/,/g, "").match(/([\d.]+)\s*(万)?/);
+  return m ? Number(m[1]) * (m[2] ? 10000 : 1) : 0;
+};
+const highValueRows = HIGH_VALUE_SLUGS.map((slug) => {
+  const c = (categories as { slug: string; name: string; buyExamples?: Ex[]; references?: { verifiedAt: string } }[]).find((x) => x.slug === slug)!;
+  const ex = (c.buyExamples ?? []).filter((e) => e.sourceUrl).sort((a, b) => yen(b.price) - yen(a.price))[0];
+  return { slug, name: c.name, ex, verifiedAt: c.references?.verifiedAt };
+}).filter((r) => r.ex);
 
 const tips = [
   {
@@ -51,7 +65,7 @@ export default function TakakuUruPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品を高く売る5つの方法\",\"item\":\"https://kottokaitori-biyori.com/guide/takaku-uru/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品を高く売る5つの方法\",\"description\":\"骨董品を高く売るための5つの方法をご説明します\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-05-23T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/takaku-uru/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品を高く売る5つの方法\",\"description\":\"骨董品を高く売るための5つの方法をご説明します\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-02T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/takaku-uru/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"HowTo\",\"name\":\"骨董品を高く売る5つの方法\",\"description\":\"骨董品を高く売るための5つの手順をご説明します\"}" }} />
     <div className="flex flex-col min-h-screen bg-[#FAF7F2]">
@@ -77,6 +91,38 @@ export default function TakakuUruPage() {
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">骨董品を高く売るための基本は、次のとおりです。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
                 最も重要なのは、複数の業者から見積もりを取ることです。同じ品物でも業者によって査定額に数倍の差がつくため、3社以上に査定を依頼することが基本です。あわせて、共箱・鑑定書などの付属品をすべて揃える（査定額が2〜3倍変わる場合があります）、ご自身でクリーニング・修復を行わない、需要の高い時期（茶道具であれば秋から冬の茶会の時期など）に売却する、事前に品物の情報を調べる、の5点を押さえることで、高額で売却できる可能性が高まります。
+              </p>
+            </div>
+            <div className="bg-white rounded border border-[#E0D5C8] p-6 md:p-8 mb-8">
+              <h2 className="font-serif-jp text-xl md:text-2xl font-bold text-[#2C1810] mb-3 border-l-4 border-[#8B4513] pl-3">高く売れる骨董品の種類</h2>
+              <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed mb-4">
+                当サイトが確認した買取業者の公開買取実績では、現代アート・日本画・油絵などの作家物の絵画、急須・鉄瓶・銀瓶などの金工品（純金・純銀製を含む）、浮世絵、茶道具、香炉、青磁、掛軸で、100万円以上の買取価格が公開されています。いずれも作家・真贋・保存状態・付属品で評価が変わり、同じ品目でも数千円の例があります。
+              </p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse">
+                  <caption className="text-left text-xs text-[#8B7D72] mb-2">品目ごとに、買取業者が公開している買取実績のうち最も高い1件です（出典は各品目のページに記載）</caption>
+                  <thead>
+                    <tr className="bg-[#F5ECD7] text-[#2C1810]">
+                      <th className="border border-[#E0D5C8] p-2 text-left">品目</th>
+                      <th className="border border-[#E0D5C8] p-2 text-left">公開されている例</th>
+                      <th className="border border-[#E0D5C8] p-2 text-left">買取価格</th>
+                      <th className="border border-[#E0D5C8] p-2 text-left">公開元</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {highValueRows.map((r) => (
+                      <tr key={r.slug} className="text-[#5C4A3A]">
+                        <td className="border border-[#E0D5C8] p-2 whitespace-nowrap"><Link href={`/category/${r.slug}/`} className="text-[#8B4513] underline">{r.name}</Link></td>
+                        <td className="border border-[#E0D5C8] p-2">{r.ex!.item}</td>
+                        <td className="border border-[#E0D5C8] p-2 whitespace-nowrap">{r.ex!.price}</td>
+                        <td className="border border-[#E0D5C8] p-2"><a href={r.ex!.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">{r.ex!.shop}</a>{r.ex!.date ? `（${r.ex!.date}）` : ""}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-[#8B7D72] mt-3 leading-relaxed">
+                ※各社が公開している個別の事例であり、同じ品目の相場や査定額を保証するものではありません。品目別の価格帯は<Link href="/guide/souba/" className="text-[#8B4513] underline">骨董品の買取相場</Link>、査定で確かめられる点は<Link href="/guide/satei-kijun/" className="text-[#8B4513] underline">骨董品の査定基準</Link>でご確認ください。
               </p>
             </div>
             {tips.map((tip, idx) => (
