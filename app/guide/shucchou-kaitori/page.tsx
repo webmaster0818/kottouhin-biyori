@@ -108,7 +108,7 @@ export default function ShucchouKaitoriPage() {
             <div className="bg-[#FAF7F2] border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-8">
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">骨董品の出張買取の流れと、利用に適した場面は次のとおりです。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
-                出張買取は、「申し込み、査定士による自宅訪問、その場での査定額の提示、成約と現金での支払い」の4つの手順で、自宅で査定から現金化までが完結します。出張費・査定費はほとんどの業者で無料で、金額に納得できなければキャンセルも可能です。契約後は、特定商取引法に基づき8日以内であればクーリング・オフができます。掛軸・茶道具など運搬が難しい品や、蔵の整理・遺品整理で品数が多い場合に適した方法です。
+                出張買取は、「申し込み、査定士による自宅訪問、その場での査定額の提示、成約と現金での支払い」の4つの手順で、自宅で査定から現金化までが完結します。出張費・査定費はほとんどの業者で無料で、金額に納得できなければキャンセルも可能です。契約後は、特定商取引法に基づき8日以内であればクーリング・オフができます。掛軸・茶道具など運搬が難しい品や、蔵の整理・遺品整理で品数が多い場合に適した方法です。捨てる・譲るも含めて処分の方法を選びたい場合は<Link href="/learn/how-to-dispose/" className="text-[#8B4513] underline underline-offset-2 hover:text-[#6B3410]">骨董品の処分方法</Link>を、東京で掛軸を売る場合は<Link href="/kakejiku-kaitori-tokyo/" className="text-[#8B4513] underline underline-offset-2 hover:text-[#6B3410]">掛軸買取 東京の業者比較</Link>をご覧ください。
               </p>
             </div>
             <div className="bg-white rounded p-6 md:p-10 border border-[#E0D5C8]">

@@ -108,7 +108,7 @@ export default function KuraSeiriPage() {
             <div className="bg-[#FAF7F2] border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-8">
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">蔵の整理で骨董品が見つかった場合に、最も大切な対応をお伝えします。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
-                蔵から見つかった品は、ご自身の判断で処分せず、まず写真で記録してから専門業者の査定を受けることが基本です。掛軸・陶磁器・茶道具・古銭などが見つかりやすく、作家物が含まれていることもあります。桐箱の箱書きや品物の銘は価値を示す重要な手がかりのため、箱も含めて保管してください。量が多い場合は、査定士が自宅（蔵）を訪問してその場で査定する出張買取が適しています。
+                蔵から見つかった品は、ご自身の判断で処分せず、まず写真で記録してから専門業者の査定を受けることが基本です。掛軸・陶磁器・茶道具・古銭などが見つかりやすく、作家物が含まれていることもあります。桐箱の箱書きや品物の銘は価値を示す重要な手がかりのため、箱も含めて保管してください。量が多い場合は、査定士が自宅（蔵）を訪問してその場で査定する出張買取が適しています。値が付かなかった品の捨て方と自治体の料金は、<Link href="/learn/how-to-dispose/" className="text-[#8B4513] underline underline-offset-2 hover:text-[#6B3410]">骨董品の処分方法</Link>をご覧ください。
               </p>
             </div>
             <div className="mb-8 pb-3 border-b border-[#2C1810]/70">

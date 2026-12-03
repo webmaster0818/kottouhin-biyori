@@ -593,6 +593,7 @@ export default function KaigaKanagawaPage() {
                 <li><Link href="/category/abura-e/" className="text-[#8B4513] hover:underline">油絵の買取（公開買取実績と査定の前に確かめる点）</Link></li>
                 <li><Link href="/category/hanga/" className="text-[#8B4513] hover:underline">版画の買取（リトグラフ・シルクスクリーン・木版画）</Link></li>
                 <li><Link href="/area/yokohama/" className="text-[#8B4513] hover:underline">横浜市の骨董品買取（品目を問わない総合ガイド）</Link></li>
+                <li><Link href="/kakejiku-kaitori-tokyo/" className="text-[#8B4513] hover:underline">掛軸買取 東京の業者比較（東京で掛軸を売る場合）</Link></li>
                 <li><Link href="/guide/gyosha-hikaku/" className="text-[#8B4513] hover:underline">骨董品買取業者の比較（品目を問わない全体比較）</Link></li>
               </ul>
             </div>
