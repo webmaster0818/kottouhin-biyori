@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://kottokaitori-biyori.com/category/kinen-medal/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1544,7 +1544,7 @@
   </url>
   <url>
     <loc>https://kottokaitori-biyori.com/learn/ihin-kottou/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2165,5 +2165,35 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kottokaitori-biyori.com/category/kinen-kouka/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kottokaitori-biyori.com/category/kyusatsu/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kottokaitori-biyori.com/category/gaikoku-coin/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kottokaitori-biyori.com/category/kaichu-dokei/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kottokaitori-biyori.com/learn/nihonto-shobun/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
