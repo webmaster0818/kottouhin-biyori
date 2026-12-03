@@ -147,7 +147,7 @@ export default async function CategoryPage({ params }: Props) {
       ? (cat as { metaDescription?: string }).metaDescription
       : `${cat?.priceRange ? `${cat.name}の買取相場は${cat.priceRange}です。` : ""}${cat?.name ?? slug}を高く売るための査定のポイントと、おすすめの買取業者を比較しています。`,
     // 推奨業者を設定していないカテゴリは 2026-11-08 以降の追加ページのため、公開日に dateModified を使う
-    "datePublished": `${!cat?.bestCompany && (cat as { dateModified?: string } | undefined)?.dateModified ? (cat as { dateModified: string }).dateModified : BUILD_DATE}T00:00:00+09:00`,
+    "datePublished": `${(cat as { datePublished?: string } | undefined)?.datePublished ?? (!cat?.bestCompany && (cat as { dateModified?: string } | undefined)?.dateModified ? (cat as { dateModified: string }).dateModified : BUILD_DATE)}T00:00:00+09:00`,
     "dateModified": `${(cat as { dateModified?: string } | undefined)?.dateModified ?? BUILD_DATE}T00:00:00+09:00`,
     "author": { "@type": "Organization", "name": "骨董品買取びより", "url": `${SITE_URL}/about/` },
     "publisher": { "@type": "Organization", "name": "骨董品買取びより", "url": SITE_URL },
