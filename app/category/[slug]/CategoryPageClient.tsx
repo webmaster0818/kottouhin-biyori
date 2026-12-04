@@ -28,7 +28,7 @@ type CategoryData = {
   checkPoints: string[];
   additionalCheckPoints?: string[];
   faq?: { q: string; a: string }[];
-  deepDive?: { heading: string; lead?: string; blocks: { title: string; text: string }[] }[];
+  deepDive?: { heading: string; lead?: string; table?: { caption?: string; headers: string[]; rows: string[][]; note?: string }; blocks: { title: string; text: string }[] }[];
   bestCompany: string;
   bestReason: string;
   h1?: string;
@@ -769,6 +769,26 @@ export default function CategoryPageClient({
                 </h2>
                 {section.lead && <p className="text-[#5C4A3A] mt-3 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">{section.lead}</p>}
               </div>
+              {section.table && (
+                <div className="mb-6">
+                  <div className="overflow-x-auto">
+                    {section.table.caption && <p className="text-sm font-bold text-[#8B4513] mb-2">{section.table.caption}</p>}
+                    <table className="w-full text-sm border-collapse bg-white border border-[#E0D5C8]">
+                      <thead className="bg-[#8B4513] text-white">
+                        <tr>{section.table.headers.map((h, hi) => (<th key={hi} className="px-3 py-2.5 text-left">{h}</th>))}</tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row, ri) => (
+                          <tr key={ri} className="border-b border-[#E0D5C8]">
+                            {row.map((cell, ci) => (<td key={ci} className={`px-3 py-2.5 ${ci === 0 ? "font-bold min-w-[9em]" : "text-[#5C4A3A] min-w-[6em]"}`}>{cell}</td>))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  {section.table.note && <p className="text-xs text-[#8B7D72] mt-2 leading-relaxed">{section.table.note}</p>}
+                </div>
+              )}
               <div className="space-y-4">
                 {section.blocks.map((b, bIdx) => (
                   <div key={bIdx} className={`rounded border border-[#E0D5C8] p-5 md:p-6 ${sIdx % 2 === 0 ? "bg-[#FAF7F2]" : "bg-white"}`}>
