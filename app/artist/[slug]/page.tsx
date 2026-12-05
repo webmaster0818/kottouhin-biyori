@@ -97,7 +97,7 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
   const preSaleNotes = (artist as any).preSaleNotes as string[] | undefined;
   const soubaPoints = (artist as any).soubaPoints as { k: string; v: string }[] | undefined;
   const extraFaqs = ((artist as any).extraFaqs ?? []) as { q: string; a: string }[];
-  const leadAnswer = (artist as any).leadAnswer as { h: string; points: string[]; links?: { href: string; label: string }[] } | undefined;
+  const leadAnswer = (artist as any).leadAnswer as { h: string; points: string[]; links?: { href: string; label: string }[]; table?: { caption: string; head: string[]; rows: string[][]; note?: string } } | undefined;
   const priceRangeNote = (artist as any).priceRangeNote as string | undefined;
   const kaitoriResults = (artist as any).kaitoriResults as
     | { verifiedAt: string; note: string; editionHeader?: string; footNote?: string; results: { title: string; price: string; shop: string; date: string; method: string; edition: string; sourceUrl: string }[] }
@@ -219,6 +219,30 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
                   </li>
                 ))}
               </ul>
+              {leadAnswer.table && (
+                <div className="mt-6 overflow-x-auto">
+                  <table className="w-full text-sm border-collapse">
+                    <caption className="text-left font-bold text-[#2C1810] mb-2">{leadAnswer.table.caption}</caption>
+                    <thead>
+                      <tr className="bg-[#F5EFE6]">
+                        {leadAnswer.table.head.map((h) => (
+                          <th key={h} className="p-3 border border-[#E0D5C8] text-left text-[#2C1810] whitespace-nowrap">{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {leadAnswer.table.rows.map((r, i) => (
+                        <tr key={i}>
+                          {r.map((c, j) => (
+                            <td key={j} className={`p-3 border border-[#E0D5C8] ${j === 0 ? "text-[#2C1810] whitespace-nowrap" : "text-[#5C4A3A]"}`}>{c}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                  {leadAnswer.table.note && <p className="text-xs text-[#8B7D72] mt-3 leading-relaxed">{leadAnswer.table.note}</p>}
+                </div>
+              )}
               {leadAnswer.links && leadAnswer.links.length > 0 && (
                 <ul className="mt-5 pt-4 border-t border-[#E0D5C8] flex flex-wrap gap-x-5 gap-y-2">
                   {leadAnswer.links.map((l) => (
