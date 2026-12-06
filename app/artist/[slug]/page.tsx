@@ -149,12 +149,26 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
     "publisher": { "@type": "Organization", "name": "骨董品買取びより", "url": SITE_URL },
     "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
   };
-  const personSchema = {
+  // 肩書：公的資料の表記がカテゴリ名と違う作家は personOccupation で上書き（例：版画カテゴリの画家）
+  const occupation: string = (artist as any).personOccupation ?? artist.category + "作家";
+  // 名跡（代々の名）は1人の Person にせず、公的資料で確かめた代ごとに出す（personEntries）
+  const personEntries = (artist as any).personEntries as { name: string; birthDate?: string; deathDate?: string; sameAs: string }[] | undefined;
+  const personSchema = personEntries
+    ? personEntries.map((p) => ({
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": p.name,
+        ...(p.birthDate ? { "birthDate": p.birthDate } : {}),
+        ...(p.deathDate ? { "deathDate": p.deathDate } : {}),
+        "hasOccupation": { "@type": "Occupation", "name": occupation },
+        "sameAs": [p.sameAs],
+      }))
+    : {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": artist.name,
-    "description": `${artist.era}の${artist.category}作家`,
-    "hasOccupation": { "@type": "Occupation", "name": artist.category + "作家" },
+    "description": `${artist.era}の${(artist as any).personOccupation ?? artist.category + "作家"}`,
+    "hasOccupation": { "@type": "Occupation", "name": occupation },
     // sameAs は人物を同定する公的・一次の出典だけ（買取業者のページは "sameAs": false で除外・出典表示には残す）
     ...(personSources ? { "sameAs": personSources.items.filter((r) => (r as any).sameAs !== false).map((r) => r.url) } : {}),
   };
