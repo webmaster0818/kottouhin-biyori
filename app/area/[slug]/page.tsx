@@ -18,6 +18,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!area) return {};
   const cov = areaCoverage[slug];
   const listedCount = cov ? companies.filter((c) => c.id in cov.listed).length : companies.length;
+  const meta = areaMetaOverride[slug];
+  if (meta) return { title: meta.title, description: meta.description, alternates: { canonical: `/area/${slug}` } };
   return {
     title: `${area.fullName}の骨董品・美術品買取おすすめ業者｜骨董品買取びより`,
     description: `${area.fullName}で骨董品・美術品を売却する際の業者選びについて、絵画・掛軸・茶道具・陶磁器・刀剣などを扱う買取業者${listedCount}社の対応エリア・買取方法を掲載しています。出張買取・宅配買取の対応状況もご説明します。`,
@@ -90,6 +92,33 @@ const areaCoverage: Record<string, AreaCoverage> = {
       sasaki: "出張買取のページに「東京23区を中心に、日本全国どこへでも出張いたします」と記載し、新潟県を掲載（予約状況により伺えない場合あり）",
       "antique-tokyo": NATIONWIDE["antique-tokyo"],
     },
+  },
+};
+
+// エリア個別の title・description・h1（任意。指定したエリアだけ上書き）
+const areaMetaOverride: Record<string, { title: string; description: string; h1: string; dateModified: string }> = {
+  fukuoka: {
+    title: "福岡の骨董品買取おすすめ業者｜福岡市内で持ち込める店舗6か所（博多・天神・西新・高宮）と出張対応20社【2026年12月】｜骨董品買取びより",
+    description: "福岡市で骨董品・美術品を売るときの買取業者を比較しています。古美術八光堂 博多店・緑和堂 福岡支店・本郷美術骨董館 九州福岡支店・なんぼや（博多マルイ・天神・西新）の市内6店舗の所在地と営業時間（2026年12月7日 各社公式サイトで確認）と、福岡県への出張・宅配に対応する20社の対応エリアを掲載しています。",
+    h1: "福岡県福岡市の骨董品買取おすすめ業者と、市内で持ち込める店舗",
+    dateModified: "2026-12-07",
+  },
+};
+
+// エリア内で持ち込みできる店舗（任意。各社の公式の店舗ページで確認できたものだけ）
+const areaShops: Record<string, { checkedOn: string; lead: string; rows: { shop: string; address: string; access: string; hours: string; source: string; sourceUrl: string; review?: string }[]; note: string }> = {
+  fukuoka: {
+    checkedOn: "2026年12月7日",
+    lead: "福岡市内には、骨董品・美術品の買取を店頭で受け付ける店舗が、当サイトが確認した範囲で6か所あります。博多駅の周辺に3か所（古美術八光堂 博多店・本郷美術骨董館 九州福岡支店・なんぼや 博多マルイ店）、天神・西新・高宮に各1か所です。品物が少ない場合は店頭で、量が多い・大きい場合は出張買取で、複数の業者の査定額を比べてください。",
+    rows: [
+      { shop: "古美術八光堂 博多店", address: "福岡市博多区博多駅東2-2-13 博多駅前ビル1F", access: "各線「博多」駅 筑紫口から徒歩5分", hours: "10:00〜18:00（休憩12:00〜13:00）・年中無休（出張買取・年末年始などで臨時休業あり。来店前に予約状況の確認を案内）", source: "古美術八光堂 博多店", sourceUrl: "https://www.hakkoudo.com/shop/hakata-shop/", review: "/review/hakkoudo/" },
+      { shop: "本郷美術骨董館 九州福岡支店", address: "福岡市博多区博多駅前2-10-19 福岡ファッションビル（FFB）1F", access: "JR博多駅 博多口から徒歩約7分・地下鉄祇園駅（P2出口）すぐ", hours: "月〜土 10:00〜18:00、日・祝 10:00〜17:00", source: "本郷美術骨董館 九州福岡支店", sourceUrl: "https://www.hongou.jp/kyushu/", review: "/review/hongou/" },
+      { shop: "なんぼや 博多マルイ店", address: "福岡市博多区博多駅中央街9-1 博多マルイ 4F", access: "JR「博多駅」博多口から徒歩3分程度", hours: "10:00〜21:00（最終受付20:30）・定休日なし", source: "なんぼや 福岡県の骨董品買取店舗一覧", sourceUrl: "https://nanboya.com/kottou-kaitori/shop/fukuoka/", review: "/review/nanboya/" },
+      { shop: "なんぼや 福岡天神店", address: "福岡市中央区大名2-1-58 モンブランビル2F", access: "西鉄「西鉄福岡駅」三越口・地下鉄「天神」6番出口から徒歩6分程度", hours: "10:30〜19:00・定休日なし", source: "なんぼや 福岡天神店", sourceUrl: "https://nanboya.com/kottou-kaitori/shop/fukuoka-brandshop/", review: "/review/nanboya/" },
+      { shop: "なんぼや 福岡西新店", address: "福岡市早良区西新4-1-1 PRALIVA 2F", access: "地下鉄空港線 西新駅直結", hours: "10:00〜19:00・定休日なし（施設に準ずる）", source: "なんぼや 福岡西新店", sourceUrl: "https://nanboya.com/kottou-kaitori/shop/fukuoka-nishijin-brandshop/", review: "/review/nanboya/" },
+      { shop: "緑和堂 福岡支店", address: "福岡市南区清水3丁目20-27", access: "西鉄天神大牟田線 高宮駅から徒歩10分（駐車場2台分）", hours: "11:00〜18:30・水曜定休", source: "緑和堂 店舗一覧", sourceUrl: "https://www.ryokuwado.com/shop-list/", review: "/review/ryokuwado/" },
+    ],
+    note: "※ 所在地・営業時間は各社の公式サイトの店舗ページで2026年12月7日に確認した内容です。臨時休業や予約制の場合があるため、来店前に各社の公式サイトでご確認ください。本郷美術骨董館は、下の「買取業者の対応エリアと買取方法」の一覧（2026年11月5日確認）には含めていません。業者の詳細は業者レビューをご覧ください。",
   },
 };
 
@@ -364,7 +393,7 @@ export default async function AreaPage({ params }: Props) {
     "headline": `${area.fullName}の骨董品買取おすすめ業者`,
     "description": `${area.fullName}で骨董品を売却する際の業者選びについて、${area.fullName}対応の買取業者を比較しています。`,
     "datePublished": "2026-05-23T00:00:00+09:00",
-    "dateModified": "2026-06-20T00:00:00+09:00",
+    "dateModified": `${areaMetaOverride[slug]?.dateModified ?? "2026-06-20"}T00:00:00+09:00`,
     "author": { "@type": "Organization", "name": "骨董品買取びより", "url": `${SITE_URL}/about/` },
     "publisher": { "@type": "Organization", "name": "骨董品買取びより", "url": SITE_URL },
     "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
@@ -391,7 +420,9 @@ export default async function AreaPage({ params }: Props) {
     { q: `${area.fullName}で骨董品を売るならどこがおすすめ？`, a: `${area.fullName}に対応する買取業者の複数に査定を依頼し、最も高い金額を提示した業者に売却するのが基本です。${bestCompanies.length > 0 ? `当サイトでは、${bestNames}を含む業者の対応エリア・買取方法を掲載しています。` : ""}出張・宅配・店頭から、ご都合に合う方法をお選びください。` },
     { q: `${area.fullName}は出張買取に対応していますか？`, a: `出張買取の対応エリアは業者ごとに異なります。このページの業者一覧の「対応エリア」欄と各社の公式サイトで、${area.fullName}が対象かどうかと出張費の有無をご確認ください。` },
     { q: `${area.fullName}で査定だけ受けることはできますか？`, a: `査定だけの依頼を受け付けるかどうか、査定料やキャンセル料がかかるかどうかは、業者ごとに異なります。申し込みの前に、各社の公式サイトでご確認ください。` },
+    ...(areaShops[slug] ? [{ q: `${area.name}市内で骨董品を持ち込める店はどこですか？`, a: `当サイトが各社の公式サイトで確認した範囲（${areaShops[slug].checkedOn}）では、${areaShops[slug].rows.map((r) => `${r.shop}（${r.address.replace(/^福岡市/, "")}）`).join("、")}の${areaShops[slug].rows.length}か所です。営業時間や予約の要否は店舗ごとに異なるため、来店前に各社の公式サイトでご確認ください。` }] : []),
   ];
+  const shops = areaShops[slug];
   const areaFaqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -410,7 +441,7 @@ export default async function AreaPage({ params }: Props) {
         <section className="bg-[#3B2416] text-white">
           <div className="max-w-6xl mx-auto px-4 py-10 md:py-14">
             <h1 className="font-serif-jp text-2xl md:text-4xl font-bold mb-6 leading-tight">
-              {area.fullName}の骨董品買取
+              {areaMetaOverride[slug]?.h1 ?? `${area.fullName}の骨董品買取`}
             </h1>
             <p className="text-lg md:text-xl text-amber-100 max-w-3xl leading-relaxed">
               {area.fullName}に対応する買取業者を比較しています。骨董品・美術品（絵画・掛軸・茶道具・陶磁器・刀剣など）の売却にご活用ください。
@@ -437,6 +468,38 @@ export default async function AreaPage({ params }: Props) {
             </div>
           </div>
         </section>
+
+        {shops && (
+          <section className="pt-10 md:pt-14">
+            <div className="max-w-4xl mx-auto px-4">
+              <h2 className="font-serif-jp text-xl md:text-2xl font-bold text-[#2C1810] mb-3">{area.fullName}で骨董品を持ち込める店舗（{shops.rows.length}か所・{shops.checkedOn}確認）</h2>
+              <p className="text-[#5C4A3A] leading-relaxed text-sm md:text-base mb-4">{shops.lead}</p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse bg-white">
+                  <thead>
+                    <tr className="bg-[#F5ECD7] text-[#2C1810]">
+                      <th className="text-left font-bold p-3 border border-[#E0D5C8]">店舗</th>
+                      <th className="text-left font-bold p-3 border border-[#E0D5C8]">所在地・最寄り</th>
+                      <th className="text-left font-bold p-3 border border-[#E0D5C8]">営業時間</th>
+                      <th className="text-left font-bold p-3 border border-[#E0D5C8]">出典</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {shops.rows.map((r) => (
+                      <tr key={r.shop} className="text-[#5C4A3A] align-top">
+                        <td className="p-3 border border-[#E0D5C8] font-bold text-[#2C1810]">{r.review ? <Link href={r.review} className="text-[#8B4513] hover:underline">{r.shop}</Link> : r.shop}</td>
+                        <td className="p-3 border border-[#E0D5C8]">{r.address}<br /><span className="text-xs text-[#8B7D72]">{r.access}</span></td>
+                        <td className="p-3 border border-[#E0D5C8]">{r.hours}</td>
+                        <td className="p-3 border border-[#E0D5C8]"><a href={r.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-[#8B4513] underline text-xs">{r.source}</a></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-[#8B7D72] mt-3 leading-relaxed">{shops.note}</p>
+            </div>
+          </section>
+        )}
 
         {/* Intro */}
         <section className="py-10 md:py-14">
