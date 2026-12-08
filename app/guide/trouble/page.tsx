@@ -6,39 +6,51 @@ import RelatedGuides from "@/app/components/RelatedGuides";
 import companies from "@/data/companies.json";
 
 export const metadata: Metadata = {
-  title: "骨董品買取のトラブル事例と対策｜売却前に確認すべき注意点｜骨董品買取びより",
-  description: "骨董品買取で起こりやすいトラブルの事例5つと、具体的な対策をご説明します。押し買い、不当な安値での買取、キャンセルの拒否など、事前に確認すべき注意点を掲載しています。",
+  title: "骨董品買取業者の注意点｜依頼前に確認する7項目と、訪問購入のルール（クーリング・オフ8日・引渡しの拒否）【2026年12月】｜骨董品買取びより",
+  description: "骨董品の買取業者に依頼する前の注意点を7項目にまとめました。古物商許可番号の表示、訪問購入で業者が守るルール（書面の交付・クーリング・オフ8日・期間中の引渡しの拒否）、費用とキャンセル、複数社の比較を、国民生活センターと警察の公開資料にもとづいてご説明します（2026年12月8日確認）。",
   alternates: { canonical: "/guide/trouble" },
 };
+
+// 依頼前の注意点（出典：国民生活センター「訪問購入」2026/7/31更新・同 2023/9/27 公表資料、長野県警察「ホームページを利用した古物取引について」。2026/12/8 確認）
+const checklist = [
+  ["古物商許可番号", "ホームページで古物の取引をする古物商は、氏名又は名称・許可をした公安委員会の名称・許可証の番号を表示しなければなりません（古物営業法第12条第2項）。表示がない業者は避けてください", "長野県警察"],
+  ["業者の名称と買い取る品目", "出張買取を頼む前に、業者の名称と、買い取ってもらう品物の対象を確認します。名称や品目を告げずに来訪の承諾を求める業者には応じないでください", "国民生活センター"],
+  ["突然の訪問・電話", "電話で来訪を求められても安易に承諾せず、突然訪問してきた業者は家に入れないでください", "国民生活センター"],
+  ["売るつもりのない品物", "承諾していない貴金属などの売却を迫られたら、見せずにきっぱり断ります", "国民生活センター"],
+  ["書面の内容", "訪問購入では、物品名や価格を具体的に書いた書面を受け取り、内容を確認します", "国民生活センター"],
+  ["クーリング・オフと引渡し", "書面を受け取った日から8日間はクーリング・オフができ、その期間中は品物の引渡しを拒めます", "国民生活センター"],
+  ["費用・キャンセルと複数社の比較", "査定料・出張費・キャンセル料の有無を事前に確認し、高額になりそうな品物は複数の業者に査定を依頼します", "当サイトのまとめ"],
+];
+const soudan = [["2023年度", "8,623件"], ["2024年度", "7,909件"], ["2025年度", "7,523件"], ["2026年度（5月31日まで）", "826件（前年同期 823件）"]];
 
 const troubles = [
   {
     title: "押し買い（訪問購入のトラブル）",
-    case: "突然自宅を訪問した業者から「今すぐ売らないと値下がりする」と強い口調で迫られ、納得できない金額で売却した事例です。後日クーリングオフを申し出たところ、「骨董品は対象外」と拒否されました。",
-    solution: "訪問購入にも、クーリングオフ制度が適用されます（契約書面の受領日から8日以内）。突然の訪問には応じず、ご自身から依頼した業者とのみ取引してください。当サイトで紹介している3社は、いずれも利用者から依頼があった場合にのみ対応する業者です。",
+    case: "「不用品を買い取る」と電話があり来訪を承諾したところ、来訪した担当者から売るつもりのない貴金属を出すよう求められ、強引に買い取られたという相談が、国民生活センターに寄せられています（国民生活センター「訪問購入」2026年7月31日更新）。",
+    solution: "訪問購入には、クーリング・オフが適用されます（契約書面を受け取った日から8日間）。この期間中は、業者への品物の引渡しを拒むことができます。突然の訪問には応じず、ご自身から依頼した業者とのみ取引してください。",
     prevention: "ご自身から依頼していない業者の訪問には応じない",
   },
   {
     title: "不当な安値での買取",
-    case: "「この掛軸は偽物の可能性が高いため、1万円が上限」と言われて売却した事例です。後日、同じ掛軸がその業者のサイトで50万円で販売されていることが判明しました。",
+    case: "1社だけに査定を依頼し、「偽物の可能性が高い」などの説明を受けて、その場で安い金額で売却してしまうケースです。後から、ほかの業者では評価が付く品物だったとわかることがあります。",
     solution: "1社だけの査定で売却すると、このようなおそれがあります。必ず複数の業者に査定を依頼し、相場を確認してから売却してください。ヒカカク！で一括査定を利用すれば、複数の業者の査定額を比較でき、適正価格での売却につながります。",
     prevention: "3社以上に査定を依頼し、見積もりを比較する",
   },
   {
     title: "査定後のキャンセルの拒否・違約金の請求",
-    case: "出張買取で査定を依頼したものの、提示された金額に納得できずキャンセルを申し出たところ、出張費5,000円を請求された事例です。",
-    solution: "査定の前に、「査定費用・出張費用は無料か」「キャンセル時の費用は発生するか」を必ずご確認ください。当サイトで紹介している3社は、いずれも査定・出張費用が無料で、キャンセルも無料です。",
+    case: "出張買取で査定を依頼し、提示された金額に納得できずに断ったところ、出張費やキャンセル料を求められるケースです。",
+    solution: "査定の前に、「査定費用・出張費用は無料か」「キャンセル時の費用は発生するか」を必ずご確認ください。条件は業者ごとに異なるため、各社の公式サイトと、当サイトの業者別ページで確認してください。",
     prevention: "査定前に費用とキャンセルポリシーを書面で確認する",
   },
   {
     title: "品物の破損・紛失",
-    case: "宅配買取で送った茶碗が配送中に破損した事例です。業者に補償を求めたものの、「配送中の破損は免責」と規約に記載されていたため、補償を受けられませんでした。",
+    case: "宅配買取で送った陶磁器が配送中に破損し、規約で配送中の破損が補償の対象外とされていたため、補償を受けられないケースです。",
     solution: "宅配買取を利用する場合は、配送中の破損に対する補償制度を事前にご確認ください。壊れやすい骨董品は、出張買取を選ぶほうが安全です。ウリエルの出張買取であれば、自宅で査定が完結するため、配送による破損のおそれがありません。",
     prevention: "壊れやすい品物は出張買取を選び、宅配の場合は補償内容を確認する",
   },
   {
     title: "誤った鑑定結果による減額",
-    case: "茶道具を査定に出したところ、作家の銘が偽物と判断されたとして低額の査定となった事例です。別の業者に持ち込んだところ真作と判定され、10倍以上の査定額が付きました。",
+    case: "茶道具の作家の銘が本物ではないと判断されて低い査定額になったものの、別の業者では真作と判断され、査定額が大きく変わるケースです。",
     solution: "骨董品の鑑定には高度な専門知識が必要で、業者によって判断が異なる場合があります。1社の鑑定結果だけで判断せず、必ず複数の専門業者に査定を依頼してください。特に高額が見込まれる品物は、専門性の高い業者を選ぶことが重要です。",
     prevention: "鑑定結果に疑問がある場合は、別の専門業者にも査定を依頼する",
   },
@@ -50,7 +62,7 @@ export default function TroublePage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品買取のトラブル事例と対処法\",\"item\":\"https://kottokaitori-biyori.com/guide/trouble/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品買取のトラブル事例と対処法\",\"description\":\"骨董品買取のトラブル事例と対処法 を専門家視点で解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-05-23T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/trouble/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品買取のトラブル事例と対処法\",\"description\":\"骨董品買取のトラブル事例と対処法 を専門家視点で解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-08T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/trouble/\"}}" }} />
     <div className="flex flex-col min-h-screen bg-[#FAF7F2]">
       <SiteHeader />
       <main className="flex-1">
@@ -61,7 +73,7 @@ export default function TroublePage() {
               骨董品買取のトラブル事例と対策
             </h1>
             <p className="text-lg md:text-xl text-amber-100 max-w-3xl leading-relaxed">
-              事前の確認で防げる、よくあるトラブル5つと具体的な対処法
+              業者に依頼する前の注意点7項目と、よくあるトラブル5つの対処法
             </p>
           </div>
         </section>
@@ -73,9 +85,68 @@ export default function TroublePage() {
             <div className="bg-[#FAF7F2] border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-8">
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">骨董品買取のトラブルを防ぐために、押さえておきたい点は次のとおりです。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
-                よくあるトラブルは、「押し買い」「不当な安値での買取」「キャンセルの拒否・違約金の請求」「配送中の破損」「誤った鑑定結果による減額」の5つです。防止のための原則は、3社以上からの見積もりの取得、費用とキャンセル規定の事前確認、信頼できる業者の選定の3つです。訪問購入には、契約書面の受領日から8日以内のクーリングオフが適用されます。ご自身から依頼していない業者の突然の訪問には応じないでください。
+                骨董品の買取業者に依頼する前に確認したいのは、①古物商許可番号の表示、②費用とキャンセルの条件、③複数社の査定額の比較の3点です。自宅に来てもらう出張買取（訪問購入）では、業者は名称と買い取る品目を告げ、品名と価格を書いた書面を渡す必要があります。書面を受け取った日から8日間はクーリング・オフができ、その間は品物の引渡しを拒めます。突然訪問してきた業者は家に入れず、売るつもりのない品物は見せないでください（国民生活センター・2026年12月8日確認）。
               </p>
             </div>
+            <section className="bg-white rounded border border-[#E0D5C8] p-6 md:p-8 mb-8">
+              <h2 className="font-serif-jp text-xl md:text-2xl font-bold text-[#2C1810] mb-3">骨董品の買取業者に依頼する前の注意点7項目</h2>
+              <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed mb-4">
+                国民生活センターの注意喚起と、古物営業法にもとづく表示の決まりから、依頼の前に確認する点をまとめました（2026年12月8日確認）。
+              </p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse">
+                  <caption className="text-left text-xs text-[#8B7D72] mb-2">買取業者に依頼する前の注意点（2026年12月8日確認）</caption>
+                  <thead>
+                    <tr className="bg-[#F5ECD7] text-[#2C1810]">
+                      <th className="p-3 text-left border border-[#E0D5C8]">確認する点</th>
+                      <th className="p-3 text-left border border-[#E0D5C8]">内容</th>
+                      <th className="p-3 text-left border border-[#E0D5C8] whitespace-nowrap">出典</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {checklist.map(([k, v, src], i) => (
+                      <tr key={i} className="align-top">
+                        <td className="p-3 border border-[#E0D5C8] font-bold text-[#2C1810] whitespace-nowrap">{i + 1}. {k}</td>
+                        <td className="p-3 border border-[#E0D5C8] text-[#5C4A3A] leading-relaxed">{v}</td>
+                        <td className="p-3 border border-[#E0D5C8] text-[#8B7D72] text-xs">{src}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <h3 className="font-bold text-[#2C1810] mt-6 mb-2">訪問購入の相談件数（国民生活センター）</h3>
+              <p className="text-sm text-[#5C4A3A] leading-relaxed mb-3">
+                「不用品や和服の買い取りのはずが貴金属を買い取られた」といった訪問購入の相談が、毎年7,000件以上寄せられています。
+              </p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse max-w-md">
+                  <caption className="text-left text-xs text-[#8B7D72] mb-2">PIO-NETに登録された訪問購入の相談件数</caption>
+                  <thead>
+                    <tr className="bg-[#F5ECD7] text-[#2C1810]">
+                      <th className="p-2 text-left border border-[#E0D5C8]">年度</th>
+                      <th className="p-2 text-left border border-[#E0D5C8]">相談件数</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {soudan.map(([y, n]) => (
+                      <tr key={y}>
+                        <td className="p-2 border border-[#E0D5C8]">{y}</td>
+                        <td className="p-2 border border-[#E0D5C8]">{n}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-[#8B7D72] leading-relaxed mt-4">
+                出典：
+                <a href="https://www.kokusen.go.jp/soudan_topics/data/doorstep_purchase.html" target="_blank" rel="noopener noreferrer" className="underline">国民生活センター「訪問購入」</a>
+                （2026年7月31日更新。相談件数は2026年5月31日現在、消費生活センター等からの経由相談を含まない）、
+                <a href="https://www.kokusen.go.jp/news/data/n-20230927_1.html" target="_blank" rel="noopener noreferrer" className="underline">国民生活センター「不用なお皿の買い取りのはずが、大切な貴金属も強引に買い取られた！」</a>
+                （2023年9月27日）、
+                <a href="https://www.pref.nagano.lg.jp/police/shinsei/seian/seianki/hpkobutsu.html" target="_blank" rel="noopener noreferrer" className="underline">長野県警察「ホームページを利用した古物取引について」</a>
+                。いずれも2026年12月8日確認。困ったときは消費者ホットライン「188」に相談できます。
+              </p>
+            </section>
             {troubles.map((trouble, idx) => (
               <article key={idx} className="bg-white rounded overflow-hidden border border-[#E0D5C8]">
                 <div className="p-6 md:p-8">
@@ -89,7 +160,7 @@ export default function TroublePage() {
                   </div>
 
                   <div className="bg-red-50 rounded p-5 mb-4 border border-red-200">
-                    <h3 className="font-bold text-red-800 mb-2 text-sm">トラブル事例</h3>
+                    <h3 className="font-bold text-red-800 mb-2 text-sm">起こりやすいケース</h3>
                     <p className="text-sm text-[#2C1810] leading-relaxed">{trouble.case}</p>
                   </div>
 
@@ -136,7 +207,7 @@ export default function TroublePage() {
                 <div className="w-8 h-8 shrink-0 rounded-sm bg-[#8B4513] text-white flex items-center justify-center font-bold text-sm">3</div>
                 <div>
                   <h3 className="font-bold text-[#2C1810] mb-1">信頼できる業者を選ぶ</h3>
-                  <p className="text-sm text-[#5C4A3A]">口コミ・評判を確認し、買取実績を公開している業者を選んでください。当サイトでは3社を紹介しています。</p>
+                  <p className="text-sm text-[#5C4A3A]">古物商許可番号の表示、口コミ・評判、買取実績の公開の有無を確認して選んでください。</p>
                 </div>
               </div>
             </div>
@@ -148,9 +219,9 @@ export default function TroublePage() {
           <div className="max-w-5xl mx-auto px-4">
             <div className="mb-8 pb-3 border-b border-[#2C1810]/70">
               <h2 className="font-serif-jp text-2xl md:text-3xl font-bold text-[#2C1810]">
-                おすすめの買取業者3社
+                当サイトで調べた骨董品買取業者
               </h2>
-              <p className="text-[#5C4A3A] mt-2">査定・出張費用が無料で、キャンセルも無料の業者です</p>
+              <p className="text-[#5C4A3A] mt-2">査定・出張・キャンセルの費用は業者ごとに異なります。各社の条件は公式サイトでご確認ください</p>
             </div>
             <div className="space-y-6">
               {companies.map((company) => (

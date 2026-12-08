@@ -5,9 +5,9 @@ import RelatedGuides from "@/app/components/RelatedGuides";
 
 export const metadata = {
   alternates: { canonical: "/learn/what-is-kottouhin/" },
-  title: "骨董品とは｜定義・歴史・分類の解説【基礎知識】",
+  title: "骨董（骨董品）とは｜意味と「製作後100年」の基準（関税率表）、古物との関係、分類・価値の決まり方",
   description:
-    "骨董品の定義、歴史、分類をご説明します。掛軸・陶磁器・茶道具・刀剣など品目別の特徴と、骨董品の価値を決める5つの要素を掲載しています。",
+    "骨董（こっとう）・骨董品とは何かを、実行関税率表の「製作後100年を超えたもの」という基準、古物営業法上の扱い、アンティーク・古美術品との違いとあわせてご説明します。掛軸・陶磁器・茶道具・刀剣など品目別の特徴と、価値を決める5つの要素も掲載しています。",
 };
 
 export default function WhatIsKottouhinPage() {
@@ -16,7 +16,7 @@ export default function WhatIsKottouhinPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品とは？定義・歴史・分類の完全ガイド\",\"item\":\"https://kottokaitori-biyori.com/learn/what-is-kottouhin/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品とは？定義・歴史・分類の完全ガイド\",\"description\":\"骨董品とは？定義・歴史・分類の完全ガイド を専門家視点で解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-05-23T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/what-is-kottouhin/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品とは？定義・歴史・分類の完全ガイド\",\"description\":\"骨董品とは？定義・歴史・分類の完全ガイド を専門家視点で解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-08T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/what-is-kottouhin/\"}}" }} />
     <div className="flex flex-col min-h-screen bg-[#FAF7F2]">
       <SiteHeader />
 
@@ -52,7 +52,7 @@ export default function WhatIsKottouhinPage() {
             <div className="bg-[#FAF7F2] border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-8">
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">骨董品の定義と、価値を決める要素は次のとおりです。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
-                骨董品とは、一般的に製造から100年以上経過した美術品・工芸品・装飾品を指します。100年という基準は輸入関税の品目分類でも使われており、日本の実行関税率表では第97.06項の「こつとう」を「製作後100年を超えたものに限る」としています。日本には明確に定義する法律はなく、古物営業法の「古物」として扱われます。実務上は江戸〜明治以前の品が中心ですが、昭和期の品でも希少性の高いものは骨董品として流通しています。価値は「作家・時代・希少性・保存状態・来歴」の5つの要素で決まります。
+                骨董（こっとう）・骨董品とは、一般的に製造から100年以上経過した美術品・工芸品・装飾品を指します。100年という基準は輸入関税の品目分類でも使われており、日本の実行関税率表では第97.06項の「こつとう」を「製作後100年を超えたものに限る」としています。日本には明確に定義する法律はなく、古物営業法の「古物」として扱われます。実務上は江戸〜明治以前の品が中心ですが、昭和期の品でも希少性の高いものは骨董品として流通しています。価値は「作家・時代・希少性・保存状態・来歴」の5つの要素で決まります。
               </p>
             </div>
             <div className="bg-white rounded border border-[#E0D5C8] p-6 md:p-8">
