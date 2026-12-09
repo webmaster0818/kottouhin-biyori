@@ -93,7 +93,7 @@ txt = f"""# 骨董品買取びより
 
 ## 最終更新
 
-{db['generatedAt']}（相場データベースの月次更新に連動）
+{db['generatedAt']}（相場データベースの最終更新日）
 """
 
 out = ROOT / "public" / "llms.txt"
