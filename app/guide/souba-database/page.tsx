@@ -8,7 +8,7 @@ const SITE_URL = "https://kottokaitori-biyori.com";
 export const metadata = {
   alternates: { canonical: "/guide/souba-database/" },
   title: `骨董品・絵画の落札価格データベース2026｜${db.artistTotal}作家・${db.resultTotal}件の公開オークション実績の独自集計（絵画の中央値・作家別の最高額）`,
-  description: `国内外の公開オークションの落札結果（シンワオークション・古裂會・Christie's・Bonhams等）を当編集部が一次確認し、${db.artistTotal}作家・${db.resultTotal}件を独自に集計した骨董品の落札相場データベースです。ジャンル別の最高額・中央値、円建て落札額の上位20件、海外オークションの主な実績を毎月更新しています。`,
+  description: `国内外の公開オークションの落札結果（シンワオークション・古裂會・Christie's・Bonhams等）を一次確認し、${db.artistTotal}作家・${db.resultTotal}件を独自に集計した骨董品の落札相場データベースです。ジャンル別の最高額・中央値、円建て落札額の上位20件、海外の主な実績を掲載しています（${db.generatedAt}更新）。`,
 };
 
 const breadcrumbLd = {
@@ -78,7 +78,7 @@ export default function SoubaDatabasePage() {
               </h1>
               <p className="text-lg text-amber-100 max-w-2xl mx-auto leading-relaxed">
                 国内外の公開オークションの落札結果を当編集部が一次確認し、独自に集計しています。<br className="hidden md:inline" />
-                実際の取引にもとづく相場を、出典を明記して毎月更新しています。
+                実際の取引にもとづく相場を、出典を明記して掲載しています。
               </p>
               <div className="flex flex-wrap justify-center gap-4 mt-8">
                 {[
