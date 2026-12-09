@@ -7,7 +7,7 @@ const SITE_URL = "https://kottokaitori-biyori.com";
 
 export const metadata = {
   alternates: { canonical: "/guide/souba-database/" },
-  title: `骨董品 落札相場データベース2026｜${db.artistTotal}作家・${db.resultTotal}件の公開オークション実績の独自集計`,
+  title: `骨董品・絵画の落札価格データベース2026｜${db.artistTotal}作家・${db.resultTotal}件の公開オークション実績の独自集計（絵画の中央値・作家別の最高額）`,
   description: `国内外の公開オークションの落札結果（シンワオークション・古裂會・Christie's・Bonhams等）を当編集部が一次確認し、${db.artistTotal}作家・${db.resultTotal}件を独自に集計した骨董品の落札相場データベースです。ジャンル別の最高額・中央値、円建て落札額の上位20件、海外オークションの主な実績を毎月更新しています。`,
 };
 
@@ -36,11 +36,19 @@ const articleLd = {
   headline: "骨董品 落札相場データベース2026",
   description: `公開オークション実績${db.resultTotal}件の独自集計。ジャンル別相場とTOP20ランキング。`,
   datePublished: "2026-07-03T00:00:00+09:00",
-  dateModified: "2026-07-03T00:00:00+09:00",
+  dateModified: "2026-12-09T00:00:00+09:00",
   author: { "@type": "Organization", name: "骨董品買取びより", url: `${SITE_URL}/about/` },
   publisher: { "@type": "Organization", name: "骨董品買取びより", url: SITE_URL },
   mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/guide/souba-database/` },
 };
+
+const paintingStat = db.stats.find((s) => s.category === "絵画");
+const ceramicStat = db.stats.find((s) => s.category === "陶磁器");
+const paintingArtists = db.artists.filter((a) => a.category === "絵画");
+const paintingTop = paintingArtists
+  .filter((a) => typeof a.topJpy === "number")
+  .sort((a, b) => (b.topJpy as number) - (a.topJpy as number))
+  .slice(0, 12);
 
 export default function SoubaDatabasePage() {
   return (
@@ -131,6 +139,44 @@ export default function SoubaDatabasePage() {
                   </tbody>
                 </table>
               </div>
+            </div>
+          </section>
+
+          {/* 絵画の価格（作家別の最高額） */}
+          <section className="pb-12">
+            <div className="max-w-5xl mx-auto px-4">
+              <h2 className="font-serif-jp text-2xl font-bold text-[#2C1810] mb-2">絵画の落札価格：中央値と作家別の最高額</h2>
+              <p className="text-sm text-[#5C4A3A] mb-3">
+                当データベースに収録した絵画（日本画・洋画）の円建て落札実績は{paintingStat?.resultCount}件で、中央値は{paintingStat?.median}、最高額は{paintingStat?.max}です。同じ集計で陶磁器の中央値は{ceramicStat?.median}で、絵画は陶磁器より中央値が高い一方、作家と作品によって金額の幅が大きいことがわかります。
+              </p>
+              <p className="text-sm text-[#5C4A3A] mb-6">
+                次の表は、絵画の作家{paintingArtists.length}名のうち、円建ての最高額が高い順に{paintingTop.length}名を並べたものです。件数は外貨建ての実績を含む収録件数で、金額の注記（手数料込みか、公表値か）は収録時の表記のままです。
+              </p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse bg-white border border-[#E0D5C8]">
+                  <thead className="bg-[#8B4513] text-white">
+                    <tr>
+                      <th className="px-3 py-3 text-left">作家</th>
+                      <th className="px-3 py-3 text-right">収録件数</th>
+                      <th className="px-3 py-3 text-left">最高額の作品</th>
+                      <th className="px-3 py-3 text-right">最高額</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {paintingTop.map((a, i) => (
+                      <tr key={a.slug} className={`border-b border-[#E0D5C8] ${i % 2 ? "bg-[#FAF7F2]" : "bg-white"}`}>
+                        <td className="px-3 py-3 font-bold">
+                          <Link href={`/artist/${a.slug}/`} className="text-[#2C1810] underline hover:text-[#8B4513]">{a.name}</Link>
+                        </td>
+                        <td className="px-3 py-3 text-right">{a.count}件</td>
+                        <td className="px-3 py-3 text-[#5C4A3A]">{a.topTitle}</td>
+                        <td className="px-3 py-3 text-right font-bold text-[#8B4513]">{a.topHammer}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-[#8B7D72] mt-3">※落札額は公開オークションの結果で、買取価格ではありません。出典URLは各作家ページの実績表をご覧ください。</p>
             </div>
           </section>
 

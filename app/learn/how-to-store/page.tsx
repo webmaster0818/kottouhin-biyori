@@ -4,9 +4,9 @@ import SiteFooter from "@/app/components/SiteFooter";
 
 export const metadata = {
   alternates: { canonical: "/learn/how-to-store/" },
-  title: "骨董品の保管方法・手入れの方法【2026年版】品目別の温度・湿度の早見表",
+  title: "骨董品の保管方法・手入れの方法｜品目別の温度・湿度の早見表と、文化庁が示す温度22℃・湿度55%の目安【2026年版】",
   description:
-    "骨董品の適切な保管方法を、品目別にご説明します。掛軸・陶磁器・茶道具・絵画・刀剣・着物・古銭・漆器の適切な湿度と温度の早見表、季節別の保管カレンダー、避けるべき行為、桐箱などの保管用品を掲載しています。保存状態は、査定額を大きく左右します。",
+    "骨董品の適切な保管方法を、品目別にご説明します。掛軸・陶磁器・茶道具・絵画・刀剣・着物・古銭・漆器の適切な湿度と温度の早見表、季節別の保管カレンダー、避けるべき行為、桐箱などの保管用品に加え、文化庁の取扱要項が示す温度・湿度・照度の目安も掲載しています。",
 };
 
 export default function HowToStorePage() {
@@ -15,7 +15,7 @@ export default function HowToStorePage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品の保管・お手入れ完全ガイド\",\"item\":\"https://kottokaitori-biyori.com/learn/how-to-store/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の保管方法・お手入れ完全ガイド\",\"description\":\"骨董品の保管方法を品目別に解説。理想湿度・温度の早見表つき\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-07-02T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/how-to-store/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の保管方法・お手入れ完全ガイド\",\"description\":\"骨董品の保管方法を品目別に解説。理想湿度・温度の早見表つき\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-09T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/how-to-store/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2: FAQPage */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
@@ -91,6 +91,29 @@ export default function HowToStorePage() {
             <p className="text-xs text-[#8B7D72] mt-4 text-center">
               ※ 上記は一般的な目安です。希少品・高額品については、専門家にご相談ください。以下で、品目ごとの手順をご説明します。
             </p>
+            <div className="mt-6 bg-white rounded border border-[#E0D5C8] p-5">
+              <h3 className="font-bold text-[#2C1810] mb-2">参考：文化庁が国宝・重要文化財の公開について示している温度・湿度・明るさの目安</h3>
+              <p className="text-sm text-[#5C4A3A] mb-3">
+                文化庁の「国宝・重要文化財の公開に関する取扱要項」（平成8年文化庁長官裁定・平成30年1月29日改訂）は、博物館などで重要文化財等を展示するときの環境として、次の目安を示しています。家庭での保管にそのまま当てはまる基準ではありませんが、温度・湿度を一定に保つことと、明るすぎる場所を避けることの参考になります（2026年12月9日確認）。
+              </p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse border border-[#E0D5C8]">
+                  <thead className="bg-[#FAF7F2]">
+                    <tr><th className="px-3 py-2 text-left border-b border-[#E0D5C8]">項目</th><th className="px-3 py-2 text-left border-b border-[#E0D5C8]">要項の記載（展示ケース内）</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-2 font-bold">温度</td><td className="px-3 py-2">摂氏22度±1度。季節によって緩やかな変動はあってもよいとされています</td></tr>
+                    <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-2 font-bold">相対湿度</td><td className="px-3 py-2">55%±5%を目安に、年間を通じて一定に維持</td></tr>
+                    <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-2 font-bold">金属製品</td><td className="px-3 py-2">相対湿度50%以下</td></tr>
+                    <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-2 font-bold">近代の洋紙の文書・図面・写真など</td><td className="px-3 py-2">相対湿度50〜55%程度</td></tr>
+                    <tr><td className="px-3 py-2 font-bold">照度</td><td className="px-3 py-2">原則150ルクス以下。直射日光が入る場所など、明るすぎる場所での公開を避ける</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-[#8B7D72] mt-3">
+                出典：<a href="https://www.bunka.go.jp/seisaku/bunkazai/hokoku/1401204.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#8B4513]">文化庁「国宝・重要文化財の公開に関する取扱要項の改訂について（通知）」</a>（要項本文 5（2）（4）・2026年12月9日確認）
+              </p>
+            </div>
           </div>
         </section>
 
