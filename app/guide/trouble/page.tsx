@@ -32,27 +32,21 @@ const troubles = [
   },
   {
     title: "不当な安値での買取",
-    case: "1社だけに査定を依頼し、「偽物の可能性が高い」などの説明を受けて、その場で安い金額で売却してしまうケースです。後から、ほかの業者では評価が付く品物だったとわかることがあります。",
+    case: "ダイニングセットを売るつもりでインターネットで探した買取業者に「金の物はないか」と聞かれ、金のネックレスを売ったが、買取金額が安すぎると思う、という相談が国民生活センターに寄せられています（国民生活センター「訪問購入」最近の事例、2026年7月31日更新・2026年12月9日確認）。",
     solution: "1社だけの査定で売却すると、このようなおそれがあります。必ず複数の業者に査定を依頼し、相場を確認してから売却してください。ヒカカク！で一括査定を利用すれば、複数の業者の査定額を比較でき、適正価格での売却につながります。",
     prevention: "3社以上に査定を依頼し、見積もりを比較する",
   },
   {
-    title: "査定後のキャンセルの拒否・違約金の請求",
-    case: "出張買取で査定を依頼し、提示された金額に納得できずに断ったところ、出張費やキャンセル料を求められるケースです。",
+    title: "査定後の返却・キャンセルにかかる費用",
+    case: "宅配買取で、査定結果が安かったので返却を依頼したら送料の負担を求められた、商品の「返送」にも「処分」にも費用を請求する取引条件と言われた、という相談が国民生活センターに寄せられています（国民生活センター「宅配買い取りサービスのトラブルが増加しています！」2017年11月9日公表の事例5・6、2026年12月9日確認）。",
     solution: "査定の前に、「査定費用・出張費用は無料か」「キャンセル時の費用は発生するか」を必ずご確認ください。条件は業者ごとに異なるため、各社の公式サイトと、当サイトの業者別ページで確認してください。",
     prevention: "査定前に費用とキャンセルポリシーを書面で確認する",
   },
   {
     title: "品物の破損・紛失",
-    case: "宅配買取で送った陶磁器が配送中に破損し、規約で配送中の破損が補償の対象外とされていたため、補償を受けられないケースです。",
+    case: "宅配買取で、返送を依頼した商品を紛失され、「規約により当社の販売額で補償する」と言われたという相談が、国民生活センターに寄せられています。同センターは、商品の紛失や汚れなど、送付や宅配の過程でトラブルが発生していると指摘しています（国民生活センター「宅配買い取りサービスのトラブルが増加しています！」2017年11月9日公表の事例7、2026年12月9日確認）。",
     solution: "宅配買取を利用する場合は、配送中の破損に対する補償制度を事前にご確認ください。壊れやすい骨董品は、出張買取を選ぶほうが安全です。ウリエルの出張買取であれば、自宅で査定が完結するため、配送による破損のおそれがありません。",
     prevention: "壊れやすい品物は出張買取を選び、宅配の場合は補償内容を確認する",
-  },
-  {
-    title: "誤った鑑定結果による減額",
-    case: "茶道具の作家の銘が本物ではないと判断されて低い査定額になったものの、別の業者では真作と判断され、査定額が大きく変わるケースです。",
-    solution: "骨董品の鑑定には高度な専門知識が必要で、業者によって判断が異なる場合があります。1社の鑑定結果だけで判断せず、必ず複数の専門業者に査定を依頼してください。特に高額が見込まれる品物は、専門性の高い業者を選ぶことが重要です。",
-    prevention: "鑑定結果に疑問がある場合は、別の専門業者にも査定を依頼する",
   },
 ];
 
@@ -62,7 +56,7 @@ export default function TroublePage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品買取のトラブル事例と対処法\",\"item\":\"https://kottokaitori-biyori.com/guide/trouble/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品買取のトラブル事例と対処法\",\"description\":\"骨董品買取のトラブル事例と対処法 を専門家視点で解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-08T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/trouble/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品買取のトラブル事例と対処法\",\"description\":\"骨董品買取のトラブル事例と対処法 を専門家視点で解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-09T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/trouble/\"}}" }} />
     <div className="flex flex-col min-h-screen bg-[#FAF7F2]">
       <SiteHeader />
       <main className="flex-1">
@@ -73,7 +67,7 @@ export default function TroublePage() {
               骨董品買取のトラブル事例と対策
             </h1>
             <p className="text-lg md:text-xl text-amber-100 max-w-3xl leading-relaxed">
-              業者に依頼する前の注意点7項目と、よくあるトラブル5つの対処法
+              業者に依頼する前の注意点7項目と、国民生活センターに寄せられたトラブル4つの対処法
             </p>
           </div>
         </section>
@@ -140,11 +134,13 @@ export default function TroublePage() {
               <p className="text-xs text-[#8B7D72] leading-relaxed mt-4">
                 出典：
                 <a href="https://www.kokusen.go.jp/soudan_topics/data/doorstep_purchase.html" target="_blank" rel="noopener noreferrer" className="underline">国民生活センター「訪問購入」</a>
-                （2026年7月31日更新。相談件数は2026年5月31日現在、消費生活センター等からの経由相談を含まない）、
+                （2026年7月31日更新。相談件数は2026年5月31日現在、消費生活センター等からの経由相談を含まない。2026年12月9日に再確認）、
                 <a href="https://www.kokusen.go.jp/news/data/n-20230927_1.html" target="_blank" rel="noopener noreferrer" className="underline">国民生活センター「不用なお皿の買い取りのはずが、大切な貴金属も強引に買い取られた！」</a>
                 （2023年9月27日）、
                 <a href="https://www.pref.nagano.lg.jp/police/shinsei/seian/seianki/hpkobutsu.html" target="_blank" rel="noopener noreferrer" className="underline">長野県警察「ホームページを利用した古物取引について」</a>
-                。いずれも2026年12月8日確認。困ったときは消費者ホットライン「188」に相談できます。
+                （以上2026年12月8日確認）、
+                <a href="https://www.kokusen.go.jp/news/data/n-20171109_1.html" target="_blank" rel="noopener noreferrer" className="underline">国民生活センター「宅配買い取りサービスのトラブルが増加しています！」</a>
+                （2017年11月9日公表・2026年12月9日確認。下のトラブル事例2〜4の出典）。困ったときは消費者ホットライン「188」に相談できます。
               </p>
             </section>
             {troubles.map((trouble, idx) => (
