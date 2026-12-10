@@ -8,8 +8,8 @@ import companies from "@/data/companies.json";
 const company = companies.find((c) => c.id === "uriel")!;
 
 export const metadata: Metadata = {
-  title: "ウリエルの口コミ・評判｜買取実績・出張エリア・川崎の店舗を公式サイトで確認【2026年11月】｜骨董品買取びより",
-  description: "買取専門店ウリエルの口コミ・評判を、出典を明記して整理しています。ヒカカク！の評価（2.67点・3件）、公式の買取実績（骨董・古銭・楽器）、運営会社・古物商許可、出張エリア、川崎の店舗、宅配買取の有無、クーリングオフについて公式サイトで確認しました（2026年11月19日）。",
+  title: "ウリエルの口コミ・評判｜ヒカカク！3件の内訳と買取実績・出張エリアを確認【2026年12月】｜骨董品買取びより",
+  description: "買取専門店ウリエルの口コミ・評判を出典つきで整理。ヒカカク！は2.67点・3件（★5が1件・★2が1件・★1が1件）で、満足1件・不満2件の内訳を投稿時期と品目ごとに掲載（2026年12月10日確認）。公式の買取実績、運営会社・古物商許可、出張エリア、川崎の店舗、クーリングオフ、12月の7倍キャンペーンも確認。",
   alternates: { canonical: "/review/uriel" },
 };
 
@@ -17,6 +17,7 @@ const SITE_URL = "https://kottokaitori-biyori.com";
 const CHECKED = "2026年11月19日";
 const CHECKED2 = "2026年11月19日";
 const CHECKED3 = "2026年11月30日";
+const CHECKED4 = "2026年12月10日";
 
 const basicInfo: [string, string][] = [
   ["運営会社", "株式会社クオーレ（代表 竹本泰志／本社 愛知県大府市／設立 平成23年3月／資本金5,000万円）"],
@@ -33,7 +34,7 @@ const basicInfo: [string, string][] = [
   ["クーリングオフ", "出張買取は契約書面の交付日から8日間のクーリングオフ対象。店頭買取は対象外と記載"],
   ["本人確認", "運転免許証・パスポート・マイナンバーカードなどの本人確認書類が必要。200万円を超える取引は、発行から3か月以内の公共料金領収書（請求書）または住民票も必要"],
   ["その他", "女性スタッフの対応・玄関先での査定を事前に希望可／18歳未満の方からの買取は不可、18歳・19歳の方は同意書または委任状が必要"],
-  ["キャンペーン", "公式の「買取金額７倍キャンペーン」ページ（/campaign/）の内容：広告・Webサイトを見て申し込んだ出張買取1回の買取金額（成約金額）が5,000円以上の方から、抽選で2名に買取金額を含めて7倍の金額を還元（1回の当選につき上限10万円・クーリングオフを申請した場合は対象外）。抽選対象期間は2026年11月1日〜11月30日で、翌月以降も同条件または別条件で実施予定と記載（2026年11月30日確認）"],
+  ["キャンペーン", "公式の「買取金額７倍キャンペーン」ページ（/campaign/）の内容：広告・Webサイトを見て申し込んだ出張買取1回の買取金額（成約金額）が5,000円以上の方から、抽選で2名に買取金額を含めて7倍の金額を還元（1回の当選につき上限10万円・クーリングオフを申請した場合は対象外）。抽選対象期間は2026年12月1日〜12月31日（11月は11月1日〜11月30日で同じ条件）。当選者には当選通知が郵送され、翌月以降も同条件または別条件で実施予定と記載（2026年12月10日確認）"],
   ["公式掲載の数値", "年間15万点以上・創業15年以上（運営母体の株式会社クオーレの創業年数）・対応満足度93.29%（いずれも公式トップの自社掲載）"],
 ];
 
@@ -41,7 +42,8 @@ const reviewSources = [
   {
     name: "ヒカカク！（買取業者の口コミサイト）",
     url: "https://hikakaku.com/company/23566/",
-    summary: "総合2.67点・口コミ3件（★5が1件・★2が1件・★1が1件）。件数が少なく評価が分かれているため、この数値だけで良し悪しを判断することは困難です。",
+    summary: "総合2.67点・口コミ3件（★5が1件・★2が1件・★1が1件）。最新の投稿は2025年8月で、11月19日の確認時から件数・点数に変化はありません。件数が少なく評価が分かれているため、この数値だけで良し悪しを判断することは困難です。",
+    checked: CHECKED4,
   },
   {
     name: "ウリエル公式「お客様の声」",
@@ -68,6 +70,12 @@ const urielResults: [string, string, string][] = [
   ["2022/07/13 東京都江戸川区", "セルマー アルトサックスなど複数点", "170,000円"],
   ["2026/03/01 東京都", "Fender Michiya Haruhata Stratocaster", "60,000円"],
   ["2026/03/14 神奈川県", "Yamaha YTR-800（トランペット）", "20,000円"],
+];
+
+const hikakakuReviews: [string, string, string, string][] = [
+  ["2025年8月", "★2", "腕時計・アクセサリー・バッグ", "1970年代の自動巻き腕時計2本は各数千円、バッグは1,000円の査定。アクセサリーは素材が不明で査定不可。近所でその場で査定された点は良かったが、再利用はしないという内容"],
+  ["2022年9月", "★1", "記載なし", "勧められるままに売ってしまい、非常に不満という内容"],
+  ["2022年9月", "★5", "オーディオ機器（東京都板橋区の投稿者）", "約40年前のオーディオを複数社で査定し、最も高い査定額だった。担当者も誠実だったという内容"],
 ];
 
 const howToUse = [
@@ -109,7 +117,7 @@ export default function UrielReview() {
               ウリエルの口コミ・評判
             </h1>
             <p className="text-lg md:text-xl text-amber-100 max-w-3xl leading-relaxed">
-              買取専門店ウリエルの評価・出張エリア・店舗を、公式サイトと口コミサイトで確認しました【{CHECKED}】
+              買取専門店ウリエルの評価・出張エリア・店舗を、公式サイトと口コミサイトで確認しました【{CHECKED}・口コミとキャンペーンは{CHECKED4}に再確認】
             </p>
           </div>
         </section>
@@ -133,7 +141,7 @@ export default function UrielReview() {
             <div className="bg-white rounded p-6 md:p-8 border-2 border-[#C9A96E]">
               <h2 className="font-serif-jp text-xl md:text-2xl font-bold text-[#2C1810] mb-4">ウリエルの評判と適している方</h2>
               <ul className="space-y-3 text-sm md:text-base text-[#2C1810] leading-relaxed">
-                <li className="flex gap-2"><span className="text-[#8B4513] font-bold shrink-0">1.</span><span>第三者の口コミは少数です。買取の口コミサイト「ヒカカク！」では総合2.67点・3件です（{CHECKED}時点）。件数が少なく評価も分かれているため、口コミだけでは判断しにくい業者です。</span></li>
+                <li className="flex gap-2"><span className="text-[#8B4513] font-bold shrink-0">1.</span><span>第三者の口コミは少数です。買取の口コミサイト「ヒカカク！」では総合2.67点・3件で、査定額に満足した投稿が1件、査定額や売却の経緯に不満を述べた投稿が2件です（{CHECKED4}時点）。件数が少なく評価も分かれているため、口コミだけでは判断しにくい業者です。</span></li>
                 <li className="flex gap-2"><span className="text-[#8B4513] font-bold shrink-0">2.</span><span>運営情報は公開されています。運営は株式会社クオーレ（資本金5,000万円）、古物商許可は愛知県公安委員会 第542791100800号です。出張買取はクーリングオフ（8日間）の対象と公式サイトに明記されています。</span></li>
                 <li className="flex gap-2"><span className="text-[#8B4513] font-bold shrink-0">3.</span><span>出張買取の対応エリア（関東・岐阜・静岡・愛知・近畿・中国・四国・九州。沖縄県は対象外）にお住まいで、骨董品・着物・楽器などを自宅で査定してほしい方に適しています。高額品は、<Link href="/guide/gyosha-hikaku/" className="text-[#8B4513] underline underline-offset-2">骨董品の専門業者の査定</Link>とも比較してから決めることをおすすめします。</span></li>
               </ul>
@@ -153,9 +161,30 @@ export default function UrielReview() {
                 <div key={r.name} className="bg-[#FAF7F2] rounded border border-[#E0D5C8] p-5">
                   <h3 className="font-bold text-[#8B4513] mb-2">{r.name}</h3>
                   <p className="text-sm text-[#5C4A3A] leading-relaxed mb-2">{r.summary}</p>
-                  <p className="text-xs text-[#8B7D72] break-all">出典: {r.url.replace("https://", "")}（{CHECKED}確認）</p>
+                  <p className="text-xs text-[#8B7D72] break-all">出典: {r.url.replace("https://", "")}（{r.checked ?? CHECKED}確認）</p>
                 </div>
               ))}
+            </div>
+            <div className="mt-6" id="hikakaku-breakdown">
+              <h3 className="font-bold text-[#2C1810] mb-2">ヒカカク！の口コミ3件の内訳（投稿時期・品目・内容の要旨）</h3>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse bg-white border border-[#E0D5C8]">
+                  <thead className="bg-[#FAF7F2]">
+                    <tr><th className="px-3 py-2 text-left whitespace-nowrap">投稿日</th><th className="px-3 py-2 text-left">評価</th><th className="px-3 py-2 text-left">品目</th><th className="px-3 py-2 text-left">内容の要旨</th></tr>
+                  </thead>
+                  <tbody>
+                    {hikakakuReviews.map(([d, star, item, gist]) => (
+                      <tr key={d + star} className="border-t border-[#E0D5C8]">
+                        <td className="px-3 py-2 text-[#5C4A3A] whitespace-nowrap">{d}</td>
+                        <td className="px-3 py-2 text-[#2C1810] whitespace-nowrap">{star}</td>
+                        <td className="px-3 py-2 text-[#2C1810]">{item}</td>
+                        <td className="px-3 py-2 text-[#5C4A3A]">{gist}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-[#8B7D72] mt-2">出典: ヒカカク！ ウリエルのクチコミ一覧（hikakaku.com/company/23566/reviews/）・同サイトの店舗ページ、{CHECKED4}確認。要旨は当サイトがまとめたもので、本文の転載ではありません。3件のうち2件は2022年の投稿です。</p>
             </div>
             <div className="mt-6 bg-[#F5ECD7] rounded border border-[#C9A96E] p-5 text-sm text-[#5C4A3A] leading-relaxed">
               <p className="font-bold text-[#2C1810] mb-2">「ウリエル 口コミ」「ウリエル 評判」で検索する際の注意点</p>
@@ -181,7 +210,7 @@ export default function UrielReview() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-[#8B7D72]">出典: 買取専門店ウリエル公式サイト（uriel-cuore.co.jp）トップ・会社概要・初めての方へ（/guide/）・出張買取ページ（/visit/）・店頭買取ページ（/shop/）・催事買取ページ（/event/）・骨董品買取ページ（/antique/）・楽器買取ページ（/instrument/）・クーリングオフ（/coolingoff/）・よくある質問（/faq/）・プレスリリース（/news/）、{CHECKED}確認。キャンペーンの行は7倍キャンペーンページ（/campaign/）、{CHECKED3}確認。出張エリアには一部対応できない市町村があるため、最新の対象地域は申し込みの際に公式サイトにてご確認ください。</p>
+              <p className="text-xs text-[#8B7D72]">出典: 買取専門店ウリエル公式サイト（uriel-cuore.co.jp）トップ・会社概要・初めての方へ（/guide/）・出張買取ページ（/visit/）・店頭買取ページ（/shop/）・催事買取ページ（/event/）・骨董品買取ページ（/antique/）・楽器買取ページ（/instrument/）・クーリングオフ（/coolingoff/）・よくある質問（/faq/）・プレスリリース（/news/）、{CHECKED}確認。キャンペーンの行は7倍キャンペーンページ（/campaign/）、{CHECKED4}確認。出張エリアには一部対応できない市町村があるため、最新の対象地域は申し込みの際に公式サイトにてご確認ください。</p>
             </div>
           </div>
         </section>
