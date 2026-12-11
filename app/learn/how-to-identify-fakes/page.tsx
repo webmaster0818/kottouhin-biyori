@@ -4,9 +4,9 @@ import SiteFooter from "@/app/components/SiteFooter";
 
 export const metadata = {
   alternates: { canonical: "/learn/how-to-identify-fakes/" },
-  title: "骨董品の本物・偽物の見分け方｜品目別の確認ポイントと、価値がある品かの見分け方",
+  title: "骨董品の本物・偽物の見分け方｜「これがあれば本物」の手がかり（共箱・極書・落款・鑑定書）と品目別の確認点",
   description:
-    "骨董品の見分け方を、価値がある品かどうかの確認（作家名・銘、制作年代、付属品、状態）と、本物か偽物（贋作）かの確認に分けてご説明します。掛軸・陶磁器・茶道具・絵画・刀剣の品目別の着眼点、東美鑑定評価機構・日本美術刀剣保存協会の鑑定料（公式サイト・2026年11月1日確認）も掲載しています。",
+    "「これがあれば本物」と単独で言える要素はなく、共箱・極書・落款・鑑定書が揃い互いに矛盾しないかで確かめます。掛軸・陶磁器・茶道具・絵画・刀剣の品目別の着眼点と、価値がある品かの確認点、東美鑑定評価機構などの鑑定機関もご説明します。",
 };
 
 export default function HowToIdentifyFakesPage() {
@@ -15,7 +15,7 @@ export default function HowToIdentifyFakesPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品の見分け方\",\"item\":\"https://kottokaitori-biyori.com/learn/how-to-identify-fakes/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の本物・偽物の見分け方（価値がある品かの確認も）\",\"description\":\"価値がある骨董品かどうかの確認と、本物・偽物（贋作）の見分け方を品目別に解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-11-01T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/how-to-identify-fakes/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の本物・偽物の見分け方（価値がある品かの確認も）\",\"description\":\"価値がある骨董品かどうかの確認と、本物・偽物（贋作）の見分け方を品目別に解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-11T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/how-to-identify-fakes/\"}}" }} />
       {/* FAQPage structured data */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
@@ -59,6 +59,32 @@ export default function HowToIdentifyFakesPage() {
               売る前に確認する「価値の手がかり」と、鑑定士が確認する真贋判定のポイントを、<br className="hidden md:inline" />
               品目別にご説明します。
             </p>
+          </div>
+        </section>
+
+        {/* 「これがあれば本物」の手がかり（冒頭の即答・2026-12-11） */}
+        <section id="honmono-tegakari" className="pt-10">
+          <div className="max-w-4xl mx-auto px-4">
+            <div className="bg-white rounded border border-[#C9A96E] p-6 md:p-8">
+              <h2 className="font-serif-jp text-lg md:text-xl font-bold text-[#2C1810] mb-4">
+                「これがある骨董品は本物」と言える手がかりは？
+              </h2>
+              <p className="text-sm text-[#5C4A3A] leading-relaxed mb-4">
+                「これがあれば本物」と<strong className="text-[#8B4513]">単独で断定できる要素はありません</strong>。本物の手がかりになるのは次の4つで、これらが揃い、互いに矛盾しないかを確かめます。
+              </p>
+              <ul className="space-y-3 text-sm mb-4">
+                  <li className="border-l-2 border-[#C9A96E] pl-3"><strong className="text-[#2C1810]">共箱（ともばこ）</strong><span className="block text-[#5C4A3A] leading-relaxed">作家本人が署名・押印した箱です。東美鑑定評価機構は、工芸品の鑑定を「原則、共箱のついた作品のみ」受け付けると案内しています（荒川豊蔵・板谷波山・富本憲吉・加守田章二の陶芸は箱書きのない作品も可）。</span></li>
+                  <li className="border-l-2 border-[#C9A96E] pl-3"><strong className="text-[#2C1810]">極書（きわめがき）・極箱</strong><span className="block text-[#5C4A3A] leading-relaxed">後の時代の鑑定家や家元などが、その品を真作と認めて書いた書付・箱です。作家本人の箱ではないため、誰が書いたものかを確認します。</span></li>
+                  <li className="border-l-2 border-[#C9A96E] pl-3"><strong className="text-[#2C1810]">落款・印章・銘</strong><span className="block text-[#5C4A3A] leading-relaxed">作品に記された署名・印・銘です。図録や同じ作家の確かな作品と、書体・大きさ・位置が一致するかを照合します。</span></li>
+                  <li className="border-l-2 border-[#C9A96E] pl-3"><strong className="text-[#2C1810]">鑑定書・鑑定証書</strong><span className="block text-[#5C4A3A] leading-relaxed">東美鑑定評価機構の鑑定証書、日本美術刀剣保存協会の審査書類など、発行した機関が実在し照会できるものが手がかりになります。刀剣の銃砲刀剣類登録証は所持のための登録の書類で、作者を証明するものではありません。</span></li>
+              </ul>
+              <p className="text-sm text-[#5C4A3A] leading-relaxed">
+                共箱・極書・鑑定書は、それ自体が偽造される場合があります（偽物が多い理由と手口は<a href="#types" className="text-[#8B4513] underline">贋作の3つの種類</a>）。手がかりごとの詳しい見方は<a href="#real-signs" className="text-[#8B4513] underline">本物である可能性を示す5つの要素</a>、品目別の確認点は<a href="#kakejiku" className="text-[#8B4513] underline">掛軸</a>・<a href="#toujiki" className="text-[#8B4513] underline">陶磁器</a>・<a href="#touken" className="text-[#8B4513] underline">刀剣</a>の項目をご覧ください。
+              </p>
+              <p className="text-xs text-[#8B7D72] mt-4">
+                出典：<a href="https://toobi-tocfa.or.jp/judge/" target="_blank" rel="noopener noreferrer" className="underline">東美鑑定評価機構「鑑定対象作家・鑑定料一覧」</a>（2026年12月11日確認）、<a href="https://www.touken.or.jp/" target="_blank" rel="noopener noreferrer" className="underline">日本美術刀剣保存協会</a>
+              </p>
+            </div>
           </div>
         </section>
 
