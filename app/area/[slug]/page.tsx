@@ -107,7 +107,7 @@ const areaMetaOverride: Record<string, { title: string; description: string; h1:
     title: "広島の骨董品買取｜広島市内で持ち込める店舗2か所（本通・京橋町）と出張・宅配対応19社【2026年12月】｜骨董品買取びより",
     description: "広島市で骨董品・美術品を売るときの買取業者を比較しています。なんぼや・八光堂 広島本通店と本郷美術骨董館 広島支店（予約制）の所在地・営業時間（2026年12月10日 各社公式サイトで確認）と、広島県への出張・宅配に対応する19社の対応エリア・買取方法を掲載しています。",
     h1: "広島県広島市の骨董品買取おすすめ業者と、市内で持ち込める店舗",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
   },
 };
 
@@ -275,8 +275,8 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "堤焼・切込焼", reason: "宮城の伝統陶器" },
   ],
   hiroshima: [
-    { item: "備前焼", reason: "六古窯・備前の産地近接" },
-    { item: "宮島の伝統工芸", reason: "厳島神社関連の伝統美術" },
+    { item: "宮島細工", reason: "国の伝統的工芸品(1982年指定)" },
+    { item: "熊野筆", reason: "国の伝統的工芸品(1975年指定)" },
   ],
   saitama: [
     { item: "岩槻の人形", reason: "人形のまち岩槻の伝統工芸として需要" },
