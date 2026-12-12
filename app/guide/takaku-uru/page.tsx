@@ -6,8 +6,8 @@ import companies from "@/data/companies.json";
 import categories from "@/data/categories.json";
 
 export const metadata: Metadata = {
-  title: "高く売れる骨董品の種類と、骨董品を高く売る5つの方法｜骨董品買取びより",
-  description: "高く売れる骨董品の種類を、買取業者が公開している買取実績（出典・確認日を記載）で確かめられます。複数の業者への相見積もり、付属品の準備、売却時期など、骨董品を高く売るための5つの方法もご説明します。",
+  title: "高く売れる骨董品の種類と、骨董品を高く売る5つの方法・まとめて買取に出すときの確認点｜骨董品買取びより",
+  description: "高く売れる骨董品の種類を、買取業者が公開している買取実績（出典・確認日を記載）で確かめられます。複数の業者への相見積もり、付属品の準備など骨董品を高く売るための5つの方法と、骨董品をまとめて買取に出すときの業者4社の公式記載・確認点もご説明します。",
   alternates: { canonical: "/guide/takaku-uru" },
 };
 
@@ -25,6 +25,14 @@ const highValueRows = HIGH_VALUE_SLUGS.map((slug) => {
   const ex = (c.buyExamples ?? []).filter((e) => e.sourceUrl).sort((a, b) => yen(b.price) - yen(a.price))[0];
   return { slug, name: c.name, ex, verifiedAt: c.references?.verifiedAt };
 }).filter((r) => r.ex);
+
+// まとめて買取に出すとき：各社の公式サイトの記載（2026-12-12 確認）
+const matomete = [
+  { name: "福ちゃん", review: "/review/fukuchan/", body: "大量の骨董品でも1点1点査定すると記載。倉庫整理や遺品整理の申し込みも受け付けています", label: "骨董品買取", url: "https://www.fuku-chan.info/kottou/" },
+  { name: "緑和堂", review: "/review/ryokuwado/", body: "量が多く持ち込めない場合も出張すると記載。出張費は関西・中部・関東を中心に無料で、内容や量によっては全国に対応します", label: "よくある質問", url: "https://www.ryokuwado.com/" },
+  { name: "日晃堂", review: "/review/nikkoudou/", body: "数が多くても1点ずつ査定すると記載。価値がわからない大量の掛軸の相談も受け付けています", label: "掛軸買取", url: "https://nikkoudou-kottou.com/kakejiku/" },
+  { name: "バイセル", review: "/review/buysell/", body: "まとめての査定を受け付けると記載。持ち運びが難しいほど量の多い骨董品類も対象に挙げています", label: "骨董品買取", url: "https://buysell-kaitori.com/antique/" },
+];
 
 const tips = [
   {
@@ -65,7 +73,7 @@ export default function TakakuUruPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品を高く売る5つの方法\",\"item\":\"https://kottokaitori-biyori.com/guide/takaku-uru/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品を高く売る5つの方法\",\"description\":\"骨董品を高く売るための5つの方法をご説明します\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-02T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/takaku-uru/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品を高く売る5つの方法\",\"description\":\"骨董品を高く売るための5つの方法をご説明します\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-12T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/takaku-uru/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"HowTo\",\"name\":\"骨董品を高く売る5つの方法\",\"description\":\"骨董品を高く売るための5つの手順をご説明します\"}" }} />
     <div className="flex flex-col min-h-screen bg-[#FAF7F2]">
@@ -123,6 +131,43 @@ export default function TakakuUruPage() {
               </div>
               <p className="text-xs text-[#8B7D72] mt-3 leading-relaxed">
                 ※各社が公開している個別の事例であり、同じ品目の相場や査定額を保証するものではありません。品目別の価格帯は<Link href="/guide/souba/" className="text-[#8B4513] underline">骨董品の買取相場</Link>、査定で確かめられる点は<Link href="/guide/satei-kijun/" className="text-[#8B4513] underline">骨董品の査定基準</Link>でご確認ください。
+              </p>
+            </div>
+            <div className="bg-white rounded border border-[#E0D5C8] p-6 md:p-8 mb-8">
+              <h2 className="font-serif-jp text-xl md:text-2xl font-bold text-[#2C1810] mb-3 border-l-4 border-[#8B4513] pl-3">骨董品をまとめて買取に出すとき</h2>
+              <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed mb-4">
+                骨董品は、種類が混ざっていてもまとめて買取に出せます。点数が多い場合は、自宅で1点ずつ査定する出張買取が向いています。総額だけで決めず、品物ごとの査定額を出してもらい、値段のつかない品の扱いも確かめてから契約してください。
+              </p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse">
+                  <caption className="text-left text-xs text-[#8B7D72] mb-2">量が多い骨董品の査定について、各社が公式サイトに記載している内容（2026年12月12日確認）</caption>
+                  <thead>
+                    <tr className="bg-[#F5ECD7] text-[#2C1810]">
+                      <th className="border border-[#E0D5C8] p-2 text-left">業者</th>
+                      <th className="border border-[#E0D5C8] p-2 text-left">公式サイトの記載</th>
+                      <th className="border border-[#E0D5C8] p-2 text-left">出典</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {matomete.map((m) => (
+                      <tr key={m.name} className="text-[#5C4A3A]">
+                        <td className="border border-[#E0D5C8] p-2 whitespace-nowrap"><Link href={m.review} className="text-[#8B4513] underline">{m.name}</Link></td>
+                        <td className="border border-[#E0D5C8] p-2">{m.body}</td>
+                        <td className="border border-[#E0D5C8] p-2"><a href={m.url} target="_blank" rel="noopener noreferrer" className="underline">{m.label}</a></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <h3 className="font-bold text-[#2C1810] mt-6 mb-2">まとめて出す前に確認すること</h3>
+              <ul className="text-sm text-[#5C4A3A] leading-relaxed space-y-2 list-disc pl-5">
+                <li>査定額の内訳を品物ごとに出してもらえるか。「一式」の金額だけでは、他社の査定と比べられません。</li>
+                <li>値段のつかない品を引き取ってもらえるか、その費用がかかるか。</li>
+                <li>一部だけを売り、残りを手元に置けるか。作家物や共箱のある品は、別の業者にも査定を依頼して比べます。</li>
+                <li>箱と中身の組み合わせが入れ替わっていないか。茶道具や食器のそろいの品は、分けずに一緒に出します。</li>
+              </ul>
+              <p className="text-sm text-[#5C4A3A] leading-relaxed mt-4">
+                まとめて売れば必ず高くなるわけではありません。おたからやは、取引全体の金額が大きくなることで買取価格を上乗せしてもらえるケースや、同じ流派の茶道具一式でセットとしての価値が認められる場合があると説明しています（<a href="https://www.otakaraya.jp/contents/others/tips-selling-antiques/" target="_blank" rel="noopener noreferrer" className="underline">おたからや「骨董品を高く売るコツ」</a>・2026年12月12日確認）。蔵や遺品の整理で出てきた場合の進め方は、<Link href="/guide/kura-seiri/" className="text-[#8B4513] underline">蔵の整理で見つかった骨董品</Link>・<Link href="/guide/ihin-seiri/" className="text-[#8B4513] underline">遺品整理で出てきた骨董品の扱い</Link>をご覧ください。
               </p>
             </div>
             {tips.map((tip, idx) => (
