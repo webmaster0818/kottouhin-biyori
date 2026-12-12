@@ -804,6 +804,29 @@ export default async function AreaPage({ params }: Props) {
             </div>
           </section>
         )}
+        {(slug === "nagoya" || slug === "osaka") && (
+          <section className="pb-8 bg-[#FAF6F0]">
+            <div className="max-w-4xl mx-auto px-4">
+              <div className="bg-white rounded border border-[#E0D5C8] p-5 text-sm">
+                {slug === "nagoya" ? (
+                  <p className="text-[#5C4A3A]">
+                    名古屋市に店舗がある美術商は、
+                    <Link href="/review/komorebi/" className="text-[#8B4513] font-bold hover:underline">古美術こもれびの買取</Link>
+                    （昭和区）と
+                    <Link href="/review/kitaoka-gihodo/" className="text-[#8B4513] font-bold hover:underline">北岡技芳堂の口コミ・評判</Link>
+                    （中区）のページで、買取方法と費用を確認できます。
+                  </p>
+                ) : (
+                  <p className="text-[#5C4A3A]">
+                    大阪市に2店舗がある総合買取店については、
+                    <Link href="/review/urucoco/" className="text-[#8B4513] font-bold hover:underline">うるココの口コミ・評判</Link>
+                    のページをご覧ください。
+                  </p>
+                )}
+              </div>
+            </div>
+          </section>
+        )}
       </main>
       <SiteFooter />
     </div>

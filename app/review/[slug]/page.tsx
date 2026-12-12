@@ -442,7 +442,7 @@ export default async function DynamicReviewPage({ params }: Props) {
                 {company.name}に査定を依頼する
               </h2>
               <p className="text-[#5C4A3A] mb-8 leading-relaxed max-w-2xl mx-auto">
-                公式サイトから無料査定を申し込めます。査定料・キャンセル料は、原則として無料です。
+                {(company as any).ctaNote ?? "公式サイトから無料査定を申し込めます。査定料・キャンセル料は、原則として無料です。"}
               </p>
               <div className="flex flex-col md:flex-row gap-4 justify-center">
                 <a
