@@ -114,7 +114,7 @@ export default function ShucchouKaitoriPage() {
             <div className="bg-white rounded p-6 md:p-10 border border-[#E0D5C8]">
               <h2 className="font-serif-jp text-xl md:text-2xl font-bold text-[#2C1810] mb-4">出張買取とは</h2>
               <p className="text-[#5C4A3A] leading-relaxed">
-                出張買取とは、査定士が自宅を訪問して品物を査定・買取する方法です。掛軸・茶道具・仏像・大型の陶磁器など運搬が難しい品物や、蔵・倉庫から大量の骨董品が見つかった場合に最も適した方法で、骨董品買取の主流となっています。出張費・査定費は、ほとんどの業者で無料です。
+                出張買取とは、査定士が自宅を訪問して品物を査定・買取する方法です。掛軸・茶道具・仏像・大型の陶磁器など運搬が難しい品物や、蔵・倉庫から大量の骨董品が見つかった場合に最も適した方法で、骨董品買取の主流となっています。出張費・査定費は、ほとんどの業者で無料です。店舗に持ち込んで売る方法は、<Link href="/guide/mochikomi-satei/" className="text-[#8B4513] underline underline-offset-2 hover:text-[#6B3410]">骨董品の買取の持ち込み</Link>でご説明しています。
               </p>
             </div>
           </div>

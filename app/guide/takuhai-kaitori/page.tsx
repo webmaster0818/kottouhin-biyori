@@ -132,7 +132,7 @@ export default function TakuhaiKaitoriPage() {
             <div className="bg-white rounded p-6 md:p-10 border border-[#E0D5C8]">
               <h2 className="font-serif-jp text-xl md:text-2xl font-bold text-[#2C1810] mb-4">宅配買取とは</h2>
               <p className="text-[#5C4A3A] leading-relaxed">
-                宅配買取とは、業者から無料で送られてくる宅配キット（段ボール・緩衝材・伝票）に品物を梱包し、宅配便で送って査定・買取を受ける方法です。切手・古銭・茶碗・着物など小型から中型の品物に適しており、全国から利用できます。対面が不要なため、押し買いのおそれもありません。<Link href="/guide/shucchou-kaitori" className="text-[#8B4513] underline hover:no-underline">出張買取</Link>と並ぶ、骨董品買取の主要な方法です。
+                宅配買取とは、業者から無料で送られてくる宅配キット（段ボール・緩衝材・伝票）に品物を梱包し、宅配便で送って査定・買取を受ける方法です。切手・古銭・茶碗・着物など小型から中型の品物に適しており、全国から利用できます。対面が不要なため、押し買いのおそれもありません。<Link href="/guide/shucchou-kaitori" className="text-[#8B4513] underline hover:no-underline">出張買取</Link>と並ぶ、骨董品買取の主要な方法です。店舗に持ち込んで売る方法は、<Link href="/guide/mochikomi-satei/" className="text-[#8B4513] underline underline-offset-2 hover:text-[#6B3410]">骨董品の買取の持ち込み</Link>でご説明しています。
               </p>
             </div>
           </div>
