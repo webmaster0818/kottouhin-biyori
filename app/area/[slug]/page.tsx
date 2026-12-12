@@ -812,15 +812,38 @@ export default async function AreaPage({ params }: Props) {
                   <p className="text-[#5C4A3A]">
                     名古屋市に店舗がある美術商は、
                     <Link href="/review/komorebi/" className="text-[#8B4513] font-bold hover:underline">古美術こもれびの買取</Link>
-                    （昭和区）と
+                    （昭和区）、
                     <Link href="/review/kitaoka-gihodo/" className="text-[#8B4513] font-bold hover:underline">北岡技芳堂の口コミ・評判</Link>
-                    （中区）のページで、買取方法と費用を確認できます。
+                    （中区門前町）と
+                    <Link href="/review/eiraku-bijutsu/" className="text-[#8B4513] font-bold hover:underline">永楽美術の口コミと買取</Link>
+                    （中区大須）のページで、買取方法と費用を確認できます。
                   </p>
                 ) : (
                   <p className="text-[#5C4A3A]">
                     大阪市に2店舗がある総合買取店については、
                     <Link href="/review/urucoco/" className="text-[#8B4513] font-bold hover:underline">うるココの口コミ・評判</Link>
                     のページをご覧ください。
+                  </p>
+                )}
+              </div>
+            </div>
+          </section>
+        )}
+        {(slug === "okayama" || slug === "mito") && (
+          <section className="pb-8 bg-[#FAF6F0]">
+            <div className="max-w-4xl mx-auto px-4">
+              <div className="bg-white rounded border border-[#E0D5C8] p-5 text-sm">
+                {slug === "okayama" ? (
+                  <p className="text-[#5C4A3A]">
+                    倉敷市・岡山市・総社市に店舗がある
+                    <Link href="/review/kuranobi/" className="text-[#8B4513] font-bold hover:underline">蔵の美の口コミと買取</Link>
+                    のページでは、備前焼を中心とした買取事例の内訳と、買い取れなかった事例を確認できます。
+                  </p>
+                ) : (
+                  <p className="text-[#5C4A3A]">
+                    茨城県土浦市の古美術店については、
+                    <Link href="/review/hanakiriko/" className="text-[#8B4513] font-bold hover:underline">花きりこの買取と店舗案内</Link>
+                    のページで、所在地と委託販売・オークションの取り扱いを確認できます。
                   </p>
                 )}
               </div>
