@@ -331,8 +331,8 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "近江の古美術", reason: "近江商人ゆかりの旧家からの供給" },
   ],
   okayama: [
-    { item: "備前焼", reason: "六古窯・備前の産地として専門性が高い" },
-    { item: "茶道具", reason: "備前茶陶を含め需要が安定" },
+    { item: "備前焼", reason: "国の伝統的工芸品(1982年指定)" },
+    { item: "勝山竹細工", reason: "国の伝統的工芸品(1979年指定)" },
   ],
   matsuyama: [
     { item: "砥部焼", reason: "国の伝統的工芸品(1976年指定)・愛媛県無形文化財の磁器" },
