@@ -3,6 +3,7 @@ import companies from "@/data/companies.json";
 import soubaDb from "@/data/soubaDb.json";
 import CompareTable from "@/app/components/CompareTable";
 import OfficialShot from "@/app/components/OfficialShot";
+import AffPixel from "@/app/components/AffPixel";
 
 export const metadata = {
   title: "骨董品買取びより｜公開オークションの落札データにもとづく相場と買取業者の比較",
@@ -490,9 +491,10 @@ export default function Home() {
                       href={(company as any).affiliateUrl && (company as any).affiliateUrl !== "#" ? (company as any).affiliateUrl : company.officialUrl}
                       target="_blank"
                       rel={(company as any).affiliateUrl && (company as any).affiliateUrl !== "#" ? "sponsored nofollow noopener" : "noopener noreferrer"}
+                      referrerPolicy={String((company as any).affiliateUrl).includes("moshimo.com") ? "no-referrer-when-downgrade" : undefined}
                       className="sm:flex-1 bg-[#8B4513] hover:bg-[#6B3410] text-white text-center py-3.5 rounded-sm font-bold transition">
                       {company.name}の公式サイトへ
-                    </a>
+                    </a><AffPixel src={(company as any).affiliateUrl && (company as any).affiliateUrl !== "#" ? (company as any).affiliateImpression : null} />
                     <Link href={`/review/${company.slug}`}
                       className="sm:w-56 border border-[#8B4513] text-[#8B4513] text-center py-3.5 rounded-sm font-bold hover:bg-[#FAF7F2] transition">
                       口コミ・評判を読む

@@ -6,6 +6,7 @@ import SiteFooter from "@/app/components/SiteFooter";
 import companies from "@/data/companies.json";
 import compares from "@/data/compares.json";
 import OfficialShot from "@/app/components/OfficialShot";
+import AffPixel from "@/app/components/AffPixel";
 
 // Existing static review pages — exclude these from dynamic generation to avoid conflict
 const EXISTING_STATIC = new Set(["hikakaku", "tifana", "uriel"]);
@@ -245,6 +246,14 @@ export default async function DynamicReviewPage({ params }: Props) {
                         <dd className="text-[#2C1810]">{company.buyMethod.join("・")}</dd>
                       </div>
                     </dl>
+                    {((company as any).itemAffLinks ?? []).map((l: { lead: string; text: string; href: string; img?: string }) => (
+                      <p key={l.href} className="text-sm text-[#3D2E24] mt-3">
+                        {l.lead}
+                        <a href={l.href} target="_blank" rel="sponsored nofollow noopener" className="text-[#8B4513] underline underline-offset-2 font-bold">{l.text}</a>
+                        <AffPixel src={l.img} />
+                        <span className="text-xs text-[#8B7D72] ml-1">（PR）</span>
+                      </p>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -449,14 +458,18 @@ export default async function DynamicReviewPage({ params }: Props) {
                   href={(company as any).affiliateUrl && (company as any).affiliateUrl !== "#" ? (company as any).affiliateUrl : company.officialUrl}
                   target="_blank"
                   rel={(company as any).affiliateUrl && (company as any).affiliateUrl !== "#" ? "sponsored nofollow noopener" : "noopener noreferrer"}
+                  referrerPolicy={String((company as any).affiliateUrl).includes("moshimo.com") ? "no-referrer-when-downgrade" : undefined}
                   className="bg-[#8B4513] hover:bg-[#6B3410] text-white px-8 py-4 rounded font-bold transition inline-block">
                   {company.name}の公式サイトへ
-                </a>
+                </a><AffPixel src={(company as any).affiliateUrl && (company as any).affiliateUrl !== "#" ? (company as any).affiliateImpression : null} />
                 <Link href="/guide/gyosha-hikaku/"
                   className="bg-white border-2 border-[#8B4513] text-[#8B4513] px-8 py-4 rounded font-bold hover:bg-[#FAF7F2] transition inline-block">
                   他の業者と比較する
                 </Link>
               </div>
+              {(company as any).affiliateUrl && (company as any).affiliateUrl !== "#" && (
+                <p className="mt-3 text-xs text-[#8B7D72]">※「{company.name}の公式サイトへ」は広告（PR）リンクです</p>
+              )}
             </div>
           </section>
 

@@ -5,6 +5,7 @@ import SiteFooter from "@/app/components/SiteFooter";
 import OfficialShot from "@/app/components/OfficialShot";
 import companies from "@/data/companies.json";
 import { TopicSections, GoogleReviewsSection, ReviewTrendSection } from "@/app/components/CompanyExtras";
+import AffPixel from "@/app/components/AffPixel";
 
 const company = companies.find((c) => c.id === "tifana")!;
 
@@ -267,10 +268,11 @@ export default function TifanaReview() {
             <p className="text-amber-200 mb-8">
               骨董品から日用品まで、まとめて査定を受けられます。ノーブランド品も査定の対象です。
             </p>
-            <a href={company.officialUrl} target="_blank" rel="noopener noreferrer"
+            <a href="https://af.moshimo.com/af/c/click?a_id=5984678&p_id=3038&pc_id=7012&pl_id=39933" target="_blank" rel="sponsored nofollow noopener" referrerPolicy="no-referrer-when-downgrade" {...({ attributionsrc: "" } as any)}
               className="inline-block bg-[#C9A96E] hover:bg-[#B8975C] text-[#2C1810] font-bold px-10 py-4 rounded transition text-lg">
               {company.name}の公式サイトへ
-            </a>
+            </a><AffPixel src="https://i.moshimo.com/af/i/impression?a_id=5984678&p_id=3038&pc_id=7012&pl_id=39933" />
+            <p className="mt-3 text-xs text-amber-200">※「{company.name}の公式サイトへ」は広告（PR）リンクです</p>
           </div>
         </section>
       </main>
