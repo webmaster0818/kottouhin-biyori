@@ -392,7 +392,7 @@ export default async function AreaPage({ params }: Props) {
     .filter((a): a is (typeof areas)[number] => Boolean(a));
 
   const SITE_URL = "https://kottokaitori-biyori.com";
-  const pageUrl = `${SITE_URL}/area/${slug}`;
+  const pageUrl = `${SITE_URL}/area/${slug}/`;
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
