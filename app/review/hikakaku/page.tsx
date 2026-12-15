@@ -47,7 +47,7 @@ export default function HikakakuReview() {
               骨董品買取の特徴と利用方法
             </p>
             {(company as any).updatedAt && (
-              <p className="text-sm text-amber-200/80 mt-4">更新日: {(company as any).updatedAt}（口コミ件数・口コミ規約・運営会社を公式サイトで確認）</p>
+              <p className="text-sm text-amber-200/80 mt-4">更新日: {(company as any).updatedAt}（口コミの件数と投稿を公式サイトで確認）</p>
             )}
           </div>
         </section>

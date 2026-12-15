@@ -256,7 +256,7 @@ export default function HowToDisposePage() {
                 <p className="text-xs text-[#8B7D72]">※区分・サイズの基準・料金は自治体ごとに異なります。上表は一般的な傾向であり、実際の可否と費用は必ずお住まいの自治体の案内でご確認ください。</p>
 
                                 <h3 className="font-bold text-[#8B4513] pt-2" id="jichitai">東京23区の3区と主要4市の陶磁器・ガラスの区分、粗大ごみ料金（公式サイトで確認）</h3>
-                <p>同じ茶碗や花瓶でも、出し方は自治体によって異なります。東京都の世田谷区・文京区・新宿区と、大阪市・名古屋市・横浜市・京都市の公式サイトの記載を、2026年12月3日に確認してまとめました。</p>
+                <p>同じ茶碗や花瓶でも、出し方は自治体によって異なります。東京都の世田谷区・文京区・新宿区と、大阪市・名古屋市・横浜市・京都市の公式サイトの記載を、2026年12月3日に確認してまとめました。都内で捨てる前に査定を受ける場合は、<Link href="/area/tokyo/" className="text-[#8B4513] underline">東京で骨董品を持ち込める店舗</Link>をご覧ください。</p>
                 <div className="overflow-x-auto">
                   <table className="w-full text-sm border-collapse bg-white border border-[#E0D5C8] min-w-[640px]">
                     <thead className="bg-[#8B4513] text-white">

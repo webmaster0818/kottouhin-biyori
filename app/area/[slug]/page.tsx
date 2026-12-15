@@ -109,6 +109,12 @@ const areaMetaOverride: Record<string, { title: string; description: string; h1:
     h1: "広島県広島市の骨董品買取おすすめ業者と、市内で持ち込める店舗",
     dateModified: "2026-12-11",
   },
+  tokyo: {
+    title: "東京の骨董品買取｜都内で持ち込める店舗12か所（銀座・本郷・中野ほか）と出張・宅配対応20社【2026年12月】｜骨董品買取びより",
+    description: "東京都で骨董品・美術品を売るときの買取業者を比較しています。銀座・本郷・世田谷・中野・自由が丘・板橋・荻窪の12店舗の所在地、最寄り駅、営業時間（2026年12月に各社公式サイトで確認）と、東京都への出張・宅配に対応する20社の対応エリア・買取方法を掲載しています。",
+    h1: "東京都の骨董品買取おすすめ業者と、都内で持ち込める店舗",
+    dateModified: "2026-12-15",
+  },
 };
 
 // エリア内で持ち込みできる店舗（任意。各社の公式の店舗ページで確認できたものだけ）
@@ -134,6 +140,25 @@ const areaShops: Record<string, { checkedOn: string; lead: string; rows: { shop:
       { shop: "本郷美術骨董館 広島支店", address: "広島市南区京橋町1-7 アスティ広島京橋ビルディング1F", access: "広島グランドインテリジェントホテルの隣（駐車場はビル裏側のコインパーキング）", hours: "平日 10:00〜17:00（来店・査定・買取は完全予約制）・土日祝休み", source: "本郷美術骨董館 広島支店", sourceUrl: "https://www.hongou.jp/hiroshima/", review: "/review/hongou/" },
     ],
     note: "※ 所在地・営業時間は各社の公式サイトで2026年12月10日に確認した内容です。古美術八光堂の店舗一覧には「広島店」（広島市中区東白島町）も掲載されていますが、同店の店舗ページはなんぼやの店舗ページに転送され、公式サイトには広島店がなんぼや・八光堂として移転リニューアルした旨のお知らせがあります。来店前に各社の公式サイトか電話でご確認ください。本郷美術骨董館は、下の「買取業者の対応エリアと買取方法」の一覧（2026年11月5日確認）には含めていません。",
+  },
+  tokyo: {
+    checkedOn: "2026年12月15日",
+    lead: "東京都内で骨董品・美術品の持ち込みを受け付ける店舗を、骨董・美術の専門店を中心に12か所まとめました。銀座に5か所（古美術八光堂・なんぼや・秋華洞・古美術ささき・アート買取協会）があり、1日で複数の店舗を回って査定額を比べられます。ほかは文京区本郷、世田谷区の瀬田と北沢、中野区、目黒区、板橋区、杉並区です。日曜・祝日は休みの店が多いため、土日に持ち込む場合は、年中無休の古美術八光堂・なんぼやや、日・祝も営業する本郷美術骨董館が候補になります。",
+    rows: [
+      { shop: "古美術八光堂 銀座本店", address: "中央区銀座5-7-4 鳩居堂ビル6F", access: "東京メトロ「銀座駅」A2番出口から徒歩約1分", hours: "10:00〜18:00・年中無休（年末年始などは臨時休業あり）", source: "古美術八光堂 銀座本店", sourceUrl: "https://www.hakkoudo.com/shop/ginza-shop/", review: "/review/hakkoudo/" },
+      { shop: "なんぼや 銀座本店", address: "中央区銀座5-7-4 鳩居堂ビルB1F", access: "東京メトロ「銀座駅」A2出口から徒歩1分程度", hours: "10:00〜19:30", source: "なんぼや 東京都の骨董品買取店舗一覧", sourceUrl: "https://nanboya.com/kottou-kaitori/shop/tokyo/", review: "/review/nanboya/" },
+      { shop: "秋華洞（絵画骨董買取プロ）", address: "中央区銀座6-4-8 曽根ビル7F", access: "「銀座駅」C3出口から徒歩5分", hours: "月〜土 10:00〜18:00・日祝休み", source: "秋華洞 アクセス", sourceUrl: "https://www.aojc.co.jp/access/", review: "/review/shukado/" },
+      { shop: "古美術ささき 銀座店", address: "中央区銀座1-14-7 吉澤ビル1F", access: "店頭買取は事前の連絡が必要", hours: "11:00〜18:00・日祝休み", source: "古美術ささき 公式サイト", sourceUrl: "https://www.kobijutsu.ne.jp/", review: "/review/sasaki/" },
+      { shop: "アート買取協会 東京支社", address: "中央区銀座8-18-4 東銀座ビル7F", access: "都営大江戸線「築地市場駅」A3出口から徒歩2分・日比谷線「東銀座駅」6番出口から徒歩5分", hours: "9:30〜18:30・日祝休み（来店日時を予約する流れ）", source: "アート買取協会 東京支社", sourceUrl: "https://www.artkaitori.com/company-profile/tokyo/", review: "/review/artkaitori/" },
+      { shop: "本郷美術骨董館 東大赤門前本店", address: "文京区本郷5-25-17 本郷美術ビル2F", access: "丸ノ内線・大江戸線「本郷三丁目駅」から徒歩5分", hours: "月〜土 10:00〜18:00、日・祝 10:00〜17:00", source: "本郷美術骨董館 東大赤門前本店", sourceUrl: "https://www.hongou.jp/honten/", review: "/review/hongou/" },
+      { shop: "本郷美術骨董館 世田谷支店", address: "世田谷区瀬田2-20-15 ボンアート瀬田1F", access: "東急大井町線「上野毛駅」から徒歩10分・専用駐車場あり", hours: "月〜土 10:00〜18:00、日・祝 10:00〜17:00", source: "本郷美術骨董館 世田谷支店", sourceUrl: "https://www.hongou.jp/setagaya/", review: "/review/hongou/" },
+      { shop: "古美術ささき 本店", address: "世田谷区北沢3-2-11 レガーロ東北沢1F", access: "小田急線「東北沢駅」東口から徒歩3〜4分・店頭買取は事前の連絡が必要", hours: "11:00〜18:00・日祝休み", source: "古美術ささき 公式サイト", sourceUrl: "https://www.kobijutsu.ne.jp/", review: "/review/sasaki/" },
+      { shop: "緑和堂 東京支店", address: "中野区新井2-1-16", access: "JR「中野駅」から徒歩7分", hours: "11:00〜18:30・水曜定休", source: "緑和堂 店舗一覧", sourceUrl: "https://www.ryokuwado.com/shop-list/", review: "/review/ryokuwado/" },
+      { shop: "緑和堂 自由が丘支店", address: "目黒区緑が丘2-7-11 グレイス自由が丘1階", access: "東急線「自由が丘駅」から徒歩5分", hours: "11:00〜18:30・水曜定休", source: "緑和堂 店舗一覧", sourceUrl: "https://www.ryokuwado.com/shop-list/", review: "/review/ryokuwado/" },
+      { shop: "福和堂", address: "板橋区南常盤台1-15-10", access: "来店前に電話での相談をおすすめします", hours: "受付 8:00〜19:00（事前予約を除く）", source: "福和堂 公式サイト", sourceUrl: "https://fk-vintage.com/", review: "/review/fk-vintage/" },
+      { shop: "キングラム 荻窪店", address: "杉並区上荻1-18-14 キャッスル荻窪101", access: "総合リユース店（骨董品・茶道具も買取品目）", hours: "10:00〜18:45（買取受付18:30まで）", source: "キングラム 東京都の店舗一覧", sourceUrl: "https://kingram.jp/shop/area/kanto/tokyo/", review: "/review/kingram/" },
+    ],
+    note: "※ 所在地・営業時間は各社の公式サイトで2026年12月15日に確認した内容です（古美術ささきは2026年12月9日確認）。都内のすべての店舗を網羅したものではなく、なんぼやは東京都の骨董品買取の店舗一覧に銀座本店を含む42店舗（このほかパートナー運営の文京白山店）、キングラムは東京都の店舗一覧に10店舗を掲載しています。予約制の場合や臨時休業があるため、来店前に各社の公式サイトか電話でご確認ください。本郷美術骨董館・アート買取協会・福和堂は、下の「買取業者の対応エリアと買取方法」の一覧（2026年11月5日確認）には含めていません。",
   },
 };
 
@@ -435,7 +460,7 @@ export default async function AreaPage({ params }: Props) {
     { q: `${area.fullName}で骨董品を売るならどこがおすすめ？`, a: `${area.fullName}に対応する買取業者の複数に査定を依頼し、最も高い金額を提示した業者に売却するのが基本です。${bestCompanies.length > 0 ? `当サイトでは、${bestNames}を含む業者の対応エリア・買取方法を掲載しています。` : ""}出張・宅配・店頭から、ご都合に合う方法をお選びください。` },
     { q: `${area.fullName}は出張買取に対応していますか？`, a: `出張買取の対応エリアは業者ごとに異なります。このページの業者一覧の「対応エリア」欄と各社の公式サイトで、${area.fullName}が対象かどうかと出張費の有無をご確認ください。` },
     { q: `${area.fullName}で査定だけ受けることはできますか？`, a: `査定だけの依頼を受け付けるかどうか、査定料やキャンセル料がかかるかどうかは、業者ごとに異なります。申し込みの前に、各社の公式サイトでご確認ください。` },
-    ...(areaShops[slug] ? [{ q: `${area.name}市内で骨董品を持ち込める店はどこですか？`, a: `当サイトが各社の公式サイトで確認した範囲（${areaShops[slug].checkedOn}）では、${areaShops[slug].rows.map((r) => `${r.shop}（${r.address.replace(new RegExp(`^${area.name}市`), "")}）`).join("、")}の${areaShops[slug].rows.length}か所です。営業時間や予約の要否は店舗ごとに異なるため、来店前に各社の公式サイトでご確認ください。` }] : []),
+    ...(areaShops[slug] ? [{ q: `${slug === "tokyo" ? "東京都内" : `${area.name}市内`}で骨董品を持ち込める店はどこですか？`, a: `当サイトが各社の公式サイトで確認した範囲（${areaShops[slug].checkedOn}）では、${areaShops[slug].rows.map((r) => `${r.shop}（${r.address.replace(new RegExp(`^${area.name}市`), "")}）`).join("、")}の${areaShops[slug].rows.length}か所です。営業時間や予約の要否は店舗ごとに異なるため、来店前に各社の公式サイトでご確認ください。` }] : []),
   ];
   const shops = areaShops[slug];
   const areaFaqSchema = {
