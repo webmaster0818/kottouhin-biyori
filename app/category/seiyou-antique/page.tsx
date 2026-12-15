@@ -2,16 +2,76 @@ import Link from "next/link";
 import { Metadata } from "next";
 import SiteHeader from "@/app/components/SiteHeader";
 import SiteFooter from "@/app/components/SiteFooter";
-import companies from "@/data/companies.json";
+import PublishedPriceTable, { yen, type PriceGroup } from "@/app/components/PublishedPriceTable";
 
 export const metadata: Metadata = {
-  title: "西洋アンティーク買取｜家具・食器・時計の査定ポイント｜骨董品買取びより",
-  description: "西洋アンティークの買取について、査定のポイントをご説明します。アンティーク家具・食器・時計・絵画の種類別の解説、主なブランド、高額査定のためのポイントを掲載しています。",
+  title: "西洋アンティークの買取・査定｜ガレ・マイセン・オルゴールの公開価格22件と確認点｜骨董品買取びより",
+  description: "西洋アンティークの買取価格を、緑和堂・日晃堂・バイセルの公式サイトで確認した22件（1万円〜65万円）で掲載。ガラス工芸・陶磁器・オルゴール・時計の価格の幅、刻印やホールマークの見方、品目別の買取ページをご案内します（2026年12月15日確認）。",
   alternates: { canonical: "/category/seiyou-antique" },
 };
 
-const hikakaku = companies.find((c) => c.id === "hikakaku")!;
-const tifana = companies.find((c) => c.id === "tifana")!;
+
+const priceGroups: PriceGroup[] = [
+  {
+    name: "ガラス工芸",
+    rows: [
+      { item: "アルジー・ルソー 花瓶（ギリシャの奏者）", shop: "日晃堂", kind: "買取参考価格", price: 650000, url: "https://nikkoudou-kottou.com/results/antique/" },
+      { item: "ドーム・ナンシー『柿文ランプ』", shop: "緑和堂", kind: "買取価格", date: "2026年9月29日", price: 600000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+      { item: "エミール・ガレ 蘭文リキュールセット", shop: "日晃堂", kind: "買取参考価格", price: 200000, url: "https://nikkoudou-kottou.com/results/antique/" },
+      { item: "ドーム・ナンシー『タネツケバナ文花瓶』", shop: "緑和堂", kind: "買取価格", date: "2026年8月21日", price: 200000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+      { item: "エミール・ガレ 紫陽花文花瓶", shop: "日晃堂", kind: "買取参考価格", price: 150000, url: "https://nikkoudou-kottou.com/results/antique/" },
+      { item: "サンルイ ペーパーウェイト ダリア 2点", shop: "緑和堂", kind: "買取価格", date: "2026年7月31日", price: 65000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+      { item: "ドーム 風景文花瓶", shop: "日晃堂", kind: "買取参考価格", price: 50000, url: "https://nikkoudou-kottou.com/results/antique/" },
+      { item: "エミール・ガレ 花文花瓶", shop: "日晃堂", kind: "買取参考価格", price: 40000, url: "https://nikkoudou-kottou.com/results/antique/" },
+      { item: "ルネ・ラリック『オパールセント オルキデ』", shop: "緑和堂", kind: "買取価格", date: "2026年8月31日", price: 35000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+    ],
+  },
+  {
+    name: "陶磁器・人形",
+    rows: [
+      { item: "ハインツ・ヴェルナー アラビアンナイト", shop: "日晃堂", kind: "買取参考価格", price: 150000, url: "https://nikkoudou-kottou.com/results/antique/" },
+      { item: "ロイヤルコペンハーゲン『フローラダニカプレート』", shop: "緑和堂", kind: "買取価格", date: "2026年9月28日", price: 130000, url: "https://www.ryokuwado.com/genre/tableware/" },
+      { item: "リヤドロ（LLADRO）など8点", shop: "バイセル", kind: "買取金額", date: "2026年6月25日", price: 35200, url: "https://buysell-kaitori.com/antique/westernantique/" },
+      { item: "マイセン 羊飼いの休息／羊飼いの恋人", shop: "日晃堂", kind: "買取参考価格", price: 30000, url: "https://nikkoudou-kottou.com/results/antique/" },
+      { item: "マイセン『アラビアンナイト 陶板』", shop: "緑和堂", kind: "買取価格", date: "2026年7月31日", price: 25000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+      { item: "ロイヤルコペンハーゲン 眠り猫 フィギュリン", shop: "緑和堂", kind: "買取価格", date: "2026年8月29日", price: 10000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+    ],
+  },
+  {
+    name: "オルゴール・時計",
+    rows: [
+      { item: "リュージュ シンギングバードボックス（解説書・箱付き）", shop: "緑和堂", kind: "買取価格", date: "2026年8月31日", price: 180000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+      { item: "リージュ シンキングバード", shop: "日晃堂", kind: "買取参考価格", price: 55000, url: "https://nikkoudou-kottou.com/results/antique/" },
+      { item: "ワルミンク ゼンマイ式置時計", shop: "緑和堂", kind: "買取価格", date: "2026年10月26日", price: 27000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+      { item: "フランツヘルムレ 置時計", shop: "緑和堂", kind: "買取価格", date: "2026年8月30日", price: 25000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+    ],
+  },
+  {
+    name: "銅器・喫煙具",
+    rows: [
+      { item: "ダントニアン『ブライヤー』", shop: "緑和堂", kind: "買取価格", date: "2026年8月10日", price: 140000, url: "https://www.ryokuwado.com/genre/western-antique/" },
+      { item: "フェリックス・シャルパンティエ 男性の胸像", shop: "日晃堂", kind: "買取参考価格", price: 30000, url: "https://nikkoudou-kottou.com/results/antique/" },
+      { item: "アールヌーヴォー ブロンズ花瓶", shop: "日晃堂", kind: "買取参考価格", price: 15000, url: "https://nikkoudou-kottou.com/results/antique/" },
+    ],
+  },
+];
+
+const CHECKED = "2026年12月15日";
+const allRows = priceGroups.flatMap((g) => g.rows);
+const rangeText = (rows: { price: number }[]) => `${yen(Math.min(...rows.map((r) => r.price)))}〜${yen(Math.max(...rows.map((r) => r.price)))}`;
+const itemPages = [
+  ["/category/antique-glass/", "アンティークガラス", "ガレ・ドーム・ラリックなどのガラス工芸"],
+  ["/category/seiyou-touki/", "西洋陶器", "マイセン・ロイヤルコペンハーゲンなどの食器"],
+  ["/category/figurine/", "フィギュリン", "陶磁器の人形・置物"],
+  ["/category/ginki/", "銀器", "スターリングシルバーとホールマーク"],
+  ["/category/antique-kagu/", "アンティーク家具", "椅子・キャビネットなどの大型品"],
+  ["/category/orgel/", "オルゴール", "リュージュ・ディスクオルゴール"],
+  ["/category/kodokei/", "古時計", "置時計・掛時計"],
+  ["/category/kaichu-dokei/", "懐中時計", "金無垢・銀無垢のケースの時計"],
+  ["/category/bisque-doll/", "ビスクドール", "ジュモーなどの人形"],
+  ["/category/baccarat/", "バカラ", "クリスタルのグラス・花瓶"],
+  ["/category/persian-carpet/", "ペルシャ絨毯", "産地・工房・織りの細かさ"],
+];
 
 const categories = [
   {
@@ -133,7 +193,7 @@ const beforeSelling = [
 const faqs = [
   {
     q: "西洋アンティークの買取相場はどれくらいですか？",
-    a: "品目・作家・ブランド・時代・状態による差が大きく、一律の金額はお示ししていません。同じアンティーク食器でも、量産された実用品と名窯の手描き品では、評価の前提がまったく異なります。実際の査定額は、複数の業者の無料査定でご確認ください。",
+    a: `緑和堂・日晃堂・バイセルが公式サイトで公開している価格から選んだ${allRows.length}件では、${rangeText(allRows)}です。${priceGroups.map((g) => `${g.name}は${rangeText(g.rows)}`).join("、")}です（${CHECKED}確認）。品目・作家・年代・状態による差が大きいため、実際の査定額は複数の業者の無料査定でご確認ください。`,
   },
   {
     q: "黒ずんだ銀器は磨いてから査定に出すべきですか？",
@@ -203,12 +263,38 @@ export default function SeiyouAntiquePage() {
         <section className="bg-[#3B2416] text-white">
           <div className="max-w-4xl mx-auto px-4 py-14 md:py-20 text-center">
             <h1 className="font-serif-jp text-3xl md:text-4xl font-bold mb-6 leading-tight">
-              西洋アンティーク買取<br className="hidden md:inline" />家具・食器・時計の査定ポイント
+              西洋アンティークの買取と査定<br className="hidden md:inline" />公開価格と品目別の確認点
             </h1>
             <p className="text-lg text-amber-100 max-w-2xl mx-auto leading-relaxed">
               ヨーロッパの家具、食器、時計、ジュエリーなど<br className="hidden md:inline" />
               西洋アンティークの買取について、査定のポイントをご説明します。
             </p>
+          </div>
+        </section>
+
+        {/* 価格の即答・公開価格の表 */}
+        <section className="pt-12 md:pt-16">
+          <div className="max-w-4xl mx-auto px-4">
+            <div className="bg-white border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-10">
+              <p className="font-serif-jp font-bold text-[#2C1810] mb-2">西洋アンティークの公開買取価格は、下の表の{allRows.length}件で{rangeText(allRows)}です</p>
+              <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
+                緑和堂・日晃堂・バイセルの公式サイトに掲載された価格から{allRows.length}件を選んで分類すると、{priceGroups.map((g) => `${g.name}は${rangeText(g.rows)}（${g.rows.length}件）`).join("、")}です。査定では、作者や窯の刻印、年代、欠けや修復の有無、箱や説明書の有無が確認されます（{CHECKED}確認）。
+              </p>
+            </div>
+            <div className="mb-6 pb-3 border-b border-[#2C1810]/70">
+              <h2 className="font-serif-jp text-2xl md:text-3xl font-bold text-[#2C1810]">ガラス・陶磁器・オルゴールの公開買取価格{allRows.length}件</h2>
+            </div>
+            <PublishedPriceTable groups={priceGroups} caption={`各社の西洋アンティーク・食器のページに掲載された価格から抜粋して分類（${CHECKED}確認）`} />
+            <p className="text-xs text-[#8B7D72] mt-3 leading-relaxed">※ 各社が西洋アンティークとして掲載している品で、製造から100年未満の品を含みます。「買取参考価格」は日晃堂の表記です。各社とも、状態などによって価格が変わると記載しています。日晃堂とバイセルはBuySell Technologiesのグループです。</p>
+            <h2 className="font-serif-jp text-xl font-bold text-[#2C1810] mt-10 mb-4">売りたい品目が決まっている場合のページ</h2>
+            <ul className="grid sm:grid-cols-2 gap-3">
+              {itemPages.map(([href, name, d]) => (
+                <li key={href} className="bg-white rounded border border-[#E0D5C8] p-4 text-sm text-[#5C4A3A]">
+                  <Link href={href} className="font-bold text-[#8B4513] underline hover:no-underline">{name}の買取</Link>
+                  <span className="block mt-1">{d}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
