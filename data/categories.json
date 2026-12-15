@@ -1876,6 +1876,36 @@
           }
         ],
         "after": "のページで確認できます。"
+      },
+      {
+        "text": "長郭・細郭・広郭・中郭の見分け方と買受価格は、",
+        "links": [
+          {
+            "href": "/learn/tenpo-tsuho/",
+            "label": "天保通宝の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "昭和62年・64年など500円玉の年号別の目安は、",
+        "links": [
+          {
+            "href": "/learn/gohyakuen-dama/",
+            "label": "500円玉の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "ギザのない10円玉の製造枚数と昭和61年後期の目安は、",
+        "links": [
+          {
+            "href": "/learn/juen-dama/",
+            "label": "10円玉の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
       }
     ],
     "dateModified": "2026-12-15",
@@ -14880,6 +14910,26 @@
           {
             "href": "/learn/ichien-satsu/",
             "label": "1円札の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "岩倉具視の500円札2種類の見分け方と目安は、",
+        "links": [
+          {
+            "href": "/learn/gohyakuen-satsu/",
+            "label": "500円札の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "黒・青の記番号で分かれる千円札の目安は、",
+        "links": [
+          {
+            "href": "/learn/ito-hirobumi-senen-satsu/",
+            "label": "伊藤博文の千円札の価値"
           }
         ],
         "after": "のページでご説明しています。"
