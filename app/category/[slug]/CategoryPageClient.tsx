@@ -286,6 +286,7 @@ const fakeIdentificationTips: Record<string, { title: string; text: string }[]> 
 // 思文閣はオークション出品が中心、本郷美術骨董館は品目別の買取条件を未確認のため、品目ごとの比較には載せず、業者レビューと一覧にのみ掲載する。
 // 2026-12-12 追加の4社（古美術こもれび・うるココ・北岡技芳堂・寺島コイン）と、2026-12-13 追加の3社（永楽美術・花きりこ・蔵の美）も、品目ごとの買取条件を確認していないため同じ扱いにする
 const CATEGORY_COMPARE_EXCLUDE = new Set(["shibunkaku", "hongou", "komorebi", "urucoco", "kitaoka-gihodo", "terashima-coin", "eiraku-bijutsu", "hanakiriko", "kuranobi"]);
+const CATEGORY_COMPARE_COMPANIES = companies.filter((company) => !CATEGORY_COMPARE_EXCLUDE.has(company.id));
 
 type ArtistRow = { slug: string; name: string; count: number; topTitle: string; topHammer: string; verifiedAt: string };
 
@@ -658,17 +659,17 @@ export default function CategoryPageClient({
           </section>
         )}
 
-        {/* 3-Company Comparison（推奨業者を設定していないカテゴリでは出さない） */}
+        {/* 掲載業者の比較（推奨業者を設定していないカテゴリでは出さない） */}
         {cat.bestCompany && (
         <section className="py-12 md:py-16 bg-white">
           <div className="max-w-5xl mx-auto px-4">
             <div className="mb-8 pb-3 border-b border-[#2C1810]/70">
               <h2 className="font-serif-jp text-2xl md:text-3xl font-bold text-[#2C1810]">
-                {cat.name}買取業者3社の比較
+                {cat.name}買取業者{CATEGORY_COMPARE_COMPANIES.length}社の比較
               </h2>
             </div>
             <div className="space-y-6">
-              {companies.filter((company) => !CATEGORY_COMPARE_EXCLUDE.has(company.id)).map((company) => (
+              {CATEGORY_COMPARE_COMPANIES.map((company) => (
                 <article key={company.id} className="bg-white rounded overflow-hidden border border-[#E0D5C8]">
                   <div className="p-6 md:p-8">
                     <div className="flex items-start gap-4 mb-4">
