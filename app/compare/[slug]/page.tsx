@@ -25,6 +25,7 @@ type Compare = {
   analysis?: string[];
   // 同じグループの2社を比べるページでは「複数の業者に一括査定」の案内を出さない
   hideMultiQuoteNote?: boolean;
+  updatedAt?: string; // 例: "2026-12-16"（未指定は 2026-06-07）
 };
 
 const SITE = "https://kottokaitori-biyori.com";
@@ -66,7 +67,7 @@ export default async function ComparePage({ params }: Props) {
     headline: c.title,
     description: c.subtitle,
     datePublished: "2026-06-07T00:00:00+09:00",
-    dateModified: "2026-06-07T00:00:00+09:00",
+    dateModified: `${c.updatedAt ?? "2026-06-07"}T00:00:00+09:00`,
     author: { "@type": "Organization", name: "骨董品買取びより", url: `${SITE}/about/` },
     publisher: { "@type": "Organization", name: "骨董品買取びより", url: SITE },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },

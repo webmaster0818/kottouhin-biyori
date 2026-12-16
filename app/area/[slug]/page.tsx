@@ -115,6 +115,12 @@ const areaMetaOverride: Record<string, { title: string; description: string; h1:
     h1: "東京都の骨董品買取おすすめ業者と、都内で持ち込める店舗",
     dateModified: "2026-12-15",
   },
+  shizuoka: {
+    title: "静岡の美術品・骨董品買取｜静岡市内の店舗5か所・県内の買取実績17件・出張対応19社【2026年12月】｜骨董品買取びより",
+    description: "静岡市・静岡県で美術品や骨董品を売るときの買取業者を比較しています。緑和堂が公開する県内の絵画・茶道具などの買取実績17件（8,000円〜500万円・中央値4万2,000円）、静岡市内で持ち込める総合買取店5か所の所在地と営業時間、静岡県への出張・宅配に対応する19社を掲載しています（2026年12月16日確認）。",
+    h1: "静岡県静岡市の美術品・骨董品買取おすすめ業者と、市内で持ち込める店舗",
+    dateModified: "2026-12-16",
+  },
 };
 
 // エリア内で持ち込みできる店舗（任意。各社の公式の店舗ページで確認できたものだけ）
@@ -160,6 +166,56 @@ const areaShops: Record<string, { checkedOn: string; lead: string; rows: { shop:
     ],
     note: "※ 所在地・営業時間は各社の公式サイトで2026年12月15日に確認した内容です（古美術ささきは2026年12月9日確認）。都内のすべての店舗を網羅したものではなく、なんぼやは東京都の骨董品買取の店舗一覧に銀座本店を含む42店舗（このほかパートナー運営の文京白山店）、キングラムは東京都の店舗一覧に10店舗を掲載しています。予約制の場合や臨時休業があるため、来店前に各社の公式サイトか電話でご確認ください。本郷美術骨董館・アート買取協会・福和堂は、下の「買取業者の対応エリアと買取方法」の一覧（2026年11月5日確認）には含めていません。",
   },
+  shizuoka: {
+    checkedOn: "2026年12月16日",
+    lead: "静岡市内で品物を持ち込める店舗は、当サイトが各社の公式サイトで確認した範囲で5か所あります（1か所は2026年12月25日開店予定）。いずれも貴金属やブランド品なども扱う総合買取店で、骨董・美術品だけを専門に扱う店舗は含まれていません。作家の絵画や茶道具、箱書きのある品は、美術品を専門に扱う業者の出張・宅配買取の査定額とも比べてください。",
+    rows: [
+      { shop: "おたからや 静岡本店", address: "静岡市葵区呉服町2丁目7-3", access: "JR「静岡駅」北口から徒歩6分", hours: "10:00〜19:00・年中無休（年末年始を除く）", source: "おたからや 静岡本店", sourceUrl: "https://www.otakaraya.jp/shop/shizuoka-honten/", review: "/review/otakaraya/" },
+      { shop: "おたからや 新静岡駅前店", address: "静岡市葵区伝馬町1-3 サンタ・マーサビル 1階C区画", access: "新静岡セノバ「けやき通り口」から徒歩約1分", hours: "10:00〜19:00・年中無休（年末年始を除く）", source: "おたからや 静岡市の店舗一覧", sourceUrl: "https://www.otakaraya.jp/shop/shizuoka/shizuoka_shi/", review: "/review/otakaraya/" },
+      { shop: "おたからや 静岡大橋西店", address: "静岡市駿河区東新田2丁目5-30", access: "川原通り沿い・静岡大橋西交差点すぐ（近隣駐車場あり）", hours: "10:00〜19:00・年中無休（年末年始を除く）", source: "おたからや 静岡大橋西店", sourceUrl: "https://www.otakaraya.jp/shop/shizuoka-oohashinishi/", review: "/review/otakaraya/" },
+      { shop: "おたからや エスポット清水天王店", address: "静岡市清水区天王南2-1 エスポット清水天王 1階", access: "静鉄バス「清水警察署前」から徒歩約2分（敷地内に無料駐車場あり）", hours: "10:00〜19:00・年中無休（年末年始を除く）", source: "おたからや エスポット清水天王店", sourceUrl: "https://www.otakaraya.jp/shop/ep-shimizutennou/", review: "/review/otakaraya/" },
+      { shop: "バイセル 静岡西脇店（2026年12月25日開店予定）", address: "静岡市駿河区西脇33-1", access: "バス停「中村町下」から徒歩2分（店舗敷地内に駐車場あり）", hours: "10:00〜19:00（開店前は予約のみ受付）", source: "バイセル 静岡西脇店", sourceUrl: "https://buysell-kaitori.com/store/shizuoka-nishiwaki/", review: "/review/buysell/" },
+    ],
+    note: "※ 所在地・営業時間は各社の公式サイトで2026年12月16日に確認した内容です。市内のすべての店舗を網羅したものではありません。福ちゃんの静岡店（事前予約が必要）は、所在地を確認できていないため表に含めていません。おたからやは、浜松市・富士市・焼津市・磐田市・湖西市・菊川市などにも店舗を掲載しています。来店前に電話で品目を伝え、骨董品・美術品の査定を受けられるかをご確認ください。",
+  },
+};
+
+// 県内の買取実績（任意。業者の公式ページに地域・金額・買取日が載っている美術品・骨董品だけ）
+const areaRecords: Record<string, { h: string; lead: string; caption: string; rows: string[][]; note: string; sourceUrl: string; source: string }> = {
+  shizuoka: {
+    h: "静岡県内で買い取られた美術品・骨董品の例（17件）",
+    lead: "緑和堂の静岡県のページには、お客様の地域・金額・買取日のついた買取実績が掲載されています。このうち2024年以降の絵画・茶道具・工芸品など17件を表にまとめました。金額は8,000円〜500万円、中央値は4万2,000円で、10万円以上は4件です。静岡市の品は4件で、1万円〜6万8,000円でした。",
+    caption: "緑和堂が公開する静岡県の買取実績（美術品・骨董品のみ・2026年12月16日確認）",
+    rows: [
+      ["亀文堂 波多野正平「月明梅香 象嵌 鉄瓶」", "5,000,000円", "藤枝市・出張買取", "2025年1月19日"],
+      ["純銀 霰湯沸", "200,000円", "三島市・宅配買取", "2026年3月16日"],
+      ["井上直久「クリスタルショップ」", "150,000円", "磐田市・出張買取", "2026年5月30日"],
+      ["村上隆「パンダと子パンダとお花ボール」", "110,000円", "浜松市中央区・出張買取", "2026年5月21日"],
+      ["宋 李迪「風雨歸牧圖」", "70,000円", "富士市・宅配買取", "2025年6月26日"],
+      ["前島秀章「鬼の居ぬま」", "68,000円", "静岡市・宅配買取", "2025年6月26日"],
+      ["鈴木政輝「帆船」", "65,000円", "浜松市・出張買取", "2026年3月19日"],
+      ["清課堂「南鐐青海盆」", "50,000円", "浜松市・出張買取", "2025年5月19日"],
+      ["山口一郎「花 黄」", "42,000円", "浜松市・店頭買取", "2026年5月17日"],
+      ["ピエール・ルシュール 風景画", "40,000円", "浜松市・出張買取", "2026年4月3日"],
+      ["谷本ためひろ「パリの魚屋さん」", "32,000円", "静岡市葵区・出張買取", "2026年5月2日"],
+      ["リヤドロ「華の姉妹」", "30,000円", "静岡市・店頭買取", "2024年2月29日"],
+      ["伴清一郎「金魚遣い」", "25,000円", "浜松市中央区・出張買取", "2026年6月9日"],
+      ["輪島塗 萩蒔絵光琳形 硯箱", "25,000円", "焼津市・出張買取", "2026年2月28日"],
+      ["金谷五郎三郎「毛織薬鑵」", "20,000円", "磐田市・店頭買取", "2026年11月22日"],
+      ["加藤卓男「ラスター彩 陶板 ループタイ」", "10,000円", "静岡市・出張買取", "2024年3月17日"],
+      ["江崎べっ甲店 茶杓", "8,000円", "浜松市・宅配買取", "2026年5月25日"],
+    ],
+    note: "※ 万年筆・時計・喫煙具・模型・古銭などは除いています。中央値と件数は当サイトの集計です。緑和堂の店舗は静岡県内にないため、「店頭買取」は県外の店舗での買取とみられます。買取価格は当日の価格で、同じ作家・品目でも状態や付属品によって変わります。このほかバイセルの公式サイトには、静岡市葵区で日本画3点（後藤純男「斑鳩初秋」など）を合計1万6,500円で買い取った実績（2026年5月4日）が掲載されています（2026年12月7日確認）。",
+    source: "緑和堂 静岡県の骨董品・美術品買取",
+    sourceUrl: "https://www.ryokuwado.com/area/shizuoka/",
+  },
+};
+
+// エリア固有のFAQ（任意）
+const areaExtraFaqs: Record<string, { q: string; a: string }[]> = {
+  shizuoka: [
+    { q: "静岡で絵画などの美術品を売るには、どの方法がありますか？", a: "美術品を専門に扱う業者の出張買取か宅配買取と、静岡市内の総合買取店への持ち込みがあります。緑和堂は公式サイトに「静岡県全域にて出張買取・宅配買取承ります」と記載し、浜松市・磐田市・静岡市などでの絵画の買取実績を公開しています（2026年12月16日確認）。作家名や鑑定書が分かる絵画は、写真で複数の業者に査定を依頼してから、訪問を受けるかどうかを決めてください。" },
+  ],
 };
 
 const sellingTips: Record<string, { title: string; text: string }[]> = {
@@ -324,8 +380,10 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "水戸徳川家ゆかりの古美術", reason: "城下町としての文化的蓄積" },
   ],
   shizuoka: [
-    { item: "駿河竹千筋細工・駿河漆器", reason: "地域の伝統工芸として評価される" },
-    { item: "茶道具", reason: "茶どころとして茶器の需要がある" },
+    { item: "駿河竹千筋細工", reason: "国の伝統的工芸品(1976年指定)・静岡県の郷土工芸品" },
+    { item: "駿河雛具・駿河雛人形", reason: "国の伝統的工芸品(1994年指定)" },
+    { item: "駿河漆器・駿河蒔絵", reason: "静岡県の郷土工芸品(1980年指定)" },
+    { item: "賤機焼(しずはたやき)", reason: "静岡県の郷土工芸品(1980年指定)" },
   ],
   hamamatsu: [
     { item: "茶道具・古美術", reason: "遠州地方の旧家から出ることがある" },
@@ -386,7 +444,7 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
 };
 
 // 品目の根拠が国・県の指定だけのエリア（需要・高額査定の出典が無いため、見出しを指定の事実に合わせる）
-const designatedCraftAreas = new Set(["utsunomiya", "otsu", "saitama", "kanazawa", "wakayama", "matsuyama", "takamatsu", "kumamoto", "kagoshima", "naha"]);
+const designatedCraftAreas = new Set(["utsunomiya", "otsu", "saitama", "kanazawa", "wakayama", "matsuyama", "takamatsu", "kumamoto", "kagoshima", "naha", "shizuoka"]);
 
 // 地方区分（同じ地方のエリアページへの導線用）
 const AREA_REGIONS: { name: string; slugs: string[] }[] = [
@@ -464,8 +522,10 @@ export default async function AreaPage({ params }: Props) {
     { q: `${area.fullName}は出張買取に対応していますか？`, a: `出張買取の対応エリアは業者ごとに異なります。このページの業者一覧の「対応エリア」欄と各社の公式サイトで、${area.fullName}が対象かどうかと出張費の有無をご確認ください。` },
     { q: `${area.fullName}で査定だけ受けることはできますか？`, a: `査定だけの依頼を受け付けるかどうか、査定料やキャンセル料がかかるかどうかは、業者ごとに異なります。申し込みの前に、各社の公式サイトでご確認ください。` },
     ...(areaShops[slug] ? [{ q: `${slug === "tokyo" ? "東京都内" : `${area.name}市内`}で骨董品を持ち込める店はどこですか？`, a: `当サイトが各社の公式サイトで確認した範囲（${areaShops[slug].checkedOn}）では、${areaShops[slug].rows.map((r) => `${r.shop}（${r.address.replace(new RegExp(`^${area.name}市`), "")}）`).join("、")}の${areaShops[slug].rows.length}か所です。営業時間や予約の要否は店舗ごとに異なるため、来店前に各社の公式サイトでご確認ください。` }] : []),
+    ...(areaExtraFaqs[slug] ?? []),
   ];
   const shops = areaShops[slug];
+  const records = areaRecords[slug];
   const areaFaqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -540,6 +600,39 @@ export default async function AreaPage({ params }: Props) {
                 </table>
               </div>
               <p className="text-xs text-[#8B7D72] mt-3 leading-relaxed">{shops.note}</p>
+            </div>
+          </section>
+        )}
+
+        {records && (
+          <section className="pt-10 md:pt-14">
+            <div className="max-w-4xl mx-auto px-4">
+              <h2 className="font-serif-jp text-xl md:text-2xl font-bold text-[#2C1810] mb-3">{records.h}</h2>
+              <p className="text-[#5C4A3A] leading-relaxed text-sm md:text-base mb-4">{records.lead}</p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse bg-white">
+                  <caption className="text-xs text-[#8B7D72] text-left mb-2">{records.caption}</caption>
+                  <thead>
+                    <tr className="bg-[#F5ECD7] text-[#2C1810]">
+                      {["品物", "買取価格", "地域・方法", "買取日"].map((h) => (
+                        <th key={h} className="text-left font-bold p-3 border border-[#E0D5C8]">{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {records.rows.map((row) => (
+                      <tr key={row[0]} className="text-[#5C4A3A] align-top">
+                        {row.map((cell, ci) => (
+                          <td key={ci} className={`p-3 border border-[#E0D5C8] ${ci === 0 ? "font-bold text-[#2C1810]" : ci === 1 ? "whitespace-nowrap" : ""}`}>{cell}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-[#8B7D72] mt-3 leading-relaxed">
+                {records.note}出典：<a href={records.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-[#8B4513] underline">{records.source}</a>
+              </p>
             </div>
           </section>
         )}
