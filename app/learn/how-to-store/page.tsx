@@ -444,7 +444,7 @@ export default function HowToStorePage() {
                 </p>
                 <h3 className="font-serif-jp text-lg font-bold text-[#8B4513] mt-6 mb-3">古銭：素手で触らない・磨かない</h3>
                 <p>
-                  古銭は必ず縁を持ち、表面に指を触れないようにします。指紋の皮脂は、時間とともに変色として定着します。緑青（ろくしょう）や黒ずみは経年の証でもあり、<strong className="text-[#8B4513]">磨いて光沢を出すと、鑑定上はむしろ減点</strong>となるのが基本です。コインホルダーやコインカプセルに入れ、湿度40〜50%の乾燥した環境で保管してください。
+                  古銭は必ず縁を持ち、表面に指を触れないようにします。指紋の皮脂は、時間とともに変色として定着します。緑青（ろくしょう）や黒ずみは経年の証でもあり、<strong className="text-[#8B4513]">磨いて光沢を出すと、鑑定上はむしろ減点</strong>となるのが基本です。コインホルダーやコインカプセルに入れ、湿度40〜50%の乾燥した環境で保管してください。造幣局と買取店の説明は、<Link href="/learn/kosen-migaku/" className="text-[#8B4513] underline hover:no-underline">古銭を磨く・洗う前に</Link>のページでご確認いただけます。
                 </p>
                 <h3 className="font-serif-jp text-lg font-bold text-[#8B4513] mt-6 mb-3">切手：ヒンジ跡・裏糊の保護</h3>
                 <p>

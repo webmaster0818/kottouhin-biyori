@@ -1946,6 +1946,46 @@
           }
         ],
         "after": "のページでご説明しています。"
+      },
+      {
+        "text": "鑑定書の料金と、付けるかどうかの目安は、",
+        "links": [
+          {
+            "href": "/learn/kosen-kantei/",
+            "label": "古銭の鑑定"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "汚れた古銭の扱い方は、",
+        "links": [
+          {
+            "href": "/learn/kosen-migaku/",
+            "label": "古銭を磨く・洗う前に"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "竜・稲・桐などの種類別の買受価格は、",
+        "links": [
+          {
+            "href": "/learn/issen-kahei/",
+            "label": "1銭硬貨の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "書体ごとの目安と当時の使われ方は、",
+        "links": [
+          {
+            "href": "/learn/wado-kaichin/",
+            "label": "和同開珎の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
       }
     ],
     "dateModified": "2026-12-15",
@@ -15153,6 +15193,16 @@
           {
             "href": "/learn/gosen-satsu/",
             "label": "5銭札の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "明治から昭和までの5円札14種類の買受価格は、",
+        "links": [
+          {
+            "href": "/learn/goen-satsu/",
+            "label": "5円札の価値"
           }
         ],
         "after": "のページでご説明しています。"
