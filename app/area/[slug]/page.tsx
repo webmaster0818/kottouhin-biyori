@@ -304,16 +304,16 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "熊野筆", reason: "国の伝統的工芸品(1975年指定)" },
   ],
   saitama: [
-    { item: "岩槻の人形", reason: "人形のまち岩槻の伝統工芸として需要" },
-    { item: "春日部桐箪笥", reason: "経済産業大臣指定の伝統的工芸品" },
+    { item: "岩槻人形", reason: "国の伝統的工芸品(2007年指定)" },
+    { item: "春日部桐箪笥", reason: "国の伝統的工芸品(1979年指定)" },
   ],
   chiba: [
     { item: "茶道具・古美術", reason: "房総の旧家から良品が出ることがある" },
     { item: "西洋アンティーク", reason: "湾岸エリアでコレクター需要がある" },
   ],
   utsunomiya: [
-    { item: "益子焼", reason: "産地・益子町を抱え専門業者が多い" },
-    { item: "茶道具", reason: "北関東で茶陶の需要が安定" },
+    { item: "益子焼", reason: "国の伝統的工芸品(1979年指定)" },
+    { item: "結城紬", reason: "国の伝統的工芸品(1977年指定)" },
   ],
   maebashi: [
     { item: "高崎だるま・郷土玩具", reason: "縁起物文化が根付く土地柄" },
@@ -332,8 +332,9 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "古楽器・蓄音機", reason: "楽器のまちとして関連品の需要" },
   ],
   kanazawa: [
-    { item: "九谷焼", reason: "加賀の名陶として全国的に高い人気" },
-    { item: "金沢漆器・加賀象嵌", reason: "加賀百万石の伝統工芸として需要" },
+    { item: "九谷焼", reason: "国の伝統的工芸品(1975年指定)" },
+    { item: "輪島塗・山中漆器", reason: "国の伝統的工芸品(1975年指定)" },
+    { item: "金沢漆器", reason: "国の伝統的工芸品(1980年指定)" },
   ],
   niigata: [
     { item: "村上木彫堆朱", reason: "国の伝統的工芸品(1976年指定)・新潟県無形文化財" },
@@ -348,42 +349,44 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "赤膚焼・奈良漆器", reason: "奈良の伝統工芸として需要" },
   ],
   wakayama: [
-    { item: "紀州漆器(黒江塗)", reason: "全国有数の漆器産地として評価" },
-    { item: "紀州箪笥", reason: "国の伝統的工芸品(1987年指定)の桐箪笥" },
+    { item: "紀州漆器", reason: "国の伝統的工芸品(1978年指定)" },
+    { item: "紀州箪笥", reason: "国の伝統的工芸品(1987年指定)" },
   ],
   otsu: [
-    { item: "信楽焼", reason: "六古窯のひとつで全国的な需要" },
-    { item: "近江の古美術", reason: "近江商人ゆかりの旧家からの供給" },
+    { item: "信楽焼", reason: "国の伝統的工芸品(1975年指定)" },
+    { item: "近江上布", reason: "国の伝統的工芸品(1977年指定)" },
   ],
   okayama: [
     { item: "備前焼", reason: "国の伝統的工芸品(1982年指定)" },
     { item: "勝山竹細工", reason: "国の伝統的工芸品(1979年指定)" },
   ],
   matsuyama: [
-    { item: "砥部焼", reason: "国の伝統的工芸品(1976年指定)・愛媛県無形文化財の磁器" },
-    { item: "桜井漆器", reason: "今治・桜井の伝統漆器として評価" },
+    { item: "砥部焼", reason: "国の伝統的工芸品(1976年指定)" },
   ],
   takamatsu: [
-    { item: "香川漆器(讃岐漆器)", reason: "蒟醤・存清など独自技法で高評価" },
-    { item: "高松藩ゆかりの古美術", reason: "城下町としての文化的蓄積" },
+    { item: "香川漆器(讃岐漆器)", reason: "国の伝統的工芸品(1976年指定)" },
   ],
   kitakyushu: [
     { item: "上野焼・小石原焼", reason: "近隣の九州陶磁器として需要" },
     { item: "小倉織", reason: "北九州の伝統織物として評価" },
   ],
   kumamoto: [
-    { item: "肥後象嵌", reason: "国の伝統的工芸品(2003年指定)の金工品" },
-    { item: "小代焼・天草陶磁器", reason: "肥後の陶磁器として需要" },
+    { item: "肥後象がん", reason: "国の伝統的工芸品(2003年指定)" },
+    { item: "小代焼・天草陶磁器", reason: "国の伝統的工芸品(2003年指定)" },
   ],
   kagoshima: [
-    { item: "薩摩焼", reason: "白薩摩・黒薩摩として全国的に高い人気" },
-    { item: "薩摩切子", reason: "幕末由来のガラス工芸として高評価" },
+    { item: "薩摩焼", reason: "国の伝統的工芸品(2002年指定)" },
+    { item: "薩摩切子", reason: "鹿児島県指定の伝統的工芸品(1989年指定)" },
   ],
   naha: [
-    { item: "壺屋焼(やちむん)", reason: "沖縄県が「沖縄を代表する焼物」と紹介する国の伝統的工芸品" },
-    { item: "琉球漆器・琉球ガラス・紅型", reason: "琉球独自の工芸として評価が高い" },
+    { item: "壺屋焼(やちむん)", reason: "国の伝統的工芸品(1976年指定)" },
+    { item: "琉球漆器", reason: "国の伝統的工芸品(1986年指定)" },
+    { item: "琉球びんがた(紅型)", reason: "国の伝統的工芸品(1984年指定)" },
   ],
 };
+
+// 品目の根拠が国・県の指定だけのエリア（需要・高額査定の出典が無いため、見出しを指定の事実に合わせる）
+const designatedCraftAreas = new Set(["utsunomiya", "otsu", "saitama", "kanazawa", "wakayama", "matsuyama", "takamatsu", "kumamoto", "kagoshima", "naha"]);
 
 // 地方区分（同じ地方のエリアページへの導線用）
 const AREA_REGIONS: { name: string; slugs: string[] }[] = [
@@ -433,7 +436,7 @@ export default async function AreaPage({ params }: Props) {
     "headline": `${area.fullName}の骨董品買取おすすめ業者`,
     "description": `${area.fullName}で骨董品を売却する際の業者選びについて、${area.fullName}対応の買取業者を比較しています。`,
     "datePublished": "2026-05-23T00:00:00+09:00",
-    "dateModified": `${areaMetaOverride[slug]?.dateModified ?? "2026-06-20"}T00:00:00+09:00`,
+    "dateModified": `${areaMetaOverride[slug]?.dateModified ?? (designatedCraftAreas.has(slug) ? "2026-12-16" : "2026-06-20")}T00:00:00+09:00`,
     "author": { "@type": "Organization", "name": "骨董品買取びより", "url": `${SITE_URL}/about/` },
     "publisher": { "@type": "Organization", "name": "骨董品買取びより", "url": SITE_URL },
     "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
@@ -694,9 +697,9 @@ export default async function AreaPage({ params }: Props) {
             <div className="max-w-4xl mx-auto px-4">
               <div className="mb-8 pb-3 border-b border-[#2C1810]/70">
                 <h2 className="font-serif-jp text-2xl md:text-3xl font-bold text-[#2C1810]">
-                  {area.fullName}で需要が高い骨董品
+                  {designatedCraftAreas.has(slug) ? `${area.fullName}周辺の指定工芸品` : `${area.fullName}で需要が高い骨董品`}
                 </h2>
-                <p className="text-[#5C4A3A] mt-3 text-sm">地域の特性により、高額査定が期待できる品目です</p>
+                <p className="text-[#5C4A3A] mt-3 text-sm">{designatedCraftAreas.has(slug) ? "国または県が伝統的工芸品に指定している、地域の主な品目です" : "地域の特性により、高額査定が期待できる品目です"}</p>
               </div>
               <div className="space-y-3">
                 {popularItems.map((p, idx) => (
