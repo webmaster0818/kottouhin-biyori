@@ -34,6 +34,8 @@ type CategoryData = {
   h1?: string;
   heroLead?: string;
   leadLinks?: { text: string; links: { href: string; label: string }[]; after?: string }[];
+  // 冒頭に置く価格一覧表（任意。検索語への答えを表で示すカテゴリだけ設定する）
+  leadTable?: { heading: string; lead?: string; caption?: string; headers: string[]; rows: string[][]; note?: string };
 };
 
 const fallbackFaqData: Record<string, { q: string; a: string }[]> = {
@@ -357,6 +359,28 @@ export default function CategoryPageClient({
                   {l.after ?? ""}
                 </p>
               ))}
+              {cat.leadTable && (
+                <div className="mb-6">
+                  <h3 className="font-serif-jp text-lg font-bold text-[#2C1810] mb-2">{cat.leadTable.heading}</h3>
+                  {cat.leadTable.lead && <p className="text-sm text-[#5C4A3A] leading-relaxed mb-3">{cat.leadTable.lead}</p>}
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-sm border-collapse bg-white border border-[#E0D5C8]">
+                      <thead className="bg-[#8B4513] text-white">
+                        <tr>{cat.leadTable.headers.map((h, hi) => (<th key={hi} scope="col" className="px-3 py-2.5 text-left">{h}</th>))}</tr>
+                      </thead>
+                      <tbody>
+                        {cat.leadTable.rows.map((row, ri) => (
+                          <tr key={ri} className="border-b border-[#E0D5C8]">
+                            {row.map((cell, ci) => (<td key={ci} className={`px-3 py-2.5 ${ci === 0 ? "font-bold min-w-[8em]" : "text-[#5C4A3A] min-w-[7em]"}`}>{cell}</td>))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  {cat.leadTable.caption && <p className="text-xs text-[#8B7D72] mt-2 leading-relaxed">出典：{cat.leadTable.caption}</p>}
+                  {cat.leadTable.note && <p className="text-xs text-[#8B7D72] mt-1 leading-relaxed">{cat.leadTable.note}</p>}
+                </div>
+              )}
               {cat.priceRange && (
               <div className="bg-[#FAF7F2] rounded p-5 border border-[#E0D5C8]">
                 <p className="text-sm text-[#8B7D72] mb-1">買取相場</p>

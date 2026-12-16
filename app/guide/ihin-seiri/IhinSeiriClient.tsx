@@ -142,7 +142,7 @@ export default function IhinSeiriClient() {
         <section className="bg-[#3B2416] text-white">
           <div className="max-w-6xl mx-auto px-4 py-10 md:py-14">
             <h1 className="font-serif-jp text-2xl md:text-4xl font-bold mb-6 leading-tight">
-              遺品整理で出てきた骨董品の扱い｜処分する前の手順と相続
+              遺品整理の骨董品はどうする？片付ける前の手順と相続の注意点
             </h1>
             <p className="text-lg md:text-xl text-amber-100 max-w-3xl leading-relaxed">
 遺品整理の進め方・形見分け・親族間の調整から相続手続きまでをご説明します
@@ -157,7 +157,7 @@ export default function IhinSeiriClient() {
             <div className="bg-[#FAF7F2] border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-8">
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">遺品整理で骨董品が見つかった場合は、次の手順で対応することが大切です。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
-                まずは何も処分せずにすべて保管し、写真を撮影して箱・付属品・書類も保管したうえで、骨董品専門の買取業者に査定を依頼してください。1社だけの査定、ご自身でのクリーニング、不用品回収業者への一括での引き渡しは、価値を失う典型的な失敗例のため避けてください。骨董品は相続財産として扱われることがあり、相続税の基礎控除（3,000万円＋600万円×法定相続人数）を超える場合は申告が必要になるため、査定の前に相続人全員で相談して進めてください。
+                骨董品の可能性があるものは、家財の片付けを始める前に分けて保管します。次に、写真を撮って相続人全員で共有し、箱・鑑定書・領収書と一緒に、骨董品の買取業者2社以上へ査定を依頼してください。家財の片付けは遺品整理業者、骨董品は買取業者と、依頼先を分けるのが基本です。相続放棄を考えている場合は、売却すると放棄できなくなることがあるため、売る前に弁護士へ相談してください。
               </p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed mt-3">
                 <strong className="text-[#2C1810]">本ページの掲載範囲：</strong>
