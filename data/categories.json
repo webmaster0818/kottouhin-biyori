@@ -1986,6 +1986,16 @@
           }
         ],
         "after": "のページでご説明しています。"
+      },
+      {
+        "text": "昭和62年など枚数の少ない年号は、",
+        "links": [
+          {
+            "href": "/learn/gojuen-dama/",
+            "label": "50円玉の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
       }
     ],
     "dateModified": "2026-12-15",
@@ -15203,6 +15213,46 @@
           {
             "href": "/learn/goen-satsu/",
             "label": "5円札の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "高橋是清のお札の買受価格は、",
+        "links": [
+          {
+            "href": "/learn/gojuen-satsu/",
+            "label": "50円札の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "明治から昭和までの10銭のお札は、",
+        "links": [
+          {
+            "href": "/learn/jissen-satsu/",
+            "label": "10銭札の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "板垣・靖国・富士桜などの種類別の買受価格は、",
+        "links": [
+          {
+            "href": "/learn/gojissen-satsu/",
+            "label": "50銭札の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
+      },
+      {
+        "text": "昭和32年発行の五千円札で額面を超える条件は、",
+        "links": [
+          {
+            "href": "/learn/shotoku-taishi-gosenen-satsu/",
+            "label": "聖徳太子の五千円札の価値"
           }
         ],
         "after": "のページでご説明しています。"
