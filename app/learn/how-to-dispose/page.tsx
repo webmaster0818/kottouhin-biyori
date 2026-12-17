@@ -43,6 +43,7 @@ export default function HowToDisposePage() {
             <div className="bg-[#F5ECD7] rounded border border-[#C9A96E] p-6 md:p-8">
               <h2 className="font-serif-jp text-lg md:text-xl font-bold text-[#2C1810] mb-4">骨董品は処分する前に無料査定を受けることが基本です</h2>
               <p className="text-sm text-[#5C4A3A] leading-relaxed mb-3"><strong>骨董品の処分方法は、①買取業者に売る、②オークション・フリマで売る、③寄付・譲渡する、④自治体のごみに出す、⑤遺品整理業者・不用品回収業者に依頼する、の5つです。</strong>いずれを選ぶ場合も、価値がわからないまま処分すると高額な品を手放すおそれがあるため、先に無料査定で値が付くかを確認することが基本です。</p>
+              <p className="text-sm text-[#5C4A3A] leading-relaxed mb-3"><strong>骨董品の捨て方は、素材と大きさで決まります。</strong>陶磁器・ガラスは不燃ごみ、掛軸などの紙・布は可燃ごみ、屏風やたんすは粗大ごみとする自治体が多く、刀剣はごみに出せません。分別は自治体により異なり、大阪市のように陶磁器を普通ごみとする例もあります。</p>
               <div className="overflow-x-auto mb-5">
                 <table className="w-full text-sm border-collapse bg-white border border-[#E0D5C8] min-w-[560px]">
                   <caption className="text-left text-xs text-[#8B7D72] mb-2">品目別の処分方法の早見表（分別は自治体により異なります）</caption>
