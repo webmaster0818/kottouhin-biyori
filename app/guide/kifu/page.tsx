@@ -36,17 +36,27 @@ const donationTargets = [
 
 const taxBenefits = [
   {
-    title: "国・地方自治体への寄贈",
-    text: "国や地方自治体が設置する美術館・博物館に骨董品を寄贈した場合、相続税の非課税特例が適用される可能性があります（租税特別措置法第70条）。相続で取得した美術品を相続税の申告期限までに寄贈した場合、その美術品に係る相続税が非課税となります。ただし、寄贈を受けた法人が2年以内に公益目的の事業に使わない場合などは、非課税の対象外となります。",
+    title: "相続で受け継いだ骨董品を寄贈したとき（相続税）",
+    text: "相続や遺贈で取得した財産を、相続税の申告期限までに国、地方公共団体、または特定の公益法人（独立行政法人・公益財団法人など、法令で範囲が決められた法人）に寄附した場合、その財産は相続税の対象としない特例があります（租税特別措置法第70条）。特定の公益法人に寄附した場合は、寄附を受けた日から2年を経過する日までに、その財産が公益を目的とする事業に使われないときなどは、特例の対象外となります。",
+  },
+  {
+    title: "美術品などの現物を寄贈したとき（所得税の譲渡所得）",
+    text: "個人が土地や株式などの財産を法人に寄附すると、原則として寄附したときの時価で譲渡があったものとみなされ、所得税（譲渡所得）がかかります。ただし、国や地方公共団体への寄附は、特に要件や手続きなく課税されません。公益を目的とする事業を行う法人（公益法人等）への寄附は、財産の寄附があった日から4か月以内（または寄附した年分の確定申告期限のいずれか早い日）までに申請し、国税庁長官の承認を受けた場合に課税されません。",
+  },
+  {
+    title: "所得税の寄附金控除",
+    text: "国や地方公共団体、独立行政法人・公益財団法人などの特定公益増進法人、認定NPO法人などへの「特定寄附金」は、所得税の寄附金控除の対象です。控除を受けるには確定申告が必要です。美術品など現物の寄附では、上の譲渡所得の扱いとあわせて控除の対象となる金額の計算が変わる場合があるため、寄附の前に税務署または税理士にご確認ください。",
   },
   {
     title: "美術館での公開（登録美術品制度）",
     text: "「美術品の美術館における公開の促進に関する法律」に基づく登録美術品制度では、文化庁長官の登録を受けた美術品について、所有者が美術館と公開契約を結び、美術館で公開します。登録の時点では寄贈ではないため、所有権は所有者に残ります。相続の開始時に登録を受けていた美術品は、相続税の物納に充てる際の特例（租税特別措置法第70条の12）の対象です。",
   },
-  {
-    title: "所得税の寄附金控除",
-    text: "国や認定NPO法人が運営する美術館等に寄贈した場合、所得税の寄附金控除を受けられる場合があります。寄贈する美術品の評価額に応じた控除が適用されます。ただし、控除を受けるためには確定申告が必要で、寄贈先の証明書類が求められます。",
-  },
+];
+
+const taxSources = [
+  { label: "国税庁 タックスアンサー No.4141 相続財産を公益法人などに寄附したとき", url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4141.htm" },
+  { label: "国税庁 タックスアンサー No.3108 国や地方公共団体又は公益を目的とする事業を行う法人等に財産を寄附したとき", url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3108.htm" },
+  { label: "国税庁 タックスアンサー No.1150 一定の寄附金を支払ったとき（寄附金控除）", url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1150.htm" },
 ];
 
 const warnings = [
@@ -74,7 +84,7 @@ export default function KifuPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品の寄付・寄贈先と方法\",\"item\":\"https://kottokaitori-biyori.com/guide/kifu/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の寄付・寄贈先と方法\",\"description\":\"骨董品の寄付・寄贈先と方法 を専門家視点で解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-05-23T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/kifu/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の寄付・寄贈先と方法\",\"description\":\"骨董品の寄付・寄贈先と方法 を専門家視点で解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-17T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/kifu/\"}}" }} />
     <div className="flex flex-col min-h-screen bg-[#FAF7F2]">
       <SiteHeader />
       <main className="flex-1">
@@ -109,7 +119,7 @@ export default function KifuPage() {
             <div className="bg-[#FAF7F2] border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-8">
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">寄付・寄贈を検討する際に押さえておきたい点は、次のとおりです。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
-                骨董品は、美術館・博物館・大学などの研究機関へ寄贈できます。ただし、各館には収蔵方針があり、すべての品が受け入れられるわけではないため、事前の連絡と審査が必要です。国や地方自治体が設置する美術館・博物館への寄贈では、相続税の非課税特例などの税制上の優遇を受けられる場合があります。一度寄贈すると原則として返還されないため、寄贈の前に無料査定で市場価値を確認してから判断することをおすすめします。
+                骨董品は、美術館・博物館・大学などの研究機関へ寄贈できます。ただし、各館には収蔵方針があり、すべての品が受け入れられるわけではないため、事前の連絡と審査が必要です。相続で受け継いだ品を相続税の申告期限までに国・地方公共団体や特定の公益法人へ寄附した場合の相続税の特例や、国・地方公共団体への寄附では譲渡所得が課税されないなど、税制上の扱いがあります（国税庁のタックスアンサーで確認）。一度寄贈すると原則として返還されないため、寄贈の前に無料査定で市場価値を確認してから判断することをおすすめします。
               </p>
             </div>
             <div className="mb-8 pb-3 border-b border-[#2C1810]/70">
@@ -153,6 +163,11 @@ export default function KifuPage() {
             </div>
             <p className="text-xs text-[#8B7D72] mt-4 text-center">
               ※税制優遇の詳細は税理士にご確認ください。上記は一般的な制度の説明であり、個別のケースでは適用条件が異なる場合があります。
+            </p>
+            <p className="text-xs text-[#8B7D72] mt-2 leading-relaxed">
+              出典：{taxSources.map((src, i) => (
+                <span key={src.url}>{i > 0 && "／"}<a href={src.url} target="_blank" rel="noopener noreferrer" className="underline">{src.label}</a></span>
+              ))}（2026年12月17日確認）
             </p>
           </div>
         </section>
