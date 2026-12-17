@@ -101,19 +101,19 @@ const areaMetaOverride: Record<string, { title: string; description: string; h1:
     title: "福岡の骨董品買取おすすめ業者｜福岡市内で持ち込める店舗6か所（博多・天神・西新・高宮）と出張対応20社【2026年12月】｜骨董品買取びより",
     description: "福岡市で骨董品・美術品を売るときの買取業者を比較しています。古美術八光堂 博多店・緑和堂 福岡支店・本郷美術骨董館 九州福岡支店・なんぼや（博多マルイ・天神・西新）の市内6店舗の所在地と営業時間（2026年12月7日 各社公式サイトで確認）と、福岡県への出張・宅配に対応する20社の対応エリアを掲載しています。",
     h1: "福岡県福岡市の骨董品買取おすすめ業者と、市内で持ち込める店舗",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-17",
   },
   hiroshima: {
     title: "広島の骨董品買取｜広島市内で持ち込める店舗2か所（本通・京橋町）と出張・宅配対応19社【2026年12月】｜骨董品買取びより",
     description: "広島市で骨董品・美術品を売るときの買取業者を比較しています。なんぼや・八光堂 広島本通店と本郷美術骨董館 広島支店（予約制）の所在地・営業時間（2026年12月10日 各社公式サイトで確認）と、広島県への出張・宅配に対応する19社の対応エリア・買取方法を掲載しています。",
     h1: "広島県広島市の骨董品買取おすすめ業者と、市内で持ち込める店舗",
-    dateModified: "2026-12-11",
+    dateModified: "2026-12-17",
   },
   tokyo: {
     title: "東京の骨董品買取｜都内で持ち込める店舗12か所（銀座・本郷・中野ほか）と出張・宅配対応20社【2026年12月】｜骨董品買取びより",
     description: "東京都で骨董品・美術品を売るときの買取業者を比較しています。銀座・本郷・世田谷・中野・自由が丘・板橋・荻窪の12店舗の所在地、最寄り駅、営業時間（2026年12月に各社公式サイトで確認）と、東京都への出張・宅配に対応する20社の対応エリア・買取方法を掲載しています。",
     h1: "東京都の骨董品買取おすすめ業者と、都内で持ち込める店舗",
-    dateModified: "2026-12-15",
+    dateModified: "2026-12-17",
   },
   shizuoka: {
     title: "静岡の美術品・骨董品買取｜静岡市内の店舗5か所・県内の買取実績17件・出張対応19社【2026年12月】｜骨董品買取びより",
@@ -357,45 +357,51 @@ const localMarkets: Record<string, { name: string; place: string; schedule: stri
   ],
 };
 
-// 地域別 人気品目
+// 地域別 国・県の指定工芸品
 const localPopularItems: Record<string, { item: string; reason: string }[]> = {
   tokyo: [
-    { item: "近代日本画(横山大観・川合玉堂・東山魁夷など)", reason: "東京美術倶楽部を中心とする美術市場が活発" },
-    { item: "茶道具", reason: "茶道人口が多く需要が高い" },
-    { item: "西洋アンティーク", reason: "国際都市として供給量が豊富" },
+    { item: "江戸指物", reason: "国の伝統的工芸品(1997年指定)" },
+    { item: "東京銀器", reason: "国の伝統的工芸品(1979年指定)" },
+    { item: "江戸切子", reason: "国の伝統的工芸品(2002年指定)" },
+    { item: "江戸木版画", reason: "国の伝統的工芸品(2007年指定)" },
   ],
   osaka: [
-    { item: "茶道具", reason: "茶道文化が根強く、千家三千家との関わりも深い" },
-    { item: "懐石道具・漆器", reason: "食文化の街として食器類の需要が高い" },
-    { item: "中国美術", reason: "戦前からの中国人脈で良品の集積地" },
+    { item: "大阪欄間", reason: "国の伝統的工芸品(1975年指定)" },
+    { item: "大阪唐木指物", reason: "国の伝統的工芸品(1977年指定)" },
+    { item: "大阪浪華錫器", reason: "国の伝統的工芸品(1983年指定)" },
   ],
   nagoya: [
-    { item: "瀬戸焼・常滑焼", reason: "六古窯の産地として地元需要が安定" },
-    { item: "茶道具", reason: "尾張徳川家の茶道文化が現代まで継承" },
+    { item: "常滑焼", reason: "国の伝統的工芸品(1976年指定)" },
+    { item: "赤津焼", reason: "国の伝統的工芸品(1977年指定)" },
+    { item: "瀬戸染付焼", reason: "国の伝統的工芸品(1997年指定)" },
+    { item: "尾張七宝", reason: "国の伝統的工芸品(1995年指定)" },
   ],
   kyoto: [
-    { item: "茶道具・京焼・清水焼", reason: "茶道の本場として鑑定の専門性が高い" },
-    { item: "仏教美術", reason: "千年の都として仏画・仏像の流通が豊富" },
-    { item: "掛軸・書", reason: "公家文化由来の書画コレクションが多い" },
+    { item: "京焼・清水焼", reason: "国の伝統的工芸品(1977年指定)" },
+    { item: "京漆器・京指物", reason: "国の伝統的工芸品(1976年指定)" },
+    { item: "京人形", reason: "国の伝統的工芸品(1986年指定)" },
+    { item: "京表具", reason: "国の伝統的工芸品(1997年指定)" },
   ],
   yokohama: [
-    { item: "西洋アンティーク", reason: "開港地として明治期から西洋文物の流入" },
-    { item: "中国美術", reason: "中華街周辺のコレクター需要" },
+    { item: "鎌倉彫", reason: "国の伝統的工芸品(1979年指定)" },
+    { item: "小田原漆器・箱根寄木細工", reason: "国の伝統的工芸品(1984年指定)" },
   ],
   fukuoka: [
-    { item: "有田焼・伊万里焼", reason: "産地に近く専門業者が多い" },
-    { item: "唐津焼", reason: "茶陶として高い人気" },
+    { item: "博多人形", reason: "国の伝統的工芸品(1976年指定)" },
+    { item: "小石原焼", reason: "国の伝統的工芸品(1975年指定)" },
+    { item: "上野焼", reason: "国の伝統的工芸品(1983年指定)" },
   ],
   kobe: [
-    { item: "西洋アンティーク・銀器", reason: "旧居留地由来の西洋文化" },
+    { item: "丹波立杭焼", reason: "国の伝統的工芸品(1978年指定)" },
+    { item: "出石焼", reason: "国の伝統的工芸品(1980年指定)" },
   ],
   sapporo: [
-    { item: "アイヌ工芸品", reason: "北海道独自の文化として需要" },
-    { item: "開拓期の古道具", reason: "明治期の北海道開拓資料は希少" },
+    { item: "二風谷イタ(木彫りの盆)", reason: "国の伝統的工芸品(2013年指定)" },
+    { item: "二風谷アットゥㇱ(樹皮の織物)", reason: "国の伝統的工芸品(2013年指定)" },
   ],
   sendai: [
-    { item: "伝統こけし", reason: "鳴子・遠刈田など伝統こけし産地" },
-    { item: "堤焼・切込焼", reason: "宮城の伝統陶器" },
+    { item: "宮城伝統こけし", reason: "国の伝統的工芸品(1981年指定)" },
+    { item: "仙台箪笥", reason: "国の伝統的工芸品(2015年指定)" },
   ],
   hiroshima: [
     { item: "宮島細工", reason: "国の伝統的工芸品(1982年指定)" },
@@ -406,20 +412,21 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "春日部桐箪笥", reason: "国の伝統的工芸品(1979年指定)" },
   ],
   chiba: [
-    { item: "茶道具・古美術", reason: "房総の旧家から良品が出ることがある" },
-    { item: "西洋アンティーク", reason: "湾岸エリアでコレクター需要がある" },
+    { item: "房州うちわ", reason: "国の伝統的工芸品(2003年指定)" },
+    { item: "千葉工匠具", reason: "国の伝統的工芸品(2017年指定)" },
   ],
   utsunomiya: [
     { item: "益子焼", reason: "国の伝統的工芸品(1979年指定)" },
     { item: "結城紬", reason: "国の伝統的工芸品(1977年指定)" },
   ],
   maebashi: [
-    { item: "高崎だるま・郷土玩具", reason: "縁起物文化が根付く土地柄" },
-    { item: "養蚕関連の古道具", reason: "製糸で栄えた歴史的背景" },
+    { item: "高崎だるま", reason: "群馬県ふるさと伝統工芸品(1993年度指定)" },
+    { item: "前橋びな", reason: "群馬県ふるさと伝統工芸品(2001年度指定)" },
+    { item: "桐生織", reason: "国の伝統的工芸品(1977年指定)" },
   ],
   mito: [
-    { item: "笠間焼", reason: "産地・笠間市に近く需要が高い" },
-    { item: "水戸徳川家ゆかりの古美術", reason: "城下町としての文化的蓄積" },
+    { item: "笠間焼", reason: "国の伝統的工芸品(1992年指定)" },
+    { item: "結城紬", reason: "国の伝統的工芸品(1977年指定)" },
   ],
   shizuoka: [
     { item: "駿河竹千筋細工", reason: "国の伝統的工芸品(1976年指定)・静岡県の郷土工芸品" },
@@ -428,8 +435,8 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "賤機焼(しずはたやき)", reason: "静岡県の郷土工芸品(1980年指定)" },
   ],
   hamamatsu: [
-    { item: "茶道具・古美術", reason: "遠州地方の旧家から出ることがある" },
-    { item: "古楽器・蓄音機", reason: "楽器のまちとして関連品の需要" },
+    { item: "ざざんざ織", reason: "静岡県の郷土工芸品(1980年指定)" },
+    { item: "浜松注染そめ", reason: "静岡県の郷土工芸品(2001年指定)" },
   ],
   kanazawa: [
     { item: "九谷焼", reason: "国の伝統的工芸品(1975年指定)" },
@@ -441,12 +448,14 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "燕鎚起銅器", reason: "燕市の金工品・国の伝統的工芸品(1981年指定)" },
   ],
   nagano: [
-    { item: "木曽漆器", reason: "奈良井宿で知られる漆器の産地" },
-    { item: "仏教美術", reason: "善光寺門前町として仏画・仏具の流通" },
+    { item: "木曽漆器", reason: "国の伝統的工芸品(1975年指定)" },
+    { item: "松本家具", reason: "国の伝統的工芸品(1976年指定)" },
+    { item: "信州紬", reason: "国の伝統的工芸品(1975年指定)" },
   ],
   nara: [
-    { item: "仏教美術・仏像", reason: "古都として寺社ゆかりの古美術が豊富" },
-    { item: "赤膚焼・奈良漆器", reason: "奈良の伝統工芸として需要" },
+    { item: "高山茶筌", reason: "国の伝統的工芸品(1975年指定)" },
+    { item: "奈良筆", reason: "国の伝統的工芸品(1977年指定)" },
+    { item: "奈良墨", reason: "国の伝統的工芸品(2018年指定)" },
   ],
   wakayama: [
     { item: "紀州漆器", reason: "国の伝統的工芸品(1978年指定)" },
@@ -467,8 +476,9 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
     { item: "香川漆器(讃岐漆器)", reason: "国の伝統的工芸品(1976年指定)" },
   ],
   kitakyushu: [
-    { item: "上野焼・小石原焼", reason: "近隣の九州陶磁器として需要" },
-    { item: "小倉織", reason: "北九州の伝統織物として評価" },
+    { item: "小倉織", reason: "福岡県知事指定特産工芸品・民芸品" },
+    { item: "小石原焼", reason: "国の伝統的工芸品(1975年指定)" },
+    { item: "上野焼", reason: "国の伝統的工芸品(1983年指定)" },
   ],
   kumamoto: [
     { item: "肥後象がん", reason: "国の伝統的工芸品(2003年指定)" },
@@ -485,8 +495,8 @@ const localPopularItems: Record<string, { item: string; reason: string }[]> = {
   ],
 };
 
-// 品目の根拠が国・県の指定だけのエリア（需要・高額査定の出典が無いため、見出しを指定の事実に合わせる）
-const designatedCraftAreas = new Set(["utsunomiya", "otsu", "saitama", "kanazawa", "wakayama", "matsuyama", "takamatsu", "kumamoto", "kagoshima", "naha", "shizuoka", "niigata"]);
+// 特徴・品目を国・県の指定工芸品に差し替えた日（個別の dateModified が無いエリア用）
+const CRAFTS_UPDATED_1216 = new Set(["utsunomiya", "otsu", "saitama", "kanazawa", "wakayama", "matsuyama", "takamatsu", "kumamoto", "kagoshima", "naha"]);
 
 // 地方区分（同じ地方のエリアページへの導線用）
 const AREA_REGIONS: { name: string; slugs: string[] }[] = [
@@ -536,7 +546,7 @@ export default async function AreaPage({ params }: Props) {
     "headline": `${area.fullName}の骨董品買取おすすめ業者`,
     "description": `${area.fullName}で骨董品を売却する際の業者選びについて、${area.fullName}対応の買取業者を比較しています。`,
     "datePublished": "2026-05-23T00:00:00+09:00",
-    "dateModified": `${areaMetaOverride[slug]?.dateModified ?? (designatedCraftAreas.has(slug) ? "2026-12-16" : "2026-06-20")}T00:00:00+09:00`,
+    "dateModified": `${areaMetaOverride[slug]?.dateModified ?? (CRAFTS_UPDATED_1216.has(slug) ? "2026-12-16" : "2026-12-17")}T00:00:00+09:00`,
     "author": { "@type": "Organization", "name": "骨董品買取びより", "url": `${SITE_URL}/about/` },
     "publisher": { "@type": "Organization", "name": "骨董品買取びより", "url": SITE_URL },
     "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
@@ -685,7 +695,7 @@ export default async function AreaPage({ params }: Props) {
             <p className="text-[#5C4A3A] leading-relaxed">
               {area.fullName}で骨董品・古美術品の売却を検討している方に向けた情報です。掛軸・茶道具・陶磁器・絵画・刀剣など、
               ご自宅に保管されている品物の価値は、依頼する業者によって査定額が大きく変わります。
-              本ページでは、{area.fullName}に対応するおすすめの買取業者の比較、地域で需要の高い品目、
+              本ページでは、{area.fullName}に対応するおすすめの買取業者の比較、国や県が指定している地域の工芸品、
               出張・宅配・店頭それぞれの買取方法、よくある質問をご説明します。
               複数の業者の無料査定を比較し、適正な価格で売却することをおすすめします。
             </p>
@@ -832,9 +842,9 @@ export default async function AreaPage({ params }: Props) {
             <div className="max-w-4xl mx-auto px-4">
               <div className="mb-8 pb-3 border-b border-[#2C1810]/70">
                 <h2 className="font-serif-jp text-2xl md:text-3xl font-bold text-[#2C1810]">
-                  {designatedCraftAreas.has(slug) ? `${area.fullName}周辺の指定工芸品` : `${area.fullName}で需要が高い骨董品`}
+                  {/[都府]$/.test(area.fullName) ? `${area.fullName}の指定工芸品` : `${area.fullName}周辺の指定工芸品`}
                 </h2>
-                <p className="text-[#5C4A3A] mt-3 text-sm">{designatedCraftAreas.has(slug) ? "国または県が伝統的工芸品に指定している、地域の主な品目です" : "地域の特性により、高額査定が期待できる品目です"}</p>
+                <p className="text-[#5C4A3A] mt-3 text-sm">国または県が工芸品として指定している、地域の主な品目です</p>
               </div>
               <div className="space-y-3">
                 {popularItems.map((p, idx) => (

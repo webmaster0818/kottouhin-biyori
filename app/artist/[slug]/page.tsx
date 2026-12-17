@@ -153,16 +153,18 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
   const occupation: string = (artist as any).personOccupation ?? artist.category + "作家";
   // 名跡（代々の名）は1人の Person にせず、公的資料で確かめた代ごとに出す（personEntries）
   const personSameAs: string[] = personSources ? personSources.items.filter((r) => (r as any).sameAs !== false).map((r) => r.url) : [];
-  const personEntries = (artist as any).personEntries as { name: string; birthDate?: string; deathDate?: string; sameAs: string }[] | undefined;
+  const personEntries = (artist as any).personEntries as { name: string; alternateName?: string; birthDate?: string; deathDate?: string; sameAs?: string; subjectOf?: string }[] | undefined;
   const personSchema = personEntries
     ? personEntries.map((p) => ({
         "@context": "https://schema.org",
         "@type": "Person",
         "name": p.name,
+        ...(p.alternateName ? { "alternateName": p.alternateName } : {}),
         ...(p.birthDate ? { "birthDate": p.birthDate } : {}),
         ...(p.deathDate ? { "deathDate": p.deathDate } : {}),
         "hasOccupation": { "@type": "Occupation", "name": occupation },
-        "sameAs": [p.sameAs],
+        ...(p.sameAs ? { "sameAs": [p.sameAs] } : {}),
+        ...(p.subjectOf ? { "subjectOf": { "@type": "WebPage", "url": p.subjectOf } } : {}),
       }))
     : {
     "@context": "https://schema.org",
