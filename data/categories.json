@@ -2046,6 +2046,16 @@
           }
         ],
         "after": "のページでご説明しています。"
+      },
+      {
+        "text": "明治の1厘銅貨と大正の5厘銅貨の買受価格は、",
+        "links": [
+          {
+            "href": "/learn/ichirin-douka/",
+            "label": "1厘銅貨の価値"
+          }
+        ],
+        "after": "のページでご説明しています。"
       }
     ],
     "dateModified": "2026-12-15",
@@ -17030,6 +17040,10 @@
           {
             "href": "/learn/manen-koban/",
             "label": "万延小判の価値（重さ3g）"
+          },
+          {
+            "href": "/learn/kyoho-ichibukin/",
+            "label": "享保一分判金の価値（一分金9種類の比較）"
           }
         ]
       },
