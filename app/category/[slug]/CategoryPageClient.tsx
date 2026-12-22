@@ -624,9 +624,9 @@ export default function CategoryPageClient({
             <div className="max-w-5xl mx-auto px-4">
               <div className="mb-8 pb-3 border-b border-[#2C1810]/70">
                 <h2 className="font-serif-jp text-2xl md:text-3xl font-bold text-[#2C1810]">
-                  高額査定が期待できる作家・ブランド
+                  主な作家・ブランド
                 </h2>
-                <p className="text-[#5C4A3A] mt-2">{cat.name}の買取で特に人気の高い作家です</p>
+                <p className="text-[#5C4A3A] mt-2">{cat.name}の主な作家・ブランドです</p>
               </div>
               <div className="flex flex-wrap gap-3 justify-center">
                 {(popularArtistLinks.length ? popularArtistLinks : cat.popularArtists.map((name) => ({ name, slug: null }))).map((a) =>

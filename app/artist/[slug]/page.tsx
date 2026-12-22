@@ -74,11 +74,11 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
     },
     {
       k: "作品の格・サイズ",
-      v: `代表作（${worksText}）に通じる優品や、${artist.era}の充実期の作品、サイズ・図柄の良いものは需要が高く、高額になりやすい傾向があります。`,
+      v: `代表作（${worksText}）との関係、制作時期、サイズ・図柄が査定で確認されます。`,
     },
     {
-      k: "市場の需要",
-      v: `${artist.name}の${artist.category}は、国内外のコレクターの需要を反映できる業者ほど、高く評価する傾向があります。${
+      k: "業者の選び方",
+      v: `業者によって得意分野と販路が異なるため、複数の業者の査定額を比べてください。${
         artist.marketNote ? "相場の背景については、下記の市場での評価もご参照ください。" : ""
       }`,
     },
@@ -275,8 +275,8 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
           {/* Intro */}
           <section className="bg-white rounded p-6 md:p-8 border border-[#E0D5C8]">
             <p className="text-[#5C4A3A] leading-relaxed">
-              {artist.name}（{artist.era}）は、{artist.category}の分野で高く評価されている作家です。
-              代表作に{worksText}などがあり、買取市場でも安定した需要があります。
+              {artist.name}（{artist.era}）は、{occupation}です。
+              代表作に{worksText}などがあります。
               本ページでは、{artist.name}の{artist.category}の{artist.priceRange ? <strong>{((artist as any).priceLabel ?? "買取相場") + "（"}{artist.priceRange}）</strong> : ((artist as any).auctionResults ? "公開オークションの落札実績（出典を記載）" : "買取の流れ")}、
               真贋・査定で確認されるポイント、高く売るためのポイント、おすすめの買取業者をご説明します。
               {artist.name}の作品の売却をご検討の際の参考としてご活用ください。
@@ -545,7 +545,7 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
               {artist.name}作品の鑑定・真贋のポイント
             </h2>
             <p className="text-sm text-[#5C4A3A] leading-relaxed mb-4">
-              {artist.name}の{artist.category}は人気が高く、精巧な写しや贋作が市場に出回る場合があります。
+              {artist.name}の{artist.category}は、精巧な写しや贋作が市場に出回る場合があります。
               以下は、査定士が真贋・評価を判断する際に重視する点です。判断が難しい場合は、ご自身で判断せず、専門業者の査定をお受けください。
             </p>
             <div className="space-y-4">

@@ -198,7 +198,7 @@ export default function WhatIsKottouhinPage() {
 
                 <h3 className="font-serif-jp text-lg font-bold text-[#8B4513] mt-8 mb-3">戦後〜現代：骨董品市場の発展</h3>
                 <p>
-                  戦後の高度経済成長期には、骨董品の収集が社会的地位を示すものとして人気を集めました。バブル期には茶道具や日本画の価格が高騰し、市場は活況を呈しました。バブル崩壊後は価格が大きく下落した品目もありますが、近年は<strong className="text-[#8B4513]">中国美術品の世界的な価格上昇</strong>や、<strong className="text-[#8B4513]">海外コレクターによる日本刀・浮世絵への関心</strong>により、市場は新たな局面を迎えています。
+                  バブル期には茶道具や日本画の価格が高騰し、市場は活況を呈しました。バブル崩壊後は価格が大きく下落した品目もありますが、近年は<strong className="text-[#8B4513]">中国美術品の世界的な価格上昇</strong>や、<strong className="text-[#8B4513]">海外コレクターによる日本刀・浮世絵への関心</strong>により、市場は新たな局面を迎えています。
                 </p>
                 <p>
                   また、インターネットの普及により、オンラインオークションや一括査定サービスが登場し、骨董品の売買はこれまで以上に身近なものとなりました。遺品整理や蔵の整理をきっかけに骨董品を手にする方も増えています。
@@ -283,7 +283,7 @@ export default function WhatIsKottouhinPage() {
                     金属を素材とした工芸品の総称です。鋳造・鍛造・彫金・象嵌といった高度な技術が用いられ、実用品でありながら美術品としての価値も高いものが多くあります。
                   </p>
                   <ul className="space-y-1.5 text-sm">
-                    <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>鉄瓶:</strong> 南部鉄瓶に代表される鋳鉄製の湯沸かし。近年は海外での人気が高まっている</li>
+                    <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>鉄瓶:</strong> 南部鉄瓶に代表される鋳鉄製の湯沸かし</li>
                     <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>香炉:</strong> 香を焚く器。青銅・銀・金など素材も多彩で、七宝焼の装飾が施された名品もある</li>
                     <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>花器:</strong> 茶席や床の間に飾る花入れ。銅器・錫器など金属素材の名品がある</li>
                   </ul>
@@ -293,10 +293,10 @@ export default function WhatIsKottouhinPage() {
                 <div className="bg-[#FAF7F2] rounded p-5 border border-[#E0D5C8]">
                   <h3 className="font-serif-jp text-lg font-bold text-[#8B4513] mb-3">漆器（しっき）</h3>
                   <p className="mb-3">
-                    漆を塗って仕上げる工芸品です。英語で「japan」とも呼ばれるほど、日本を代表する伝統工芸のひとつであり、装飾技法の精緻さは世界的に高く評価されています。
+                    漆を塗って仕上げる工芸品です。英語で「japan」とも呼ばれるほど、日本の伝統工芸のひとつです。
                   </p>
                   <ul className="space-y-1.5 text-sm">
-                    <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>蒔絵（まきえ）:</strong> 漆面に金銀粉を蒔いて文様を描く技法。日本独自の最高峰の装飾技法</li>
+                    <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>蒔絵（まきえ）:</strong> 漆面に金銀粉を蒔いて文様を描く技法</li>
                     <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>螺鈿（らでん）:</strong> 貝殻の内側の虹色に光る部分を薄く切り、漆面にはめ込む技法</li>
                   </ul>
                 </div>
