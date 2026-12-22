@@ -5,6 +5,34 @@ import CompareTable from "@/app/components/CompareTable";
 import OfficialShot from "@/app/components/OfficialShot";
 import AffPixel from "@/app/components/AffPixel";
 
+const detailItems = [
+  { href: "/category/bisque-doll/", label: "ビスクドールの買取相場" },
+  { href: "/category/baccarat/", label: "バカラの買取相場" },
+  { href: "/category/seiyou-antique/", label: "西洋アンティークの買取" },
+  { href: "/category/netsuke/", label: "根付の鑑定・買取" },
+  { href: "/category/tantou/", label: "短刀の買取" },
+  { href: "/category/wakizashi/", label: "脇差の買取" },
+  { href: "/category/wagakki/", label: "笙・和楽器の買取" },
+  { href: "/category/chugoku-kitte/", label: "中国切手の買取" },
+  { href: "/category/sango/", label: "珊瑚の価値と買取" },
+  { href: "/category/kinpai/", label: "金杯の買取相場" },
+  { href: "/category/shogikoma/", label: "将棋駒の買取" },
+  { href: "/category/goban/", label: "碁盤・碁石の買取" },
+  { href: "/category/karatsuyaki/", label: "唐津焼の買取" },
+];
+
+const termItems = [
+  { href: "/learn/gokashihin/", label: "下賜品とは" },
+  { href: "/learn/hishaku/", label: "柄杓とは" },
+  { href: "/learn/kensui/", label: "建水とは" },
+  { href: "/learn/chatsubo/", label: "茶壺とは" },
+  { href: "/learn/futaoki/", label: "蓋置の買取" },
+  { href: "/learn/chaire/", label: "茶入とは（棗との違い）" },
+  { href: "/learn/dripping/", label: "ドリッピングとは" },
+  { href: "/learn/collage/", label: "コラージュとは" },
+  { href: "/learn/chugokuga/", label: "漢画・中国画とは" },
+];
+
 export const metadata = {
   title: "骨董品買取びより｜公開オークションの落札データにもとづく相場と買取業者の比較",
   description: `骨董品の買取相場を、${soubaDb.artistTotal}名の作家・${soubaDb.resultTotal}件の公開オークションの落札データ（公式情報で一次確認したもののみ）にもとづいてご説明します。掛軸・絵画・茶道具・刀剣など品目別の相場と、買取業者の比較を掲載しています。`,
@@ -373,6 +401,22 @@ export default function Home() {
                     <span className="font-medium">{cat.name}</span>
                     <span className="text-[#8B7D72] text-xs">買取・相場</span>
                   </Link>
+                </li>
+              ))}
+            </ul>
+            <h3 className="font-bold text-[#2C1810] mt-10 mb-3">さらに細かい品目から探す</h3>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              {detailItems.map((d) => (
+                <li key={d.href}>
+                  <Link href={d.href} className="text-[#8B4513] underline underline-offset-2">{d.label}</Link>
+                </li>
+              ))}
+            </ul>
+            <h3 className="font-bold text-[#2C1810] mt-8 mb-3">道具の名前・用語の意味から調べる</h3>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              {termItems.map((d) => (
+                <li key={d.href}>
+                  <Link href={d.href} className="text-[#8B4513] underline underline-offset-2">{d.label}</Link>
                 </li>
               ))}
             </ul>
