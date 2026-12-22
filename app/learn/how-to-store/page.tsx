@@ -15,7 +15,7 @@ export default function HowToStorePage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品の保管・お手入れ完全ガイド\",\"item\":\"https://kottokaitori-biyori.com/learn/how-to-store/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の保管方法・お手入れ完全ガイド\",\"description\":\"骨董品の保管方法を品目別に解説。理想湿度・温度の早見表つき\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-09T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/how-to-store/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品の保管方法・お手入れ完全ガイド\",\"description\":\"骨董品の保管方法を品目別に解説。理想湿度・温度の早見表つき\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-22T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/learn/how-to-store/\"}}" }} />
       {/* JSONLD_INJECTED_v1 #2: FAQPage */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
@@ -51,8 +51,7 @@ export default function HowToStorePage() {
               骨董品の保管方法と<br />手入れの方法
             </h1>
             <p className="text-lg text-amber-100 max-w-2xl mx-auto leading-relaxed">
-              骨董品の価値を保つために、<br className="hidden md:inline" />
-              品目別の適切な保管方法と手入れの方法をご説明します。
+              骨董品は、湿度50〜60%・温度15〜25℃を保ち、直射日光の当たらない場所で、桐箱などに入れて保管するのが基本です。刀剣・古銭・茶釜などの金属は、湿度40〜50%と低めにします。品目別の数値と手入れの方法を、早見表からご説明します。
             </p>
           </div>
         </section>
@@ -82,9 +81,9 @@ export default function HowToStorePage() {
                   <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-3 font-bold">茶道具(陶磁器)</td><td className="px-3 py-3">40〜60%</td><td className="px-3 py-3">10〜25℃</td><td className="px-3 py-3">共箱・薄葉紙</td><td className="px-3 py-3 text-[#5C4A3A]">急激な温度変化を避ける、共箱とともに保管</td></tr>
                   <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-3 font-bold">茶釜・鉄瓶</td><td className="px-3 py-3">40〜50%</td><td className="px-3 py-3">10〜25℃</td><td className="px-3 py-3">乾拭き・椿油塗布</td><td className="px-3 py-3 text-[#5C4A3A]">錆を防ぐため、定期的に椿油を薄く塗布</td></tr>
                   <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-3 font-bold">絵画</td><td className="px-3 py-3">55〜65%</td><td className="px-3 py-3">18〜22℃</td><td className="px-3 py-3">額装・防虫剤</td><td className="px-3 py-3 text-[#5C4A3A]">紫外線を避ける、UVカットガラスを推奨</td></tr>
-                  <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-3 font-bold">刀剣</td><td className="px-3 py-3">40〜50%</td><td className="px-3 py-3">10〜20℃</td><td className="px-3 py-3">刀箪笥・打粉と油</td><td className="px-3 py-3 text-[#5C4A3A]">月1回の手入れ、登録証とともに保管</td></tr>
+                  <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-3 font-bold">刀剣</td><td className="px-3 py-3">40〜50%</td><td className="px-3 py-3">10〜20℃</td><td className="px-3 py-3">刀箪笥・打粉と油</td><td className="px-3 py-3 text-[#5C4A3A]">手入れは3か月に1回程度（湿度の高い時期は月1回）、登録証とともに保管</td></tr>
                   <tr className="border-b border-[#E0D5C8]"><td className="px-3 py-3 font-bold">古銭・切手</td><td className="px-3 py-3">40〜50%</td><td className="px-3 py-3">15〜20℃</td><td className="px-3 py-3">アルバム・ストックブック</td><td className="px-3 py-3 text-[#5C4A3A]">指紋を付けない、コインに直接触れない</td></tr>
-                  <tr><td className="px-3 py-3 font-bold">着物</td><td className="px-3 py-3">50〜60%</td><td className="px-3 py-3">15〜25℃</td><td className="px-3 py-3">桐箪笥・たとう紙</td><td className="px-3 py-3 text-[#5C4A3A]">虫干しは年2回、防虫剤を併用</td></tr>
+                  <tr><td className="px-3 py-3 font-bold">着物</td><td className="px-3 py-3">50〜60%</td><td className="px-3 py-3">15〜25℃</td><td className="px-3 py-3">桐箪笥・たとう紙</td><td className="px-3 py-3 text-[#5C4A3A]">虫干しは年2〜3回、防虫剤は1種類だけ使う</td></tr>
                 </tbody>
               </table>
             </div>
@@ -175,7 +174,7 @@ export default function HowToStorePage() {
               </h2>
               <div className="text-[#5C4A3A] leading-relaxed space-y-4">
                 <p>
-                  骨董品は、適切に保管されているかどうかで、<strong className="text-[#8B4513]">買取価格に大きな差</strong>が生じます。保存状態は鑑定時の最も重要な確認項目のひとつであり、同じ作家の同じ作品であっても、状態の良し悪しによって査定額が数倍〜数十倍変わることも珍しくありません。
+                  骨董品は、適切に保管されているかどうかで、<strong className="text-[#8B4513]">買取価格に大きな差</strong>が生じます。保存状態は鑑定時の最も重要な確認項目のひとつであり、同じ作家の同じ作品であっても、状態によって査定額が変わります。
                 </p>
                 <p>
                   骨董品の主な劣化の原因は、以下の5つです。
