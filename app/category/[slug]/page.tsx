@@ -44,8 +44,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title:
       overrides.metaTitle ??
       (stats
-        ? `${cat.name}の買取相場｜落札中央値${stats.median}・査定のポイントとおすすめ業者3選｜骨董品買取びより`
-        : `${cat.name}買取おすすめ業者3選｜相場・査定のポイント｜骨董品買取びより`),
+        ? `${cat.name}の買取相場｜落札中央値${stats.median}・査定のポイントと買取業者の比較｜骨董品買取びより`
+        : `${cat.name}の買取｜査定のポイントと買取業者の比較｜骨董品買取びより`),
     description:
       overrides.metaDescription ??
       `${cat.priceRange ? `${cat.name}の買取相場は${cat.priceRange}です。` : ""}${soubaDesc}高く売るための査定のポイントと、おすすめの買取業者を比較しています。`,
@@ -146,7 +146,7 @@ export default async function CategoryPage({ params }: Props) {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": (cat as { h1?: string } | undefined)?.h1 ?? `${cat?.name ?? slug}買取おすすめ業者3選｜相場・査定のポイント`,
+    "headline": (cat as { h1?: string } | undefined)?.h1 ?? `${cat?.name ?? slug}の買取：査定のポイントと買取業者の比較`,
     // 推奨業者を設定していないカテゴリ（業者比較を載せないページ）は、メタ説明文をそのまま使う
     "description": !cat?.bestCompany && (cat as { metaDescription?: string } | undefined)?.metaDescription
       ? (cat as { metaDescription?: string }).metaDescription

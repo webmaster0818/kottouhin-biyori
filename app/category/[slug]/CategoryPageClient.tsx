@@ -314,7 +314,7 @@ export default function CategoryPageClient({
   const faqs = cat.faq || fallbackFaqData[slug] || [
     { q: `${cat.name}の買取相場は？`, a: cat.priceRange ? `${cat.name}の買取相場は${cat.priceRange}です。作家・時代・保存状態によって大きく変動します。正確な査定額を確認したい場合は、複数の業者への査定依頼をおすすめします。` : `${cat.name}は作家・時代・保存状態によって評価が大きく変わるため、一律の金額はお示ししていません。正確な査定額を確認したい場合は、複数の業者への査定依頼をおすすめします。` },
     { q: `${cat.name}を高く売るコツは？`, a: "付属品（箱・鑑定書・証紙など）を揃え、複数の業者に査定を依頼することが、高額売却のポイントです。ご自身でクリーニングせず、現状のまま査定に出してください。" },
-    { q: `${cat.name}の査定は無料ですか？`, a: "当サイトで紹介している3社は、いずれも査定が無料です。出張買取の場合も、出張費・査定費はかかりません。査定後のキャンセルも無料です。" },
+    { q: `${cat.name}の査定は無料ですか？`, a: "査定料と出張費を無料としている業者が多くあります。キャンセル料や返送料の扱いは業者により異なるため、下の業者比較と各社の公式サイトで確認してください。" },
   ];
   const hasExampleSources = (cat.buyExamples ?? []).some((e) => !!e.sourceUrl);
   const preservation = preservationTips[slug];
@@ -328,7 +328,7 @@ export default function CategoryPageClient({
         <section className="bg-[#3B2416] text-white">
           <div className="max-w-6xl mx-auto px-4 py-10 md:py-14">
             <h1 className="font-serif-jp text-2xl md:text-4xl font-bold mb-6 leading-tight">
-              {cat.h1 ?? `${cat.name}買取おすすめ業者3選`}
+              {cat.h1 ?? `${cat.name}の買取：査定のポイントと買取業者の比較`}
             </h1>
             <p className="text-lg md:text-xl text-amber-100 max-w-3xl leading-relaxed">
               {cat.heroLead ?? `${cat.name}の買取相場・査定のポイント・おすすめの業者をご説明します`}
