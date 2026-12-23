@@ -20,6 +20,7 @@ type TopicSection = {
   table?: { caption?: string; headers: string[]; rows: string[][] }; note?: string;
   links?: { href: string; label: string }[];
   extLinks?: { href: string; label: string }[];
+  affLinks?: { lead: string; text: string; href: string; img?: string }[];
 };
 
 
@@ -153,6 +154,14 @@ export default async function DynamicReviewPage({ params }: Props) {
                       </ul>
                     </div>
                   )}
+                  {(sec.affLinks ?? []).map((l) => (
+                    <p key={l.href} className="text-sm text-[#3D2E24] mb-4">
+                      {l.lead}
+                      <a href={l.href} target="_blank" rel="sponsored nofollow noopener" className="text-[#8B4513] underline underline-offset-2 font-bold">{l.text}</a>
+                      <AffPixel src={l.img} />
+                      <span className="text-xs text-[#8B7D72] ml-1">（PR）</span>
+                    </p>
+                  ))}
                   {sec.extLinks && sec.extLinks.length > 0 && (
                     <div className="mb-4 rounded border border-[#E0D5C8] p-4">
                       <p className="text-sm font-bold text-[#8B4513] mb-2">地図・出典（外部サイトが開きます）</p>
