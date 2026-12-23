@@ -317,11 +317,11 @@ export default function WhatIsKottouhinPage() {
                 <div className="bg-[#FAF7F2] rounded p-5 border border-[#E0D5C8]">
                   <h3 className="font-serif-jp text-lg font-bold text-[#8B4513] mb-3">中国美術（ちゅうごくびじゅつ）</h3>
                   <p className="mb-3">
-                    <Link href="/category/chugoku-bijutsu" className="text-[#8B4513] underline hover:no-underline">中国美術</Link>は、近年の骨董品市場で最も価格が上昇しているカテゴリです。中国の富裕層のコレクターによる買い戻しの需要が多く、日本に伝来した中国美術品が高額で取引されています。
+                    <Link href="/category/chugoku-bijutsu" className="text-[#8B4513] underline hover:no-underline">中国美術</Link>は、中国で制作された書画・陶磁器・工芸品などを指します。日本に伝来した品も多く、買取業者の買取品目にも挙げられています。
                   </p>
                   <ul className="space-y-1.5 text-sm">
                     <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>中国書画:</strong> 中国人作家による書や絵画。文人画、花鳥画などが人気</li>
-                    <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>中国陶磁器:</strong> 景徳鎮窯を中心とした青花（染付）、粉彩、五彩など。明清時代の名品は特に高額</li>
+                    <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>中国陶磁器:</strong> 景徳鎮窯を中心とした青花（染付）、粉彩、五彩など。明清時代の品など</li>
                     <li className="flex items-start gap-2"><span className="text-[#C9A96E] shrink-0">・</span><strong>紫砂壺（しさこ）:</strong> 宜興窯の紫砂急須。中国茶文化に欠かせない名品</li>
                   </ul>
                 </div>
@@ -352,7 +352,7 @@ export default function WhatIsKottouhinPage() {
                     {
                       num: "2",
                       title: "時代（いつ作られたか）",
-                      text: "一般的に、古い時代のものほど希少性が高く、高値が付く傾向があります。ただし、古いものがすべて高値になるわけではなく、その時代を代表する様式や技法を備えているかが重要です。桃山時代の茶道具、江戸初期の古伊万里などは、時代的な評価が特に高いカテゴリです。",
+                      text: "制作された時代は、評価の基準のひとつです。ただし、古いものがすべて高値になるわけではなく、その時代を代表する様式や技法を備えているかも確認されます。",
                     },
                     {
                       num: "3",

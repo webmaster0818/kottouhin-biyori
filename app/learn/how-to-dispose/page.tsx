@@ -94,7 +94,7 @@ export default function HowToDisposePage() {
             <div className="bg-white rounded border border-[#E0D5C8] p-6 md:p-10">
               <h2 className="font-serif-jp text-2xl font-bold text-[#2C1810] mb-6 border-b border-[#E0D5C8] pb-4">1. 骨董品を処分する前の確認事項</h2>
               <div className="text-[#5C4A3A] leading-relaxed space-y-4">
-                <p>実家の片付けや遺品整理で見つかった骨董品を、古いだけの品物と判断して処分してしまう方は少なくありません。しかし、骨董品は外見が地味でも、作家・窯元・時代によって数万円〜数百万円の価値が付く場合があります。</p>
+                <p>実家の片付けや遺品整理で見つかった骨董品を、古いだけの品物と判断して処分してしまう方は少なくありません。しかし、骨董品の価値は外見だけでは判断できず、作家・窯元・時代によって値が付く場合があります。</p>
                 <p>特に、共箱（作家の署名入りの箱）や鑑定書が揃っている品、著名な作家・窯元の作品は、専門家でなければ価値を判断できない場合が多くあります。処分を急ぐ前に、まず価値の有無を確認することが重要です。</p>
               </div>
             </div>
@@ -190,7 +190,7 @@ export default function HowToDisposePage() {
             <div className="bg-white rounded border border-[#E0D5C8] p-6 md:p-10">
               <h2 className="font-serif-jp text-2xl font-bold text-[#2C1810] mb-6 border-b border-[#E0D5C8] pb-4">4. 処分の前に査定を受けるべき理由</h2>
               <div className="text-[#5C4A3A] leading-relaxed space-y-4">
-                <p>骨董品の価値は、専門知識がなければ判断が困難です。古い壺と考えていた品が有名な窯の作品だったという例は、珍しくありません。多くの買取業者は査定料・出張料を無料としているため、処分の前に一度査定を受けることで、損失を防げます。</p>
+                <p>骨董品の価値は、専門知識がなければ判断が困難です。多くの買取業者は査定料・出張料を無料としているため、処分の前に一度査定を受けることで、損失を防げます。</p>
                 <p>価値に不安がある場合、量が多い場合、ご自身で判断できない場合ほど、まとめて無料査定に出すことをおすすめします。値が付かなかった品はそのまま処分できるため、不利益はほとんどありません。</p>
               </div>
             </div>

@@ -464,7 +464,7 @@ export default function SeiyouAntiquePage() {
                 </div>
                 <div className="flex items-start gap-3">
                   <span className="text-[#C9A96E] shrink-0 mt-0.5">・</span>
-                  <p className="text-sm text-[#5C4A3A] leading-relaxed"><strong>来歴（プロヴェナンス）を整理する</strong>：購入時の領収書、オークションのカタログ、以前の所有者の情報など、品物の来歴を証明する資料があると、査定額が大きく上がります。</p>
+                  <p className="text-sm text-[#5C4A3A] leading-relaxed"><strong>来歴（プロヴェナンス）を整理する</strong>：購入時の領収書、オークションのカタログ、以前の所有者の情報など、品物の来歴を証明する資料は、真贋を判断する手がかりになります。</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <span className="text-[#C9A96E] shrink-0 mt-0.5">・</span>
