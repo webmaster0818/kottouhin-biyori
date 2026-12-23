@@ -189,7 +189,8 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
     <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }} />
+    {/* personEntries が空の配列＝同じ名の人物が複数いて1人に特定できない（村正など）。Person は出さない */}
+    {!(Array.isArray(personSchema) && personSchema.length === 0) && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }} />}
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <div className="flex flex-col min-h-screen">
       <SiteHeader />
