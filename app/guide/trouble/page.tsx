@@ -210,6 +210,15 @@ export default function TroublePage() {
           </div>
         </section>
 
+        {/* 「売れない」品の主ページへの案内 */}
+        <section className="pb-4">
+          <div className="max-w-5xl mx-auto px-4">
+            <p className="text-[#5C4A3A] leading-relaxed bg-white rounded border border-[#E0D5C8] p-5">
+              査定で値が付かず売れない骨董品の扱いは、<Link href="/learn/how-to-dispose/" className="text-[#8B4513] underline hover:no-underline">売れない骨董品の処分方法（譲渡・寄付・自治体のごみの出し方）</Link>をご覧ください。
+            </p>
+          </div>
+        </section>
+
         {/* Trusted Companies */}
         <section className="py-12 md:py-16">
           <div className="max-w-5xl mx-auto px-4">
