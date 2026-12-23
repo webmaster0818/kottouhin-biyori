@@ -510,12 +510,9 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
             )}
             <ol className="space-y-3 mb-5">
               <li className="flex gap-3 text-sm text-[#5C4A3A] leading-relaxed"><span className="w-6 h-6 shrink-0 rounded-sm bg-[#8B4513] text-white flex items-center justify-center font-bold text-xs">1</span><span><strong className="text-[#2C1810]">写真査定（無料）で概算を確認する：</strong>スマートフォンで撮影した写真をLINEやフォームで送ると、概算の査定額を確認できます。この段階で複数の業者に送り、評価の高い業者を見極めます。</span></li>
-              <li className="flex gap-3 text-sm text-[#5C4A3A] leading-relaxed"><span className="w-6 h-6 shrink-0 rounded-sm bg-[#8B4513] text-white flex items-center justify-center font-bold text-xs">2</span><span><strong className="text-[#2C1810]">現物査定（出張・持ち込み・宅配）：</strong>共箱・箱書・鑑定書・購入時の資料を、必ず一緒に提示してください。付属品の有無によって、評価が大きく変わります。</span></li>
+              <li className="flex gap-3 text-sm text-[#5C4A3A] leading-relaxed"><span className="w-6 h-6 shrink-0 rounded-sm bg-[#8B4513] text-white flex items-center justify-center font-bold text-xs">2</span><span><strong className="text-[#2C1810]">現物査定（出張・持ち込み・宅配）：</strong>共箱・箱書・鑑定書・購入時の資料がある場合は、作品と一緒に提示してください。</span></li>
               <li className="flex gap-3 text-sm text-[#5C4A3A] leading-relaxed"><span className="w-6 h-6 shrink-0 rounded-sm bg-[#8B4513] text-white flex items-center justify-center font-bold text-xs">3</span><span><strong className="text-[#2C1810]">正式な鑑定書が必要な場合：</strong>鑑定機関・専門家への依頼には費用と日数がかかるため、まず買取業者の無料査定で価値の目安を確認し、高額が見込める場合に依頼を検討する順序が適しています。</span></li>
             </ol>
-            <p className="text-xs text-[#8B7D72] leading-relaxed">
-              ※ 鑑定書・共箱の有無は、評価を左右する最も重要な要素のひとつです。{(artist as any).auctionResults ? "上記の落札実績においても、鑑定書・箱書の有無や帰属の確かさが、価格差の大きな要因となっています。" : ""}
-            </p>
           </section>
 
           {/* 高く売るコツ */}
