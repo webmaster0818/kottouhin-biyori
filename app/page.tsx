@@ -19,6 +19,8 @@ const detailItems = [
   { href: "/category/shogikoma/", label: "将棋駒の買取" },
   { href: "/category/goban/", label: "碁盤・碁石の買取" },
   { href: "/category/karatsuyaki/", label: "唐津焼の買取" },
+  { href: "/category/oribeyaki/", label: "織部焼の買取相場" },
+  { href: "/category/hakuji/", label: "白磁の買取相場" },
 ];
 
 const termItems = [
