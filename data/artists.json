@@ -2952,9 +2952,9 @@
         }
       ]
     },
-    "dateModified": "2026-11-04",
+    "dateModified": "2026-12-25",
     "personSources": {
-      "verifiedAt": "2026年11月4日",
+      "verifiedAt": "2026年12月25日",
       "items": [
         {
           "label": "柿右衛門窯 公式「歴代柿右衛門の伝統」酒井田柿右衛門家年譜",
@@ -2963,9 +2963,33 @@
         {
           "label": "柿右衛門窯 公式「柿右衛門の白い美『濁手』」",
           "url": "https://kakiemon.co.jp/nigoshide/"
+        },
+        {
+          "label": "柿右衛門窯 公式「十五代酒井田柿右衛門について」",
+          "url": "https://kakiemon.co.jp/about/"
         }
       ]
-    }
+    },
+    "personOccupation": "陶工",
+    "personEntries": [
+      {
+        "name": "酒井田柿右衛門（初代）",
+        "alternateName": "酒井田喜三右衛門",
+        "birthDate": "1596",
+        "deathDate": "1666",
+        "subjectOf": "https://kakiemon.co.jp/history/"
+      },
+      {
+        "name": "酒井田柿右衛門（十四代）",
+        "deathDate": "2013",
+        "subjectOf": "https://kakiemon.co.jp/history/"
+      },
+      {
+        "name": "酒井田柿右衛門（十五代）",
+        "birthDate": "1968-04-17",
+        "sameAs": "https://kakiemon.co.jp/about/"
+      }
+    ]
   },
   {
     "name": "今泉今右衛門",
@@ -3678,7 +3702,7 @@
     "era": "江戸〜現代",
     "born": "初代江戸初期",
     "died": "現在16代目",
-    "description": "千家十職の釜師です。茶の湯釜を代々制作し、芦屋釜・天明釜の伝統を継承しています。",
+    "description": "千家十職の釜師の名跡です。大西家は初代・浄林にはじまり、京都の釜座（かまんざ）で約400年にわたり茶の湯釜を作り続けています。",
     "works": [
       "真形釜",
       "平丸釜",
@@ -3706,9 +3730,9 @@
         }
       ]
     },
-    "dateModified": "2026-11-04",
+    "dateModified": "2026-12-25",
     "personSources": {
-      "verifiedAt": "2026年11月4日",
+      "verifiedAt": "2026年12月25日",
       "items": [
         {
           "label": "京都市ミュージアム検索サイト（京博連）「大西清右衛門美術館」",
@@ -3717,9 +3741,25 @@
         {
           "label": "コトバンク「大西浄林」（デジタル版 日本人名大辞典+Plus・ブリタニカ国際大百科事典）",
           "url": "https://kotobank.jp/word/%E5%A4%A7%E8%A5%BF%E6%B5%84%E6%9E%97-39452"
+        },
+        {
+          "label": "JR西日本「Blue Signal」vol.147（十六代 大西清右衛門氏の紹介）",
+          "url": "https://www.westjr.co.jp/company/info/issue/bsignal/13_vol_147/issue/02.html"
         }
       ]
-    }
+    },
+    "personOccupation": "釜師",
+    "personEntries": [
+      {
+        "name": "大西浄林",
+        "deathDate": "1663",
+        "sameAs": "https://kotobank.jp/word/%E5%A4%A7%E8%A5%BF%E6%B5%84%E6%9E%97-39452"
+      },
+      {
+        "name": "大西清右衛門（十六代）",
+        "subjectOf": "https://www.westjr.co.jp/company/info/issue/bsignal/13_vol_147/issue/02.html"
+      }
+    ]
   },
   {
     "name": "黒田辰秋",
