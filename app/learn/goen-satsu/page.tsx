@@ -221,6 +221,10 @@ const data: GuideArticleProps = {
   ctaUrl: "/category/kyusatsu/",
   faq: [
     {
+      q: "5円札は、当時どのくらいの価値がありましたか？",
+      a: "昭和17年の封書の郵便料金は5銭で、5円あれば封書を100通出せた計算です。国立印刷局の資料にある料金をもとにした当サイトの計算で、人物の描かれた昭和の5円札が使われていたころの目安です。昭和21年に発行された模様だけの5円札には、そのまま当てはめられません。"
+    },
+    {
       q: "5円札は銀行で使えますか？",
       a: "昭和21年発行のA五円券（模様だけのお札）は、今も5円として使えます。国立印刷局が挙げる現在も使える昔のお札21種類のうち、五円券はこの1種類です。人物が描かれた5円札は使えません。"
     },
@@ -257,6 +261,10 @@ const data: GuideArticleProps = {
   ],
   sources: [
     {
+      label: "国立印刷局「お札の歴史（昭和）」（昭和17年の郵便料金・2026年12月17日確認）",
+      url: "https://www.npb.go.jp/product_service/intro/ostu_history/osatsu_history3.html"
+    },
+    {
       label: "寺島コイン「当社買受表」",
       url: "http://terashimacoin.com/cgi/kaiuke/index.php/view/kaiuke"
     },
@@ -285,7 +293,7 @@ const data: GuideArticleProps = {
       url: "https://buysell-kaitori.com/column/coin-5yensatsu/"
     }
   ],
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-25",
   sourcesCheckedAt: "2026年12月16日"
 };
 

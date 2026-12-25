@@ -6,7 +6,7 @@ import GuideArticle, { type GuideArticleProps } from "@/app/components/GuideArti
 // 発行年・寸法はうるココのコラム、金額は寺島コインの買受表とうるココの目安。いずれも2026年12月16日に開いて確認。
 // 大黒札・裏猪は2社の金額の差が大きいため、両方を載せた。
 export const metadata: Metadata = {
-  title: "10円札の価値｜議事堂・和気清麻呂の1次〜4次・大黒の種類別の買受価格【2026年12月】｜骨董品買取びより",
+  title: "10円札の価値｜国会議事堂は20円〜100円、和気清麻呂・大黒など12種類の買受価格【2026年12月】｜骨董品買取びより",
   description:
     "10円札の価値を種類別に整理しました。国会議事堂の10円札は買受価格20円〜100円で、今も10円として使えます。和気清麻呂の1次〜3次は50円〜600円、4次は1,500円〜5,000円、左和気は4,000円〜1万円、明治の大黒札は50万円以上です（2026年12月16日確認）。",
   alternates: { canonical: "/learn/juen-satsu" },
@@ -17,7 +17,7 @@ const data: GuideArticleProps = {
   basePath: "learn",
   datePublished: "2026-12-16",
   heroLabel: "10 YEN NOTE",
-  title: "10円札の価値｜議事堂・和気清麻呂・大黒の種類別の買受価格",
+  title: "10円札の価値｜国会議事堂・和気清麻呂・大黒の種類別の買受価格",
   subtitle: "図柄と大きさで12種類を見分け、専門店の買受表の金額と並べました",
   breadcrumbName: "10円札の価値",
   conclusion: {
@@ -105,6 +105,14 @@ const data: GuideArticleProps = {
   ctaUrl: "/category/kyusatsu/",
   faq: [
     {
+      q: "国会議事堂の10円札の価値はいくらですか？",
+      a: "寺島コインの買受表では20円〜100円です。昭和21年2月に発行が始まったA十円券のことで、今も10円として使えます。額面を下回ることはないため、折れのないものや束は、使う前に古紙幣として見てもらうほうが有利です。"
+    },
+    {
+      q: "10円札は、当時どのくらいの価値がありましたか？",
+      a: "郵便料金で比べると、昭和17年の封書が5銭のため、10円は封書200通分にあたります。国立印刷局の資料にある料金をもとにした当サイトの計算で、和気清麻呂の10円札が使われていたころの目安です。昭和21年に発行が始まった国会議事堂の10円札には、そのまま当てはめられません。"
+    },
+    {
       q: "10円札は今も使えますか？",
       a: "国会議事堂の10円札は今も使えます。日本銀行が「現在発行されていないが有効な銀行券」として掲載している十円券は、この1種類だけです。和気清麻呂や大黒天などの10円札は、すでにお金としての効力を失っています。"
     },
@@ -141,6 +149,10 @@ const data: GuideArticleProps = {
   ],
   sources: [
     {
+      label: "国立印刷局「お札の歴史（昭和）」（昭和17年の郵便料金・2026年12月17日確認）",
+      url: "https://www.npb.go.jp/product_service/intro/ostu_history/osatsu_history3.html"
+    },
+    {
       label: "日本銀行「十円券」（現在発行されていないが有効な銀行券）",
       url: "https://www.boj.or.jp/note_tfjgs/note/valid/past_issue/pbn_10.htm"
     },
@@ -165,7 +177,7 @@ const data: GuideArticleProps = {
       url: "https://kingram.jp/jisseki/kobenagata/112173/"
     }
   ],
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-25",
   sourcesCheckedAt: "2026年12月16日"
 };
 
