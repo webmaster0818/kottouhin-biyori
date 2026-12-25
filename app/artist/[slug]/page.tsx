@@ -74,7 +74,7 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
     },
     {
       k: "作品の格・サイズ",
-      v: `代表作（${worksText}）との関係、制作時期、サイズ・図柄が査定で確認されます。`,
+      v: `代表作の${worksText}との関係、制作時期、サイズ・図柄が査定で確認されます。`,
     },
     {
       k: "業者の選び方",
@@ -584,8 +584,8 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
               <p className="text-xs text-[#8B7D72] mt-4 leading-relaxed">
                 ※ 共箱・箱書きの見方は
                 <Link href="/learn/tomobako-hakogaki/" className="text-[#8B4513] underline hover:no-underline">共箱・箱書きの解説</Link>
-                、本物に共通する判断材料は
-                <Link href="/learn/honmono-mikiwake/" className="text-[#8B4513] underline hover:no-underline">本物に共通する5つの特徴</Link>
+                、真贋を確かめる手がかりは
+                <Link href="/learn/honmono-mikiwake/" className="text-[#8B4513] underline hover:no-underline">確認する5つの手がかり</Link>
                 でご説明しています。
               </p>
             </section>
@@ -716,7 +716,7 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
                 {[
                   { href: "/learn/gansaku-nisemono-chigai/", t: "贋作・偽物・模造・写しの違い", d: "査定前に確認すべき真贋用語の整理" },
                   { href: "/learn/how-to-identify-fakes/", t: "贋作・偽物の見分け方", d: "絵画・掛軸など品目別のチェックポイント" },
-                  { href: "/learn/honmono-mikiwake/", t: "本物に共通する5つの特徴", d: "単独の決め手の有無について" },
+                  { href: "/learn/honmono-mikiwake/", t: "真贋を確かめる5つの手がかり", d: "単独の決め手の有無について" },
                   { href: "/learn/kagaku-kantei/", t: "科学的鑑定でわかること・わからないこと", d: "分析による真贋判定の仕組みと適用範囲" },
                 ].map((l) => (
                   <Link key={l.href} href={l.href}

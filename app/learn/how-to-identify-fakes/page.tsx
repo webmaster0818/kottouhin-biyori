@@ -184,7 +184,7 @@ export default function HowToIdentifyFakesPage() {
                 ))}
               </div>
               <p className="text-sm text-[#5C4A3A] leading-relaxed mt-4">
-                注意すべき点として、これらの要素自体が偽造される場合があります（偽の箱書き・偽の鑑定書など）。そのため、1つの要素だけで判断せず、複数の要素の整合性を確認することが鑑定の基本です。判断に迷う品物は、<Link href="/guide/kantei-muryou" className="text-[#8B4513] underline hover:no-underline">無料鑑定・査定</Link>で専門家の確認を受けることをおすすめします。各要素の偽造の見分け方については、<Link href="/learn/honmono-mikiwake/" className="text-[#8B4513] underline hover:no-underline">本物に共通する5つの特徴と真贋の最終判断</Link>もご覧ください。
+                注意すべき点として、これらの要素自体が偽造される場合があります（偽の箱書き・偽の鑑定書など）。そのため、1つの要素だけで判断せず、複数の要素の整合性を確認することが鑑定の基本です。判断に迷う品物は、<Link href="/guide/kantei-muryou" className="text-[#8B4513] underline hover:no-underline">無料鑑定・査定</Link>で専門家の確認を受けることをおすすめします。各要素の注意点は、<Link href="/learn/honmono-mikiwake/" className="text-[#8B4513] underline hover:no-underline">確認する5つの手がかりと真贋の最終判断</Link>もご覧ください。
               </p>
             </div>
           </div>
@@ -585,8 +585,8 @@ export default function HowToIdentifyFakesPage() {
             <div className="grid md:grid-cols-2 gap-4">
               <Link href="/learn/honmono-mikiwake" className="bg-white rounded border border-[#E0D5C8] p-5 transition group">
                 <p className="text-xs text-[#C9A96E] mb-1">LEARN</p>
-                <h3 className="font-bold text-[#2C1810] group-hover:text-[#8B4513] transition mb-2">本物の可能性を示す5つの判断材料</h3>
-                <p className="text-sm text-[#5C4A3A]">単独で本物と断定できる決め手の有無と、本物の可能性を高める要素を注意点とあわせてご説明します。</p>
+                <h3 className="font-bold text-[#2C1810] group-hover:text-[#8B4513] transition mb-2">真贋を確かめる5つの手がかり</h3>
+                <p className="text-sm text-[#5C4A3A]">単独で本物と断定できる決め手の有無と、照合する手がかりを注意点とあわせてご説明します。</p>
               </Link>
               <Link href="/learn/kagaku-kantei" className="bg-white rounded border border-[#E0D5C8] p-5 transition group">
                 <p className="text-xs text-[#C9A96E] mb-1">LEARN</p>

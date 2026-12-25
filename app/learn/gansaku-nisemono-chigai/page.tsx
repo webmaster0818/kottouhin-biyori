@@ -150,7 +150,7 @@ export default function GansakuChigaiPage() {
             <div className="bg-white border border-[#E0D5C8] rounded p-6 mb-12">
               <h2 className="font-bold text-[#5C4A3A] mb-3">関連ページ</h2>
               <div className="grid md:grid-cols-2 gap-3 text-sm">
-                <Link href="/learn/honmono-mikiwake/" className="block bg-[#FAF7F2] border border-[#E0D5C8] rounded p-4 hover:bg-[#F5ECD7] transition"><p className="font-bold text-[#8B4513] mb-1">本物に共通する5つの特徴</p><p className="text-xs text-[#8B7D72]">本物と断定できる要素の有無についての解説</p></Link>
+                <Link href="/learn/honmono-mikiwake/" className="block bg-[#FAF7F2] border border-[#E0D5C8] rounded p-4 hover:bg-[#F5ECD7] transition"><p className="font-bold text-[#8B4513] mb-1">真贋を確かめる5つの手がかり</p><p className="text-xs text-[#8B7D72]">本物と断定できる要素の有無についての解説</p></Link>
                 <Link href="/learn/how-to-identify-fakes/" className="block bg-[#FAF7F2] border border-[#E0D5C8] rounded p-4 hover:bg-[#F5ECD7] transition"><p className="font-bold text-[#8B4513] mb-1">贋作・偽物の見分け方</p><p className="text-xs text-[#8B7D72]">品目別の確認ポイント</p></Link>
               </div>
             </div>
