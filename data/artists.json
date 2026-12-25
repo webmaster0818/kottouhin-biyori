@@ -3830,10 +3830,6 @@
           "url": "https://kyoto-museums.city.kyoto.lg.jp/museum/92/"
         },
         {
-          "label": "コトバンク「大西浄林」（デジタル版 日本人名大辞典+Plus・ブリタニカ国際大百科事典）",
-          "url": "https://kotobank.jp/word/%E5%A4%A7%E8%A5%BF%E6%B5%84%E6%9E%97-39452"
-        },
-        {
           "label": "JR西日本「Blue Signal」vol.147（十六代 大西清右衛門氏の紹介）",
           "url": "https://www.westjr.co.jp/company/info/issue/bsignal/13_vol_147/issue/02.html"
         }
@@ -3842,9 +3838,7 @@
     "personOccupation": "釜師",
     "personEntries": [
       {
-        "name": "大西浄林",
-        "deathDate": "1663",
-        "sameAs": "https://kotobank.jp/word/%E5%A4%A7%E8%A5%BF%E6%B5%84%E6%9E%97-39452"
+        "name": "大西浄林"
       },
       {
         "name": "大西清右衛門（十六代）",
