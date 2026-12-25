@@ -6,13 +6,13 @@ import RelatedGuides from "@/app/components/RelatedGuides";
 import areas from "@/data/areas.json";
 
 export const metadata: Metadata = {
-  title: "全国の骨董市一覧【2026年12月〜2027年】開催日・場所と利用時の注意点｜骨董品買取びより",
-  description: "全国の骨董市の開催日と場所の一覧です。大江戸骨董市（2026年12月20日・2027年1月9日・17日ほか3月まで）、名古屋骨董祭（2027年4月24日・25日）の日程を公式サイトで確認しました。弘法市・天神市・四天王寺と、エリア別の骨董市も掲載しています。",
+  title: "全国の骨董市一覧【2027年】1月〜3月の開催日・場所と利用時の注意点｜骨董品買取びより",
+  description: "全国の骨董市の開催日と場所の一覧です。大江戸骨董市（2027年1月9日・17日、2月7日・21日、3月21日・28日）、名古屋骨董祭（2027年4月24日・25日）の日程を公式サイトで確認しました。弘法市・天神市・四天王寺と、エリア別の骨董市も掲載しています。",
   alternates: { canonical: "/guide/kottouichi" },
 };
 
 const guideFaqs = [
-  { q: "2027年1月に開催される骨董市はいつですか？", a: "大江戸骨董市（東京国際フォーラム）は2027年1月9日（土）・17日（日）の予定です（2026年12月15日 公式サイトで確認・雨天中止）。毎月決まった日に開かれるものでは、東寺の弘法市が21日、北野天満宮の天神市が25日、四天王寺の縁日が21日・22日です。町田天満宮の骨董市は、1月は通常の1日から開催日が変わります。" },
+  { q: "2027年1月に開催される骨董市はいつですか？", a: "大江戸骨董市（東京国際フォーラム）は2027年1月9日（土）・17日（日）の予定です（2026年12月25日 公式サイトで確認・雨天中止）。毎月決まった日に開かれるものでは、東寺の弘法市が21日、北野天満宮の天神市が25日、四天王寺の縁日が21日・22日です。町田天満宮の骨董市は、1月は通常の1日から開催日が変わります。" },
   { q: "骨董市は全国でいつ開催されていますか？", a: "多くの骨董市は、神社仏閣の縁日に合わせて毎月決まった日に開催されます。代表的なものとして、京都の弘法市（東寺）は毎月21日、天神市（北野天満宮）は毎月25日、大阪の四天王寺骨董市は毎月21・22日に開催されます。エリア別の開催情報は、本ページの「全国エリア別の骨董市」から各地域のページでご確認ください。" },
   { q: "骨董市は何時頃に行くのがおすすめですか？", a: "品揃えを重視する場合は、早朝の来場をおすすめします。評価の高い品物は早い時間に売れることが多く、開始直後が最も品揃えが豊富です。一方、閉場間際は値引きの交渉に応じてもらいやすい時間帯です。" },
   { q: "骨董市で買ったものは買取業者に売れますか？", a: "売却できます。骨董市で購入したコレクションを整理したい場合は、買取業者に査定を依頼してください。購入時のレシートや出店者の名刺、来歴の情報があると、査定額が上がる場合があります。複数の業者から見積もりを取ることをおすすめします。" },
@@ -32,7 +32,7 @@ const markets = [
       {
         name: "大江戸骨董市",
         location: "東京国際フォーラム 地上広場（有楽町）",
-        schedule: "月2回。2026年12月20日（日）、2027年1月9日（土）・17日（日）、2月7日（日）・21日（日）、3月21日（日）・28日（日）の予定",
+        schedule: "月2回。次回は2027年1月9日（土）。以降は1月17日（日）、2月7日（日）・21日（日）、3月21日（日）・28日（日）の予定（2026年12月25日確認）",
         description: "JR有楽町駅前の東京国際フォーラム地上広場で開催される骨董市です。公式サイトでは「日本最大規模のアウトドア骨董市」と紹介しており、毎回全国から和洋骨董店が250店以上参加するとしています。入場無料・雨天中止で、開催時間は9:00〜16:00です。2027年4月以降の日程は未定と案内しています（2026年12月15日確認）。",
       },
       {
@@ -119,7 +119,7 @@ export default function KottouichiPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"全国の骨董市カレンダー\",\"item\":\"https://kottokaitori-biyori.com/guide/kottouichi/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"全国の骨董市一覧【2026年12月〜2027年】開催日・場所がわかる骨董市ガイド\",\"description\":\"全国の骨董市の開催日・場所・エリア別一覧と楽しみ方を解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-15T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/kottouichi/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"全国の骨董市一覧【2027年】1月〜3月の開催日・場所と利用時の注意点\",\"description\":\"全国の骨董市の開催日・場所・エリア別一覧と楽しみ方を解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-25T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/kottouichi/\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: guideFaqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
     <div className="flex flex-col min-h-screen bg-[#FAF7F2]">
       <SiteHeader />
@@ -155,7 +155,7 @@ export default function KottouichiPage() {
             <div className="bg-[#FAF7F2] border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-8">
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">主な骨董市の開催日と開催場所は、次のとおりです。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
-                多くの骨董市は、神社仏閣の縁日に合わせて毎月決まった日に開催されます。主なものとして、京都・東寺の弘法市が毎月21日、北野天満宮の天神市が毎月25日、大阪・四天王寺骨董市が毎月21日・22日、東京の大江戸骨董市が月2回（次回は2026年12月20日、2027年1月は9日・17日の予定）開催されます。品揃えを重視する場合は早朝、値引きの交渉を重視する場合は閉場間際の来場が適しています。開催日は変更される場合があるため、お出かけ前に主催者の公式情報をご確認ください。
+                多くの骨董市は、神社仏閣の縁日に合わせて毎月決まった日に開催されます。主なものとして、京都・東寺の弘法市が毎月21日、北野天満宮の天神市が毎月25日、大阪・四天王寺骨董市が毎月21日・22日、東京の大江戸骨董市が月2回（次回は2027年1月9日、その次は1月17日の予定）開催されます。品揃えを重視する場合は早朝、値引きの交渉を重視する場合は閉場間際の来場が適しています。開催日は変更される場合があるため、お出かけ前に主催者の公式情報をご確認ください。
               </p>
             </div>
             <div className="mb-8 pb-3 border-b border-[#2C1810]/70">
