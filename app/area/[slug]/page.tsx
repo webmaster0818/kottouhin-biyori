@@ -180,13 +180,13 @@ const areaShops: Record<string, { checkedOn: string; lead: string; rows: { shop:
   },
   shizuoka: {
     checkedOn: "2026年12月16日",
-    lead: "静岡市内で品物を持ち込める店舗は、当サイトが各社の公式サイトで確認した範囲で5か所あります（1か所は2026年12月25日開店予定）。いずれも貴金属やブランド品なども扱う総合買取店で、骨董・美術品だけを専門に扱う店舗は含まれていません。作家の絵画や茶道具、箱書きのある品は、美術品を専門に扱う業者の出張・宅配買取の査定額とも比べてください。",
+    lead: "静岡市内で品物を持ち込める店舗は、当サイトが各社の公式サイトで確認した範囲で5か所あります（1か所は2026年12月25日開店と案内されていた店舗です）。いずれも貴金属やブランド品なども扱う総合買取店で、骨董・美術品だけを専門に扱う店舗は含まれていません。作家の絵画や茶道具、箱書きのある品は、美術品を専門に扱う業者の出張・宅配買取の査定額とも比べてください。",
     rows: [
       { shop: "おたからや 静岡本店", address: "静岡市葵区呉服町2丁目7-3", access: "JR「静岡駅」北口から徒歩6分", hours: "10:00〜19:00・年中無休（年末年始を除く）", source: "おたからや 静岡本店", sourceUrl: "https://www.otakaraya.jp/shop/shizuoka-honten/", review: "/review/otakaraya/" },
       { shop: "おたからや 新静岡駅前店", address: "静岡市葵区伝馬町1-3 サンタ・マーサビル 1階C区画", access: "新静岡セノバ「けやき通り口」から徒歩約1分", hours: "10:00〜19:00・年中無休（年末年始を除く）", source: "おたからや 静岡市の店舗一覧", sourceUrl: "https://www.otakaraya.jp/shop/shizuoka/shizuoka_shi/", review: "/review/otakaraya/" },
       { shop: "おたからや 静岡大橋西店", address: "静岡市駿河区東新田2丁目5-30", access: "川原通り沿い・静岡大橋西交差点すぐ（近隣駐車場あり）", hours: "10:00〜19:00・年中無休（年末年始を除く）", source: "おたからや 静岡大橋西店", sourceUrl: "https://www.otakaraya.jp/shop/shizuoka-oohashinishi/", review: "/review/otakaraya/" },
       { shop: "おたからや エスポット清水天王店", address: "静岡市清水区天王南2-1 エスポット清水天王 1階", access: "静鉄バス「清水警察署前」から徒歩約2分（敷地内に無料駐車場あり）", hours: "10:00〜19:00・年中無休（年末年始を除く）", source: "おたからや エスポット清水天王店", sourceUrl: "https://www.otakaraya.jp/shop/ep-shimizutennou/", review: "/review/otakaraya/" },
-      { shop: "バイセル 静岡西脇店（2026年12月25日開店予定）", address: "静岡市駿河区西脇33-1", access: "バス停「中村町下」から徒歩2分（店舗敷地内に駐車場あり）", hours: "10:00〜19:00（開店前は予約のみ受付）", source: "バイセル 静岡西脇店", sourceUrl: "https://buysell-kaitori.com/store/shizuoka-nishiwaki/", review: "/review/buysell/" },
+      { shop: "バイセル 静岡西脇店（公式の案内では2026年12月25日開店）", address: "静岡市駿河区西脇33-1", access: "バス停「中村町下」から徒歩2分（店舗敷地内に駐車場あり）", hours: "10:00〜19:00", source: "バイセル 静岡西脇店", sourceUrl: "https://buysell-kaitori.com/store/shizuoka-nishiwaki/", review: "/review/buysell/" },
     ],
     note: "※ 所在地・営業時間は各社の公式サイトで2026年12月16日に確認した内容です。市内のすべての店舗を網羅したものではありません。福ちゃんの静岡店（事前予約が必要）は、所在地を確認できていないため表に含めていません。おたからやは、浜松市・富士市・焼津市・磐田市・湖西市・菊川市などにも店舗を掲載しています。来店前に電話で品目を伝え、骨董品・美術品の査定を受けられるかをご確認ください。",
   },
