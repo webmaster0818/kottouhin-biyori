@@ -4941,7 +4941,7 @@
         }
       ]
     },
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-28",
     "personSources": {
       "verifiedAt": "2026年11月4日",
       "items": [
@@ -4956,9 +4956,15 @@
         {
           "label": "文化遺産オンライン（文化庁）「紬織－志村ふくみのわざ－」",
           "url": "https://online.bunka.go.jp/special_content/movie_stream/58"
+        },
+        {
+          "label": "内閣府「文化勲章受章者一覧」（PDF。平成27年11月3日・工芸（染色））（2026年12月28日確認）",
+          "url": "https://www8.cao.go.jp/shokun/shiryoshu/bunkakunsho-jushosha.pdf",
+          "sameAs": false
         }
       ]
-    }
+    },
+    "personOccupation": "染織家"
   },
   {
     "name": "久保田一竹",
@@ -5151,17 +5157,28 @@
         "a": "着物・染織の専門知識がある査定士が在籍する業者を選び、3社程度に査定を依頼して比較するのが基本です。加賀友禅は公開オークションでの落札実例が少なく相場が見えにくいため、複数社の見積もりを取ることが評価の妥当性を確認する手段になります。"
       }
     ],
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-28",
     "personSources": {
-      "verifiedAt": "2026年11月4日",
+      "verifiedAt": "2026年12月28日",
       "scope": "経歴",
       "items": [
         {
           "label": "加賀友禅 由水十久工房 公式サイト「ABOUT」",
-          "url": "https://www.yusuitoku.com/about.html"
+          "url": "https://yusuitoku.com/about.html"
         }
       ]
-    }
+    },
+    "personOccupation": "加賀友禅作家",
+    "personEntries": [
+      {
+        "name": "由水十久（初代）",
+        "subjectOf": "https://yusuitoku.com/about.html"
+      },
+      {
+        "name": "由水十久（二代）",
+        "subjectOf": "https://yusuitoku.com/about.html"
+      }
+    ]
   },
   {
     "name": "齊白石",
@@ -5771,13 +5788,18 @@
         }
       ]
     },
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-28",
     "personSources": {
       "verifiedAt": "2026年11月4日",
       "items": [
         {
           "label": "コトバンク「尾形乾山」（デジタル大辞泉・精選版 日本国語大辞典・改訂新版 世界大百科事典・日本人名大辞典+Plus）",
           "url": "https://kotobank.jp/word/%E5%B0%BE%E5%BD%A2%E4%B9%BE%E5%B1%B1-17710"
+        },
+        {
+          "label": "クリーブランド美術館「Square Dish with Design of Plovers over Waves」（乾山が成形・施釉・焼成、光琳が絵付け。英語）（2026年12月28日確認）",
+          "url": "https://www.clevelandart.org/art/1966.365",
+          "sameAs": false
         }
       ]
     },
@@ -5799,7 +5821,8 @@
           "label": "骨董品の本物・偽物の見分け方"
         }
       ]
-    }
+    },
+    "personOccupation": "陶工"
   },
   {
     "name": "板谷波山",
@@ -6880,13 +6903,17 @@
         }
       ]
     },
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-28",
     "personSources": {
       "verifiedAt": "2026年11月4日",
       "items": [
         {
           "label": "コトバンク「川喜田半泥子」（20世紀日本人名事典・日本大百科全書）",
           "url": "https://kotobank.jp/word/%E5%B7%9D%E5%96%9C%E7%94%B0%E5%8D%8A%E6%B3%A5%E5%AD%90-15907"
+        },
+        {
+          "label": "文化庁 アートプラットフォームジャパン「川喜田半泥子」（2026年12月28日確認）",
+          "url": "https://artplatform.go.jp/artists/A1268"
         }
       ]
     },
@@ -6985,7 +7012,8 @@
         }
       ]
     },
-    "referencesHeading": "参考資料（買取価格・鑑定の扱い・略歴）"
+    "referencesHeading": "参考資料（買取価格・鑑定の扱い・略歴）",
+    "personOccupation": "陶芸家"
   },
   {
     "name": "楠部彌弌",
