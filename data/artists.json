@@ -7378,6 +7378,11 @@
         {
           "label": "文化庁 アートプラットフォームジャパン「加藤土師萌」（2026年12月28日確認）",
           "url": "https://artplatform.go.jp/ja/artists/A1241"
+        },
+        {
+          "label": "観光庁 地域観光資源の多言語解説文データベース「加藤土師萌」（2026年12月28日確認）",
+          "url": "https://www.mlit.go.jp/tagengo-db/R3-00644.html",
+          "sameAs": false
         }
       ]
     },
@@ -10594,6 +10599,11 @@
         {
           "label": "文化庁 国指定文化財等データベース 重要無形文化財「志野」（保持者 鈴木藏・1994年6月27日認定）（2026年12月28日確認）",
           "url": "https://kunishitei.bunka.go.jp/heritage/detail/303/48",
+          "sameAs": false
+        },
+        {
+          "label": "観光庁 地域観光資源の多言語解説文データベース「鈴木藏」（2026年12月28日確認）",
+          "url": "https://www.mlit.go.jp/tagengo-db/R3-00646.html",
           "sameAs": false
         }
       ]
