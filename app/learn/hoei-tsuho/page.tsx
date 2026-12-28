@@ -194,6 +194,10 @@ const data: GuideArticleProps = {
   ],
   "faq": [
     {
+      "q": "宝永小判の価格はいくらですか？",
+      "a": "寺島コインの買受表では、宝永小判金が60万円〜100万円です（2026年12月15日確認）。宝永小判は1710年発行の金貨で、銅銭の宝永通宝とは別のお金です。貨幣博物館の資料では、品位84％・重さ9gです。"
+    },
+    {
       "q": "宝永通宝は、当時いくらとして使われましたか？",
       "a": "1枚10文です。寛永通宝の一文銭10枚分に当たります。ただし重さは当時の一文銭の3倍強しかなく、額面どおりには歓迎されませんでした。"
     },
@@ -246,7 +250,7 @@ const data: GuideArticleProps = {
       "url": "https://ultra-b.jp/oldcoin-kaitori/columns/kanei-tsuho-value/"
     }
   ],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-28",
   "sourcesCheckedAt": "2026年12月17日",
   "ctaText": "古銭の買取について見る",
   "ctaUrl": "/category/kosen/"

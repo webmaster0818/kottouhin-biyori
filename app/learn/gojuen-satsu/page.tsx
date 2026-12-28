@@ -3,7 +3,7 @@ import GuideArticle, { type GuideArticleProps } from "@/app/components/GuideArti
 
 // 「50円札 価値」。発行期間・寸法は日本銀行、金額は寺島コインの買受表と福ちゃん。額面に対する倍率と発行期間の年月は当サイトの計算。（2026-12-17 ページ拡張・深夜2時の回）
 export const metadata: Metadata = {
-  title: "50円札の価値｜高橋是清の50円札は買受300円〜2,000円、額面の何倍かを比較【2026年12月】｜骨董品買取びより",
+  title: "50円札（五十円札）の価値｜高橋是清のお札は買受300円〜2,000円、額面の何倍かを比較【2026年12月】｜骨董品買取びより",
   description: "高橋是清の50円札は、寺島コインの買受表で300円〜2,000円です。額面の6倍〜40倍にあたります。発行期間は6年10か月と短く、ピン札はさらに評価されます。ほかのお札との比較と売る前の確認点も掲載（2026年12月17日確認）。",
   alternates: { canonical: "/learn/gojuen-satsu" }
 };
@@ -13,11 +13,11 @@ const data: GuideArticleProps = {
   basePath: "learn",
   datePublished: "2026-12-17",
   heroLabel: "50 YEN NOTE",
-  title: "50円札の価値｜高橋是清のお札が額面を大きく超える理由",
+  title: "50円札（五十円札）の価値｜高橋是清のお札が額面を大きく超える理由",
   subtitle: "買受価格を額面で割った倍率と、日本銀行の発行期間を、同じ時代のお札と並べて比べました",
   breadcrumbName: "50円札の価値",
   conclusion: {
-    q: "50円札は、いくらで売れますか？",
+    q: "50円札（五十円札）は、いくらで売れますか？",
     a: "寺島コインの買受表では、高橋是清の50円札が300円〜2,000円です。福ちゃんは、買取相場を額面の約10倍（500円ほど）とし、ピン札なら数十倍になることもあると説明しています。今も50円として使えますが、使うより古紙幣として売るほうが有利なお札です（2026年12月17日確認）。"
   },
   leadLinks: [
@@ -272,7 +272,7 @@ const data: GuideArticleProps = {
       url: "https://ultra-b.jp/oldcoin-kaitori/columns/old-banknotes-value/"
     }
   ],
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-28",
   sourcesCheckedAt: "2026年12月17日"
 };
 

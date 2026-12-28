@@ -3,7 +3,7 @@ import GuideArticle, { type GuideArticleProps } from "@/app/components/GuideArti
 
 // 「聖徳太子 五千円札 価値」。発行日・寸法・有効性は日本銀行、記番号の目安は福ちゃん、図柄の特徴はうるココ。千円札は shotoku-taishi-senen-satsu のページ。（2026-12-17 ページ拡張・深夜2時の回）
 export const metadata: Metadata = {
-  title: "聖徳太子の五千円札の価値｜額面を超える番号の目安と、今も使えるかの確認【2026年12月】｜骨董品買取びより",
+  title: "聖徳太子の5000円札（五千円札）の価値｜額面を超える番号の目安と歴代4種類の一覧、今も使えるかの確認【2026年12月】｜骨董品買取びより",
   description: "聖徳太子の五千円札は今も5,000円として使え、使用済みのふつうの番号なら価値も額面どおりです。777777などのぞろ目は5万円前後、キリ番は1万円前後が福ちゃんの目安です。ピン札の扱い、歴代の五千円札との違い、引き換え方も掲載（2026年12月17日確認）。",
   alternates: { canonical: "/learn/shotoku-taishi-gosenen-satsu" }
 };
@@ -13,7 +13,7 @@ const data: GuideArticleProps = {
   basePath: "learn",
   datePublished: "2026-12-17",
   heroLabel: "5,000 YEN NOTE",
-  title: "聖徳太子の五千円札の価値｜額面を超える条件と今の使い方",
+  title: "聖徳太子の5000円札（五千円札）の価値｜額面を超える条件と歴代の一覧",
   subtitle: "記番号ごとの目安と、日本銀行が公表している発行期間・寸法・引き換えの扱いを確認しました",
   breadcrumbName: "聖徳太子の五千円札",
   conclusion: {
@@ -98,7 +98,7 @@ const data: GuideArticleProps = {
       note: "※ 買取額を保証するものではありません。ぞろ目全体について、福ちゃんは五千円札で1万円前後から数万円としています。"
     },
     {
-      h: "歴代の五千円札との見分け方",
+      h: "歴代の5000円札の一覧（4種類）",
       lead: "4種類とも今も使えます。肖像で区別できます。",
       caption: "日本銀行「五千円券」「現在発行されている銀行券・貨幣」（いずれも2026年12月17日確認）",
       headers: [
@@ -205,6 +205,10 @@ const data: GuideArticleProps = {
   ctaUrl: "/category/kyusatsu/",
   faq: [
     {
+      q: "歴代の5000円札には誰が描かれていますか？",
+      a: "発行順に、聖徳太子（昭和32年）、新渡戸稲造（昭和59年）、樋口一葉（平成16年）、津田梅子（令和6年）の4種類です。今の5000円札は津田梅子、1つ前の5000円札は樋口一葉で、4種類とも今も使えます（日本銀行、2026年12月17日確認）。"
+    },
+    {
       q: "聖徳太子の五千円札は、今も使えますか？",
       a: "使えます。日本銀行が、現在は発行されていないが有効な銀行券として掲載しています。昭和61年1月4日は新しい券の発行をやめた日で、使えなくなった日ではありません。"
     },
@@ -277,7 +281,7 @@ const data: GuideArticleProps = {
       url: "https://ultra-b.jp/oldcoin-kaitori/columns/shotoku-taishi-bill-value/"
     }
   ],
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-28",
   sourcesCheckedAt: "2026年12月17日"
 };
 
