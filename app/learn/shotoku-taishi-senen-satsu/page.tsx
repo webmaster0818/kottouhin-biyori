@@ -26,6 +26,16 @@ const data: GuideArticleProps = {
   },
   leadLinks: [
     {
+      text: "聖徳太子・福沢諭吉の旧一万円札の扱いは、",
+      links: [
+        {
+          href: "/category/kyusatsu/",
+          label: "旧札の買取"
+        }
+      ],
+      after: "のページでもご説明しています。"
+    },
+    {
       text: "このあとに発行された千円札は、",
       links: [
         {
@@ -156,6 +166,10 @@ const data: GuideArticleProps = {
   ctaUrl: "/category/kyusatsu/",
   faq: [
     {
+      q: "聖徳太子の一万円札の買取価格はいくらですか？",
+      a: "多くは額面の1万円が目安です。財務省は、聖徳太子の一万円札（昭和33年〜昭和61年発行）を今も使えるお札に挙げています（2026年12月29日確認）。このページで千円札の価格を確かめた寺島コインの買受表に一万円札の行はなく（2026年12月17日確認）、キングラムと緑和堂でも一万円札単品の買取実績は見当たりませんでした（2026年12月3日確認）。ゾロ目などの珍しい番号、エラー、帯付きの未使用品は、使う前に査定で確かめてください。"
+    },
+    {
       q: "聖徳太子の千円札は今も使えますか？",
       a: "使えます。日本銀行が、現在は発行されていないが有効な銀行券として掲載しています。ただし、横の長さが今の千円札と違い、機械では読み取れないことがあるため、使う場合は窓口や有人のレジが確実です。"
     },
@@ -191,6 +205,10 @@ const data: GuideArticleProps = {
     }
   ],
   sources: [
+    {
+      label: "財務省「昔のお金は使えますか」",
+      url: "https://www.mof.go.jp/faq/currency/07ad.htm"
+    },
     {
       label: "日本銀行「千円券」（現在発行されていないが有効な銀行券）",
       url: "https://www.boj.or.jp/note_tfjgs/note/valid/past_issue/pbn_1000.htm"
@@ -232,8 +250,8 @@ const data: GuideArticleProps = {
       url: "https://nikkoudou-kottou.com/blog/kosen/23265"
     }
   ],
-  updatedAt: "2026-12-16",
-  sourcesCheckedAt: "2026年12月16日"
+  updatedAt: "2026-12-29",
+  sourcesCheckedAt: "2026年12月16日（財務省は2026年12月29日）"
 };
 
 export default function Page() {
