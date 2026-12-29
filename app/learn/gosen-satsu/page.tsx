@@ -26,6 +26,16 @@ const data: GuideArticleProps = {
   },
   leadLinks: [
     {
+      text: "額面が「円」の5円札（五円札）は、",
+      links: [
+        {
+          href: "/learn/goen-satsu/",
+          label: "5円札の価値"
+        }
+      ],
+      after: "のページでご説明しています。"
+    },
+    {
       text: "額面が1円のお札は、",
       links: [
         {
@@ -46,7 +56,7 @@ const data: GuideArticleProps = {
       after: "のページでご説明しています。"
     }
   ],
-  intro: "5銭札は、硬貨に使う金属が足りなくなった太平洋戦争の末期に、5銭硬貨の代わりとして生まれました。昭和19年（1944年）の楠公と、昭和23年（1948年）の梅の2種類だけです。小さく薄いお札のため、古い財布や本の間、箱の底から出てくることがあります。",
+  intro: "5銭札（五銭札）は、硬貨に使う金属が足りなくなった太平洋戦争の末期に、5銭硬貨の代わりとして生まれました。昭和19年（1944年）の楠公と、昭和23年（1948年）の梅の2種類だけです。小さく薄いお札のため、古い財布や本の間、箱の底から出てくることがあります。",
   tables: [
     {
       h: "5銭札2種類の見分け方と買受価格",
@@ -277,7 +287,7 @@ const data: GuideArticleProps = {
       url: "https://buysell-kaitori.com/column/coin-kosenkaitori5sen/"
     }
   ],
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-29",
   sourcesCheckedAt: "2026年12月16日"
 };
 

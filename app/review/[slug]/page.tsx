@@ -77,7 +77,7 @@ export default async function DynamicReviewPage({ params }: Props) {
     "@type": "Article",
     "headline": `${pageLabel}${asOfSuffix}`,
     "description": `${pageLabel}と特徴を掲載しています。${company.tagline}。`,
-    "datePublished": "2026-05-25T00:00:00+09:00",
+    "datePublished": `${(company as any).datePublished ?? "2026-05-25"}T00:00:00+09:00`,
     "dateModified": `${(company as any).updatedAt ?? "2026-05-25"}T00:00:00+09:00`,
     "author": { "@type": "Organization", "name": "骨董品買取びより", "url": `${SITE_URL}/about/` },
     "publisher": { "@type": "Organization", "name": "骨董品買取びより", "url": SITE_URL },

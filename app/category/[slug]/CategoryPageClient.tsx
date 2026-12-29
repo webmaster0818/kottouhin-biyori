@@ -286,8 +286,8 @@ const fakeIdentificationTips: Record<string, { title: string; text: string }[]> 
 
 // 品目別ページの業者比較に出さない業者（2026-11-08 追加分）。
 // 思文閣はオークション出品が中心、本郷美術骨董館は品目別の買取条件を未確認のため、品目ごとの比較には載せず、業者レビューと一覧にのみ掲載する。
-// 2026-12-12 追加の4社（古美術こもれび・うるココ・北岡技芳堂・寺島コイン）と、2026-12-13 追加の3社（永楽美術・花きりこ・蔵の美）も、品目ごとの買取条件を確認していないため同じ扱いにする
-const CATEGORY_COMPARE_EXCLUDE = new Set(["shibunkaku", "hongou", "komorebi", "urucoco", "kitaoka-gihodo", "terashima-coin", "eiraku-bijutsu", "hanakiriko", "kuranobi"]);
+// 2026-12-12 追加の4社（古美術こもれび・うるココ・北岡技芳堂・寺島コイン）と、2026-12-13 追加の3社（永楽美術・花きりこ・蔵の美）、2026-12-29 追加の美術品・絵画買取センターも、品目ごとの買取条件を確認していないため同じ扱いにする
+const CATEGORY_COMPARE_EXCLUDE = new Set(["shibunkaku", "hongou", "komorebi", "urucoco", "kitaoka-gihodo", "terashima-coin", "eiraku-bijutsu", "hanakiriko", "kuranobi", "bkkc"]);
 const CATEGORY_COMPARE_COMPANIES = companies.filter((company) => !CATEGORY_COMPARE_EXCLUDE.has(company.id));
 
 type ArtistRow = { slug: string; name: string; count: number; topTitle: string; topHammer: string; verifiedAt: string };
