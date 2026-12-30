@@ -4007,16 +4007,22 @@
       ]
     },
     "appraisalNote": "円山応挙は、かつて東京美術倶楽部の鑑定対象と紹介されてきましたが、現行の東美鑑定評価機構の鑑定対象作家一覧（2026年7月確認）では掲載を確認できませんでした。江戸期絵画のため、箱書・伝来と専門商の鑑識が実務の中心です。",
-    "dateModified": "2026-11-04",
+    "dateModified": "2026-12-30",
     "personSources": {
       "verifiedAt": "2026年11月4日",
       "items": [
         {
           "label": "コトバンク「円山応挙」（ブリタニカ国際大百科事典・山川 日本史小辞典・デジタル版 日本人名大辞典+Plus）",
           "url": "https://kotobank.jp/word/%E5%86%86%E5%B1%B1%E5%BF%9C%E6%8C%99-16656"
+        },
+        {
+          "label": "クリーブランド美術館 所蔵作品「Heron on a Willow Branch」（Maruyama Ōkyo）（2026年12月30日確認）",
+          "url": "https://www.clevelandart.org/art/1997.108",
+          "sameAs": false
         }
       ]
-    }
+    },
+    "personOccupation": "絵師"
   },
   {
     "name": "狩野探幽",
@@ -11676,7 +11682,7 @@
         }
       ]
     },
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-30",
     "personSources": {
       "verifiedAt": "2026年11月4日",
       "items": [
@@ -11687,9 +11693,15 @@
         {
           "label": "コトバンク「傅抱石」（改訂新版 世界大百科事典）",
           "url": "https://kotobank.jp/word/%E5%82%85%E6%8A%B1%E7%9F%B3-1202005"
+        },
+        {
+          "label": "クリーブランド美術館 所蔵作品「Set of Fan Paintings Mounted as Album Leaves」（Fu Baoshi）（2026年12月30日確認）",
+          "url": "https://www.clevelandart.org/art/2008.13",
+          "sameAs": false
         }
       ]
-    }
+    },
+    "personOccupation": "画家"
   },
   {
     "name": "李可染",

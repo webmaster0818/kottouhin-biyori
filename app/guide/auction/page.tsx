@@ -25,37 +25,37 @@ const platforms = [
   {
     name: "メルカリ",
     type: "フリマアプリ",
-    merit: "スマートフォンで手軽に出品でき、幅広い利用者に販売できます。即決価格での取引のため売却までが早く、匿名配送も利用できます。",
-    demerit: "オークション形式ではないため、値下げの要求が頻繁に届きます。骨董品の専門知識を持つ購入者が少なく、適正価格より安く売れる傾向があります。",
+    merit: "スマートフォンで手軽に出品でき、幅広い利用者に販売できます。価格を決めて出品する方式で、匿名配送も利用できます。",
+    demerit: "価格を自分で決めるため、相場を調べてから出品する必要があります。説明文の作成・購入者とのやり取り・梱包・発送も自分で行います。",
     fee: "販売額の10%",
     bestFor: "手軽さを重視し、比較的安価な骨董品を売りたい方",
   },
   {
     name: "専門オークション（毎日オークション・シンワオークション等）",
     type: "美術品専門オークション",
-    merit: "美術品・骨董品に特化しているため、専門知識を持つ購入者が集まり、適正価格での落札が期待できます。出品時に専門家の鑑定が入るため、真贋に関するトラブルが起こりにくい点も特徴です。",
-    demerit: "販売委託手数料が高く（税込で落札額の11〜16.5%程度）、出品から落札まで1〜2か月かかる場合があります。最低落札価格に達しない場合は不落札となり、品物は返却されます。",
+    merit: "美術品・骨董品を専門に扱う会社に、販売を委託する方法です。購入者とのやり取りを自分で行う必要がありません。",
+    demerit: "販売委託手数料が高く（税込で落札額の11〜16.5%程度）、入金は開催日から原則35日以内です（シンワオークション・SBIアートオークション公式、2026年10月19日確認）。最低落札価格に達しない場合は不落札となり、品物は返却されます。",
     fee: "落札価格の11〜16.5%程度（税込・会社と落札額により異なる。別途カタログ掲載料などがかかる場合あり）",
-    bestFor: "高額な骨董品を適正価格で売りたい方、専門家の鑑定を受けたい方",
+    bestFor: "作家や来歴が明らかな高額品を売りたい方",
   },
 ];
 
 const tips = [
   {
     title: "写真の撮影方法",
-    text: "自然光のもとで、品物の全体・銘・落款・箱書き・傷の部分などを、6枚以上撮影してください。背景は白い布か無地の壁が適しています。暗い写真や手ブレした写真は、入札の減少につながります。特に重要なのは銘や落款の拡大写真で、これがないと真贋不明と判断され、入札が集まりにくくなります。",
+    text: "自然光のもとで、品物の全体・銘・落款・箱書き・傷の部分などを、6枚以上撮影してください。背景は白い布か無地の壁が適しています。暗い写真や手ブレした写真は避けてください。銘や落款は、拡大した写真も載せると、購入を検討する人が確認しやすくなります。",
   },
   {
     title: "商品説明の書き方",
-    text: "作家名、品名、サイズ、素材、状態（傷・汚れの有無）、付属品（箱・鑑定書など）を正確に記載します。「素人のため詳しくわかりません」という記載は入札者の不安を招き、安値での落札につながります。わかる範囲で具体的に記載してください。真贋が不明な場合は「真贋保証なし」と明記してください。",
+    text: "作家名、品名、サイズ、素材、状態（傷・汚れの有無）、付属品（箱・鑑定書など）を正確に記載します。わかる範囲で具体的に記載してください。真贋を確かめていない品物は、確かめていないことと入手した経緯を事実のとおりに書き、本物とは書かないでください。",
   },
   {
     title: "開始価格の設定",
-    text: "開始価格は低めに設定したほうが入札が集まりやすく、競り合いによって価格が上がります。ただし、想定する売却価格を下回るおそれもあるため、高額品は最低落札価格の設定をご検討ください。過去の落札相場の30〜50%が、開始価格の目安です。",
+    text: "開始価格を低くすると、想定した金額を下回ったまま落札されるおそれがあります。似た品物の過去の落札価格を調べ、この金額なら売ってよいと思える価格を開始価格にしてください。高額品は最低落札価格の設定もご検討ください。",
   },
   {
-    title: "出品のタイミング",
-    text: "週末に終了するよう設定すると閲覧数が増え、高額での落札につながりやすくなります。特に日曜日の21〜23時の終了が適しているとされています。また、賞与の時期（6月・12月）はコレクターの購買意欲が高まる傾向があります。",
+    title: "終了日時の設定",
+    text: "終了日時は、質問への回答や落札後の連絡にすぐ対応できる日に合わせてください。落札後は、梱包と発送の時間も必要です。",
   },
 ];
 
@@ -65,7 +65,7 @@ export default function AuctionPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品オークションの利用方法・相場\",\"item\":\"https://kottokaitori-biyori.com/guide/auction/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品オークションの利用方法・相場\",\"description\":\"骨董品オークションの利用方法と相場についてご説明します\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-10-19T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/auction/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品オークションの利用方法・相場\",\"description\":\"骨董品オークションの利用方法と相場についてご説明します\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-12-30T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/auction/\"}}" }} />
     <div className="flex flex-col min-h-screen bg-[#FAF7F2]">
       <SiteHeader />
       <main className="flex-1">
@@ -100,7 +100,7 @@ export default function AuctionPage() {
             <div className="bg-[#FAF7F2] border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-8">
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">オークションでの売却が適しているのは、次のような方です。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
-                骨董品の知識が豊富で、出品・梱包・発送の手間をかけられる方には、オークションが適しています。主な選択肢は、ヤフオク！（手数料10%）・メルカリ（10%）・美術品専門オークション（税込11〜16.5%程度）の3つです。一方、手間をかけずに確実に売りたい方や、真贋に関するトラブルを避けたい方には、手数料が不要で即日〜3日で現金化できる業者買取をおすすめします。まず業者の無料査定で相場を把握し、そのうえでオークションへの出品を検討する方法が適しています。
+                骨董品の知識が豊富で、出品・梱包・発送の手間をかけられる方には、オークションが適しています。主な選択肢は、ヤフオク！（手数料10%）・メルカリ（10%）・美術品専門オークション（税込11〜16.5%程度）の3つです。一方、手間をかけずに確実に売りたい方や、真贋に関するトラブルを避けたい方には、販売手数料がかからない業者買取をおすすめします。まず業者の無料査定で相場を把握し、そのうえでオークションへの出品を検討する方法が適しています。
               </p>
             </div>
             <div className="mb-8 pb-3 border-b border-[#2C1810]/70">
@@ -166,14 +166,24 @@ export default function AuctionPage() {
                   <tbody className="text-[#5C4A3A]">
                     <tr className="border-b border-[#E0D5C8]"><td className="py-3 px-2 font-medium">売却価格</td><td className="py-3 px-2">高くなる可能性がある</td><td className="py-3 px-2">即決のため安定している</td></tr>
                     <tr className="border-b border-[#E0D5C8]"><td className="py-3 px-2 font-medium">手間</td><td className="py-3 px-2">出品・梱包・発送が必要</td><td className="py-3 px-2">ほとんどかからない（出張買取）</td></tr>
-                    <tr className="border-b border-[#E0D5C8]"><td className="py-3 px-2 font-medium">売却までの期間</td><td className="py-3 px-2">1週間〜2か月</td><td className="py-3 px-2">即日〜3日</td></tr>
-                    <tr className="border-b border-[#E0D5C8]"><td className="py-3 px-2 font-medium">手数料</td><td className="py-3 px-2">8.8〜15%</td><td className="py-3 px-2">なし（買取価格に含まれる）</td></tr>
-                    <tr><td className="py-3 px-2 font-medium">トラブルの対応</td><td className="py-3 px-2">真贋のクレーム・返品などに自身で対応</td><td className="py-3 px-2">業者が責任を持つ</td></tr>
+                    <tr className="border-b border-[#E0D5C8]"><td className="py-3 px-2 font-medium">売却までの期間</td><td className="py-3 px-2">出品期間と、落札後の入金手続きが必要</td><td className="py-3 px-2">店頭・出張では、その場で売却できる業者がある</td></tr>
+                    <tr className="border-b border-[#E0D5C8]"><td className="py-3 px-2 font-medium">手数料</td><td className="py-3 px-2">10%（Yahoo!オークション・メルカリ）、11〜16.5%程度（専門オークション・税込）</td><td className="py-3 px-2">なし（買取価格に含まれる）</td></tr>
+                    <tr><td className="py-3 px-2 font-medium">トラブルの対応</td><td className="py-3 px-2">真贋のクレーム・返品などに自身で対応</td><td className="py-3 px-2">出張買取は、書面を受け取った日から数えて8日以内ならクーリング・オフができる（対象外の品目・取引あり）</td></tr>
                   </tbody>
                 </table>
               </div>
               <p className="text-sm text-[#5C4A3A] mt-4 leading-relaxed">
                 骨董品の知識が豊富で手間をかけられる方には、オークションが適しています。一方、手間をかけずに確実に売りたい方や、真贋に関するトラブルを避けたい方には、業者買取をおすすめします。まず業者の無料査定で相場を把握し、そのうえでオークションへの出品を検討する方法が適しています。
+              </p>
+              <p className="text-sm text-[#5C4A3A] mt-4 leading-relaxed">
+                どの方法で売っても、書画・骨とうなどで1個または1組の価額が30万円を超えるものは、売って得た所得が所得税の課税の対象になります（国税庁 No.3105）。計算の方法は
+                <Link href="/guide/baikyaku-zeikin/" className="text-[#8B4513] underline">美術品・骨董品を売ったときの税金</Link>でご説明しています。
+              </p>
+              <p className="text-xs text-[#8B7D72] mt-4 leading-relaxed">
+                出典（2026年12月30日確認）：
+                <a href="https://www.no-trouble.caa.go.jp/what/doortodoorpurchases/" target="_blank" rel="noopener noreferrer" className="underline">消費者庁 特定商取引法ガイド「訪問購入」</a>／
+                <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3105.htm" target="_blank" rel="noopener noreferrer" className="underline">国税庁 No.3105 譲渡所得の対象となる資産と課税方法</a>。
+                各サービスの手数料は<Link href="/guide/gyosha-hikaku/" className="underline">売却先ごとの手数料と入金時期</Link>に、公式の出典と確認日を掲載しています。
               </p>
             </div>
           </div>
