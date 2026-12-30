@@ -20,7 +20,7 @@ const data: GuideArticleProps = {
   title: "明治二分判金の価値｜買受価格と公開金額、二分金の種類別の金額",
   subtitle: "専門店の買受表と買取業者の公開金額をもとに、明治二分判金と江戸時代の二分金の金額の目安、見分け方を整理しました",
   breadcrumbName: "明治二分判金の価値",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-30",
   conclusion: {
     q: "明治二分判金には、いくらの価値がありますか？",
     a: "1枚あたり数千円が目安です。寺島コインの買受表は2,500円〜、緑和堂の参考買取価格は1枚4,500円、5点で3万円でした。二分金の中では金額が低めで、文政二分金（3万円〜4万円）や万延二分金（3万円〜7万円）のほうが高く示されています（いずれも2026年12月15日確認）。",
@@ -94,6 +94,10 @@ const data: GuideArticleProps = {
       a: "2枚で1両です。貨幣博物館の資料では、金貨は1両＝4分＝16朱の計数貨幣で、二分金2枚・一分金4枚・二朱金8枚・一朱金16枚がそれぞれ1両にあたります。",
     },
     {
+      q: "二分金は、当時どのくらいの価値がありましたか？",
+      a: "額面は1両の半分です。貨幣博物館の資料にある江戸中期の公定相場（金1両＝銭4,000文）で計算すると、二分金1枚は銭2,000文にあたります。同館が例に挙げるそば1杯16文で割ると、125杯分です。1842年以降の公定相場（1両＝6,500文）では、1枚が3,250文になります。明治初めの物価とは異なるため、目安としてご覧ください（2026年12月5日確認の資料をもとに当サイトで計算）。",
+    },
+    {
       q: "明治二分判金は、なぜ金額が低いのですか？",
       a: "緑和堂は、二分判金の中で最も新しい明治二分判金は市場での流通が多いため、価値は比較的低めと説明しています。貨幣博物館も、貨幣司の金貨・銀貨は含まれる金銀の割合が低かったと説明しています（2026年12月15日確認）。",
     },
@@ -117,6 +121,7 @@ const data: GuideArticleProps = {
     { label: "日本銀行金融研究所貨幣博物館「常設展示図録」73ページ（貨幣司による金貨・銀貨）", url: "https://www.imes.boj.or.jp/cm/collection/tenjizuroku/mod/book/pageindices/index73.html" },
     { label: "日本銀行金融研究所貨幣博物館「常設展示図録」70ページ（万延二分金）", url: "https://www.imes.boj.or.jp/cm/collection/tenjizuroku/mod/book/pageindices/index70.html" },
     { label: "日本銀行金融研究所貨幣博物館「常設展示図録」42ページ（金貨・銀貨・銭貨の公定相場）", url: "https://www.imes.boj.or.jp/cm/collection/tenjizuroku/mod/book/pageindices/index42.html" },
+    { label: "日本銀行金融研究所貨幣博物館「江戸時代の1両は今のいくら？」（公定相場・そばの値段。2026年12月5日確認）", url: "https://www.imes.boj.or.jp/cm/history/edojidaino1ryowa/" },
     { label: "寺島コイン「当社買受表」", url: "http://terashimacoin.com/cgi/kaiuke/index.php/view/kaiuke" },
     { label: "緑和堂 参考買取価格「明治二分判金」", url: "https://www.ryokuwado.com/item/36418/" },
     { label: "緑和堂 参考買取価格「明治二分判金 5点」", url: "https://www.ryokuwado.com/item/87602/" },
