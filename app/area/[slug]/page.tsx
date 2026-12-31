@@ -133,10 +133,16 @@ const areaMetaOverride: Record<string, { title: string; description: string; h1:
     h1: "岡山県岡山市の美術品・骨董品買取おすすめ業者と、市内の買取実績",
     dateModified: "2026-12-24",
   },
+  matsuyama: {
+    title: "愛媛の美術品・骨董品買取｜松山市内で持ち込める店舗と出張・宅配対応19社【2026年12月】｜骨董品買取びより",
+    description: "松山市・愛媛県で美術品や骨董品、絵画を売るときの買取業者を比較しています。松山市内で持ち込めるキングラム2店舗の所在地と営業時間（2026年12月31日 公式サイトで確認）、緑和堂の松山支店の案内、愛媛県への出張・宅配に対応する19社の対応エリアと買取方法を掲載しています。",
+    h1: "愛媛県松山市の美術品・骨董品買取おすすめ業者と、市内で持ち込める店舗",
+    dateModified: "2026-12-31",
+  },
 };
 
 // エリア内で持ち込みできる店舗（任意。各社の公式の店舗ページで確認できたものだけ）
-const areaShops: Record<string, { checkedOn: string; lead: string; rows: { shop: string; address: string; access: string; hours: string; source: string; sourceUrl: string; review?: string }[]; note: string }> = {
+const areaShops: Record<string, { checkedOn: string; lead: string; rows: { shop: string; address: string; access: string; hours: string; source: string; sourceUrl: string; review?: string }[]; note: string; faqNote?: string; more?: { text: string; href: string; label: string; after: string } }> = {
   fukuoka: {
     checkedOn: "2026年12月7日",
     lead: "福岡市内には、骨董品・美術品の買取を店頭で受け付ける店舗が、当サイトが確認した範囲で6か所あります。博多駅の周辺に3か所（古美術八光堂 博多店・本郷美術骨董館 九州福岡支店・なんぼや 博多マルイ店）、天神・西新・高宮に各1か所です。品物が少ない場合は店頭で、量が多い・大きい場合は出張買取で、複数の業者の査定額を比べてください。",
@@ -201,6 +207,17 @@ const areaShops: Record<string, { checkedOn: string; lead: string; rows: { shop:
       { shop: "おたからや 原信巻店", address: "新潟市西蒲区赤鏥330-1 原信巻店 敷地内", access: "バス停「メディカルセンター病院前」から徒歩約8分", hours: "10:00〜19:00・年中無休（年末年始を除く）", source: "おたからや 新潟市の店舗一覧", sourceUrl: "https://www.otakaraya.jp/shop/niigata/niigata_shi/", review: "/review/otakaraya/" },
     ],
     note: "※ 所在地・営業時間は各社の公式サイトで2026年12月16日に確認した内容です。市内のすべての店舗を網羅したものではなく、おたからやの公式サイトの新潟市の欄には、この4店舗を含む16件が掲載されています。来店前に電話で品目を伝え、骨董品・美術品の査定を受けられるかをご確認ください。",
+  },
+  matsuyama: {
+    checkedOn: "2026年12月31日",
+    lead: "松山市内で品物を持ち込める店舗のうち、当サイトが2026年12月31日に公式サイトで所在地と営業時間を確認した2か所です。どちらもブランド品や貴金属なども扱う総合買取店で、買取品目に骨董品・茶道具・陶磁器を挙げています。骨董品・古美術品の専門店では、緑和堂も松山市に支店を置いています。",
+    rows: [
+      { shop: "キングラム 松山南久米店", address: "松山市南久米町548-5", access: "店舗ページに最寄り駅の記載なし", hours: "10:00〜19:00・年中無休（正月を除く）", source: "キングラム 松山南久米店", sourceUrl: "https://kingram.jp/shop/matsuyamaminamikume/", review: "/review/kingram/" },
+      { shop: "キングラム パルティ・フジ衣山店", address: "松山市衣山1-188 パルティ・フジ衣山1階", access: "店舗ページに最寄り駅の記載なし", hours: "10:00〜19:00・年中無休（正月を除く）", source: "キングラム パルティ・フジ衣山店", sourceUrl: "https://kingram.jp/shop/kinuyama/", review: "/review/kingram/" },
+    ],
+    note: "※ 所在地・営業時間はキングラムの公式サイトで2026年12月31日に確認した内容です。両店の店舗ページには、12月30日〜1月3日は休業とのお知らせが掲載されています。市内のすべての店舗を網羅したものではありません。",
+    faqNote: "ほかに、骨董品・古美術品の専門店の緑和堂も松山市に支店を置いています。",
+    more: { text: "緑和堂の松山支店の所在地と営業時間は、", href: "/review/ryokuwado/", label: "緑和堂の口コミと店舗", after: "のページでご案内しています。" },
   },
 };
 
@@ -284,6 +301,9 @@ const areaExtraFaqs: Record<string, { q: string; a: string }[]> = {
   niigata: [
     { q: "新潟で絵画などの美術品を売るには、どの方法がありますか？", a: "美術品を専門に扱う業者の宅配買取か出張買取と、新潟市内の総合買取店への持ち込みがあります。緑和堂は公式サイトに「新潟県全域にて出張買取・宅配買取承ります」と記載しており、公開している新潟市の買取実績10件のうち9件が宅配買取です（2026年12月16日確認）。掛軸や版画、小さな工芸品のように送れる品は宅配、大きな額や家具のように梱包が難しい品は出張が向いています。" },
     { q: "新潟市での美術品の買取額はどのくらいですか？", a: "緑和堂が公開している新潟市の買取実績10件は6,000円〜15万円で、中央値は3万1,000円です（2026年12月16日・当サイト集計）。最も高いのは河鍋暁斎の烏図の15万円、次が鈴木英人の「果てしなき君との旅」の12万円でした。1社の過去の実績のため、新潟県全体の相場を示すものではありません。" },
+  ],
+  matsuyama: [
+    { q: "愛媛で絵画などの美術品を売るには、どの方法がありますか？", a: "業者の出張買取・宅配買取と、松山市内の店舗への持ち込みがあります。愛媛県のページを設けている古美術永澤は、国内の出張料と宅配の送料を無料と案内しています（2026年11月5日確認）。作家名やサイン、鑑定書の有無を先に伝えると、取り扱いの可否を確認しやすくなります。" },
   ],
 };
 
@@ -600,7 +620,7 @@ export default async function AreaPage({ params }: Props) {
     { q: `${area.fullName}で骨董品を売るならどこがおすすめ？`, a: `${area.fullName}に対応する買取業者の複数に査定を依頼し、最も高い金額を提示した業者に売却するのが基本です。${bestCompanies.length > 0 ? `当サイトでは、${bestNames}を含む業者の対応エリア・買取方法を掲載しています。` : ""}出張・宅配・店頭から、ご都合に合う方法をお選びください。` },
     { q: `${area.fullName}は出張買取に対応していますか？`, a: `出張買取の対応エリアは業者ごとに異なります。このページの業者一覧の「対応エリア」欄と各社の公式サイトで、${area.fullName}が対象かどうかと出張費の有無をご確認ください。` },
     { q: `${area.fullName}で査定だけ受けることはできますか？`, a: `査定だけの依頼を受け付けるかどうか、査定料やキャンセル料がかかるかどうかは、業者ごとに異なります。申し込みの前に、各社の公式サイトでご確認ください。` },
-    ...(areaShops[slug] ? [{ q: `${slug === "tokyo" ? "東京都内" : `${area.name}市内`}で骨董品を持ち込める店はどこですか？`, a: `当サイトが各社の公式サイトで確認した範囲（${areaShops[slug].checkedOn}）では、${areaShops[slug].rows.map((r) => `${r.shop}（${r.address.replace(new RegExp(`^${area.name}市`), "")}）`).join("、")}の${areaShops[slug].rows.length}か所です。営業時間や予約の要否は店舗ごとに異なるため、来店前に各社の公式サイトでご確認ください。` }] : []),
+    ...(areaShops[slug] ? [{ q: `${slug === "tokyo" ? "東京都内" : `${area.name}市内`}で骨董品を持ち込める店はどこですか？`, a: `当サイトが各社の公式サイトで確認した範囲（${areaShops[slug].checkedOn}）では、${areaShops[slug].rows.map((r) => `${r.shop}（${r.address.replace(new RegExp(`^${area.name}市`), "")}）`).join("、")}の${areaShops[slug].rows.length}か所です。${areaShops[slug].faqNote ?? ""}営業時間や予約の要否は店舗ごとに異なるため、来店前に各社の公式サイトでご確認ください。` }] : []),
     ...(areaExtraFaqs[slug] ?? []),
   ];
   const shops = areaShops[slug];
@@ -679,6 +699,7 @@ export default async function AreaPage({ params }: Props) {
                 </table>
               </div>
               <p className="text-xs text-[#8B7D72] mt-3 leading-relaxed">{shops.note}</p>
+              {shops.more && <p className="text-sm text-[#5C4A3A] mt-3 leading-relaxed">{shops.more.text}<Link href={shops.more.href} className="text-[#8B4513] underline">{shops.more.label}</Link>{shops.more.after}</p>}
             </div>
           </section>
         )}
