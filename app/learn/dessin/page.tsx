@@ -16,7 +16,7 @@ const data: GuideArticleProps = {
   basePath: "learn",
   datePublished: "2026-11-17",
   heroLabel: "DESSIN",
-  title: "デッサンとは｜素描との違い・意味・歴史と、作品として売るときの見方",
+  title: "素描とデッサンの違い｜デッサンの意味・歴史と、作品として売るときの見方",
   subtitle: "用語の意味と歴史、画材、保管の目安、査定で確認される点をご説明します",
   breadcrumbName: "デッサンとは",
   updatedAt: "2026-12-04",
