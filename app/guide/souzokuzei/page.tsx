@@ -6,56 +6,52 @@ import RelatedGuides from "@/app/components/RelatedGuides";
 
 export const metadata: Metadata = {
   title: "骨董品と相続税｜美術品の評価方法と節税対策｜骨董品買取びより",
-  description: "骨董品の相続税評価の方法をご説明します。美術品・骨董品の申告方法、鑑定書の重要性、税負担への対策、よくある失敗例など、相続で骨董品を取得した方に必要な情報を掲載しています。",
+  description: "骨董品の相続税評価の方法をご説明します。国税庁の通達が定める売買実例価額・精通者意見価格、5万円以下の家財との違い、基礎控除、寄附の特例、よくある失敗例をまとめています。",
   alternates: { canonical: "/guide/souzokuzei" },
 };
 
 const evaluationMethods = [
   {
-    title: "売買実例価額による評価",
-    text: "過去に同種の骨董品が市場で取引された価格を参考にする方法です。オークションの落札実績や、買取業者の査定額が参考になります。最も一般的な評価方法ですが、骨董品は一点物が多いため、同じ条件の売買事例が見つからない場合もあります。",
+    title: "売買実例価額",
+    text: "同じ作家・同じ種類の品が、実際に売買された価格です。オークションの落札結果や買取業者の買取実績で調べられます。骨董品は一点物が多いため、作家・年代・大きさ・状態の近い例を探し、品物との違いもあわせて記録しておきます。",
   },
   {
-    title: "精通者意見価格による評価",
-    text: "美術品鑑定の専門家や公認の鑑定機関が評価した金額を採用する方法です。東京美術倶楽部や各作家の鑑定会が発行する鑑定書の評価額が用いられます。税務署に対して最も根拠を示しやすい評価方法ですが、鑑定費用（1点あたり1万〜5万円程度）が発生します。",
-  },
-  {
-    title: "類似品の売買実例から推定",
-    text: "同じ作家・同じ時代の類似作品の取引価格から、当該品の価値を推定する方法です。完全一致の事例がない場合の補助的な方法として使われます。",
+    title: "精通者意見価格",
+    text: "書画骨とう品に詳しい専門家が示す価格です。意見を依頼するときは、相続税の申告に使うことを伝え、相続が発生した日を基準にした価格を書面で出せるか、費用はいくらかを先に確認してください。真贋を証明する鑑定書と、価格を示す評価書は内容が異なります。",
   },
 ];
 
 const taxTips = [
   {
-    title: "鑑定書の取得が重要です",
-    text: "相続税の申告にあたり、骨董品の価値を証明するために鑑定書は非常に重要です。鑑定書がない場合、税務署が独自に評価した金額で課税される可能性があります。その金額が実際の市場価値より高い場合、本来より多くの税金を支払うことになりかねません。信頼できる鑑定機関で鑑定書を取得してください。",
+    title: "評価の根拠を書面で残します",
+    text: "通達が挙げているのは売買実例価額と精通者意見価格等で、真贋の鑑定書の添付は定めていません。売買の例や専門家の意見は、いつ・どこで・誰が示した価格かがわかる形で保管し、申告を依頼する税理士に渡してください。",
   },
   {
-    title: "評価額の適正な申告",
-    text: "骨董品の評価額を不当に低く申告すると、税務調査で追徴課税を受けるおそれがあります。反対に、高すぎる評価額で申告すると、不要な税負担が発生します。複数の鑑定書を取得して適正な価格を把握し、税理士に相談したうえで申告することをおすすめします。",
+    title: "基礎控除の範囲に収まるかを先に確認します",
+    text: "相続税の基礎控除は「3,000万円＋600万円×法定相続人の数」です。骨董品の評価額を含めた遺産の総額が基礎控除以下であれば、相続税はかかりません。申告と納税の期限は、相続の開始を知った日の翌日から10か月以内です。",
   },
   {
-    title: "相続前の売却も選択肢のひとつです",
-    text: "相続税の負担が大きい場合、相続前（生前）に骨董品を売却して現金化しておくこともひとつの方法です。現金は分割しやすく、相続人間のトラブルの防止にもつながります。ただし、生前贈与や売却益にも税金がかかるため、全体の税負担を税理士とともに検討する必要があります。",
+    title: "相続前に売却する方法もあります",
+    text: "生前に骨董品を売却して現金にしておくと、相続人の間で分けやすくなります。売却した利益には所得税がかかる場合があり、残った現金も相続財産に含まれるため、税額は売却する前に税理士へご確認ください。",
   },
   {
-    title: "美術館への寄贈による税制上の優遇",
-    text: "骨董品を国や地方自治体、認定美術館に寄贈する場合、相続税が非課税になる特例があります。ただし、寄贈先の美術館が受け入れるかどうかや、寄贈の手続きなどの条件があるため、事前の確認が必要です。詳しくは税理士にご相談ください。",
+    title: "国や地方公共団体などに寄附する場合の特例",
+    text: "相続した財産を相続税の申告期限までに国、地方公共団体、特定の公益法人、認定NPO法人に寄附した場合は、寄附した財産を相続税の対象としない特例があります。適用を受けるには、申告書への記載と証明書類の添付が必要です。美術館へ寄附する場合は、運営する法人が対象に含まれるか、品物を受け入れてもらえるかを先にご確認ください。",
   },
 ];
 
 const mistakes = [
   {
     title: "古い品物だから価値がないと判断する",
-    text: "相続した骨董品を、価値がないものと判断して処分してしまう例があります。外見だけでは価値を判断できないため、処分する前に専門業者の査定を受けてください。",
+    text: "外見だけで価値は判断できません。処分する前に写真を撮り、専門業者の査定を受けてください。処分した後では、評価の根拠を示せなくなります。",
   },
   {
     title: "相続税の申告に骨董品を含めない",
-    text: "骨董品も相続財産の一部であり、申告が必要です。小さい品物である、価値がわからないといった理由で申告を怠ると、後日の税務調査で追徴課税される可能性があります。美術品・骨董品は、税務署が注視する財産のひとつです。",
+    text: "骨董品も相続財産に含まれます。価値がわからない品も一覧に書き出し、評価の方法を税理士に相談してください。申告が必要なのに漏れていた場合は、修正申告などの手続きが必要になります。",
   },
   {
     title: "相続人同士で分割方法を決めずに放置する",
-    text: "複数の相続人がいる場合、骨董品の分割方法を早めに決めておかないと、トラブルの原因となります。誰が相続するか、売却して現金を分けるかを、遺産分割協議で明確にしてください。骨董品は分割が難しいため、売却して現金化する方法が最も円滑です。",
+    text: "骨董品は1点を分けることができません。誰が相続するか、売却して代金を分けるかを、遺産分割協議で決めてください。協議が終わるまでは、一部の相続人だけの判断で売却や処分をしないようにします。",
   },
 ];
 
@@ -65,7 +61,7 @@ export default function SouzokuzeiPage() {
       {/* JSONLD_INJECTED_v1 #0 */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://kottokaitori-biyori.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"骨董品と相続税の評価方法\",\"item\":\"https://kottokaitori-biyori.com/guide/souzokuzei/\"}]}" }} />
       {/* JSONLD_INJECTED_v1 #1 */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品と相続税の評価方法\",\"description\":\"骨董品と相続税の評価方法 を専門家視点で解説\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2026-05-23T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/souzokuzei/\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"骨董品と相続税の評価方法\",\"description\":\"国税庁の通達にもとづく骨董品の相続税評価の方法と、基礎控除、寄附の特例、よくある失敗例\",\"datePublished\":\"2026-05-23T00:00:00+09:00\",\"dateModified\":\"2027-01-02T00:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"骨董品買取びより\",\"url\":\"https://kottokaitori-biyori.com\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://kottokaitori-biyori.com/guide/souzokuzei/\"}}" }} />
     <div className="flex flex-col min-h-screen bg-[#FAF7F2]">
       <SiteHeader />
       <main className="flex-1">
@@ -100,14 +96,14 @@ export default function SouzokuzeiPage() {
             <div className="bg-[#FAF7F2] border-2 border-[#C9A96E]/50 rounded p-5 md:p-6 mb-8">
               <p className="font-serif-jp font-bold text-[#2C1810] mb-2">相続した骨董品の相続税評価で重要な点は、次のとおりです。</p>
               <p className="text-sm md:text-base text-[#5C4A3A] leading-relaxed">
-                国税庁の財産評価基本通達では、書画骨董品は「売買実例価額」「精通者意見価格」等を参考に評価します。1点で5万円を超える美術品・骨董品は個別の評価が必要で、一般的な家財として扱える場合は5万円以下のものをまとめて申告できます。価値の証明には鑑定書（費用は1点1万〜5万円程度）の取得が重要で、鑑定書がない場合は税務署独自の評価で課税されるおそれがあります。骨董品も相続財産のため申告が必要で、怠ると追徴課税を受けるおそれがあります。
+                国税庁の財産評価基本通達は、販売業者以外の方が持つ書画骨とう品を「売買実例価額、精通者意見価格等を参酌して評価する」と定めています（通達135）。1個または1組が5万円以下の家財をまとめて評価できる扱いは家具などの一般動産についての定めで、書画骨とう品は別の項目で評価します。骨董品の評価額を含めた遺産の総額が基礎控除（3,000万円＋600万円×法定相続人の数）以下であれば、相続税はかかりません。
               </p>
             </div>
             <div className="mb-8 pb-3 border-b border-[#2C1810]/70">
               <h2 className="font-serif-jp text-2xl md:text-3xl font-bold text-[#2C1810]">骨董品の相続税評価方法</h2>
             </div>
             <p className="text-[#5C4A3A] leading-relaxed mb-8">
-              国税庁の財産評価基本通達では、書画骨董品の評価は「売買実例価額」「精通者意見価格」等を参考にして評価するとされています。一般的な家財道具として評価できる場合は5万円以下でまとめて申告できますが、1点で5万円を超える美術品・骨董品は個別に評価する必要があります。
+              国税庁の財産評価基本通達135は、書画骨とう品の評価を、販売業者が持つものとそれ以外に分けています。相続したご家庭の骨董品は後者にあたり、売買実例価額や精通者意見価格などを参考にして評価します。1個または1組の価額が5万円以下の家庭用動産を一世帯ごとにまとめて評価できる定め（通達128）は一般動産についてのもので、通達135で評価する書画骨とう品は一般動産から除かれています。日用の食器や置物など、どちらにあたるか迷う品は税理士にご確認ください。
             </p>
             <div className="space-y-6">
               {evaluationMethods.map((m, i) => (
@@ -154,6 +150,20 @@ export default function SouzokuzeiPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* 出典 */}
+        <section className="pb-12 md:pb-16">
+          <div className="max-w-4xl mx-auto px-4">
+            <h2 className="font-serif-jp text-xl font-bold text-[#2C1810] mb-4">出典</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm text-[#5C4A3A] leading-relaxed">
+              <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/06/03.htm" target="_blank" rel="noopener noreferrer" className="underline">国税庁「財産評価基本通達 第6章 動産」135 書画骨とう品の評価</a>（2027年1月2日確認）</li>
+              <li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/06/01.htm" target="_blank" rel="noopener noreferrer" className="underline">国税庁「財産評価基本通達 第6章 第1節 一般動産」128 評価単位</a>（2027年1月2日確認）</li>
+              <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4141.htm" target="_blank" rel="noopener noreferrer" className="underline">国税庁「No.4141 相続財産を公益法人などに寄附したとき」</a>（令和8年7月1日現在法令等・2027年1月2日確認）</li>
+              <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4102.htm" target="_blank" rel="noopener noreferrer" className="underline">国税庁「No.4102 相続税がかかる場合」</a></li>
+            </ul>
+            <p className="text-xs text-[#8B7D72] mt-4">個別の評価額や申告の要否は、税理士または税務署にご確認ください。</p>
           </div>
         </section>
 
